@@ -72,6 +72,7 @@ mark{background:#fde68a;color:inherit;padding:0 1px;border-radius:2px}
 .pt{display:inline-block;font-size:12.5px;font-weight:700;padding:0 7px;border-radius:9px;color:#fff;white-space:nowrap;margin-right:3px}
 .pt.dpp{background:#1b9431}.pt.kmt{background:#1f3a93}.pt.tpp{background:#1a9c9c}.pt.npp{background:#c79a00}
 .pt.dash{background:none!important;border:1.5px dashed currentColor}.pt.dash.dpp{color:#1b7a2c}.pt.dash.kmt{color:#1f3a93}.pt.dash.tpp{color:#127b7b}.pt.dash.npp{color:#8a6a00}.pt.none{background:#eef0f2;color:#5a6670}
+.tklink{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:4px 0 14px;padding:9px 12px;border:1px solid #d5dbe0;border-radius:10px;background:#fff;color:inherit;text-decoration:none;font-size:14px}.tklink span{color:#5a6670;font-size:13px}.tklink i{margin-left:auto;font-style:normal;color:#1f6f63;font-weight:700}
 .ptags{margin:4px 0 2px;display:flex;flex-wrap:wrap;gap:4px}.ptags .pt{margin:0}
 .pt.ldpp{background:none;color:#1b7a2c;border:1.5px dashed #1b9431}.pt.lkmt{background:none;color:#1f3a93;border:1.5px dashed #1f3a93}
 .lv{display:inline-block;font-size:12px;padding:0 6px;border-radius:4px;border:1px solid var(--line);color:var(--mute);white-space:nowrap}
@@ -380,7 +381,7 @@ function drawLibResults(mode){
      '<span class="tag">'+esc(catOfI(r))+'</span>'+(row?'<span class="tag">'+esc(row[3])+'</span>':'')+(c?vd(c.v):'')+
      '<div class="ln" style="-webkit-line-clamp:3">'+esc(r.subtitle)+'</div>'+(row&&row[7]?'<div class="ln"><b>人身與執行</b>　'+esc(plain(row[7]))+'</div>':'')+snip(r)+'</a>'};
   const order=P?PSTAGES:STAGES.filter(x=>x!=='政策追蹤');const allSt=[...order,'其他'];
-  const tk=vis.find(r=>r._t);$(mode+'-res').innerHTML=(tk?'<div class="grp"><h3>打詐政策與詐騙案：總覽<small>依階段的詐騙相關案件整理</small></h3><div class="cards">'+card(tk)+'</div></div>':'')+allSt.map(sg=>{const g=vis.filter(r=>stOfI(r)===sg);if(!g.length)return '';
+  const tk=vis.find(r=>r._t);$(mode+'-res').innerHTML=(tk?'<a class="tklink" href="#report-tracker"><b>詐騙與洗錢案件總表</b><span>各案偵查時長、刑度變化、人物去向一次看</span><i>→</i></a>':'')+allSt.map(sg=>{const g=vis.filter(r=>stOfI(r)===sg);if(!g.length)return '';
     return '<div class="grp"><h3>'+esc(sg)+'<small>'+g.length+(P?' 項':' 案')+'</small></h3><div class="cards">'+g.map(card).join('')+'</div></div>'}).join('')||'<p class="mute">沒有符合的項目。可以換個條件或關鍵字。</p>';
   const cnt=(f)=>items.filter(r=>okQ(r)&&f(r)).length;
   const chip=(key,v,label,n)=>'<button class="chip" data-k="'+key+'" data-v="'+esc(v)+'" aria-pressed="'+(st[key]===v)+'">'+esc(label)+'<em>'+n+'</em></button>';
