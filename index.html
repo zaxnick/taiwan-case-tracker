@@ -190,8 +190,7 @@ th{font-size:13px;color:var(--mute);font-weight:500;background:var(--zone)}
   <h2>想追的議題或發現錯誤</h2>
   <div class="ask">
    <div>
-    <p>告訴我們想追的案件、想查證的說法，或你發現的錯誤。每週整理一次；符合收案標準的會用同一套欄位加入，並寫進「更新紀錄」。</p>
-    <p class="small">收案標準（各黨一致）：涉及民代、政務官或政黨人物；重大公共安全事故；影響全國的食安、公衛或進口政策；金額 1 億以上或被害人 100 人以上；官方說法與實際資料明顯有出入。請盡量附新聞或判決連結。</p>
+    <p>告訴我們想追的案件、想查證的說法，或你發現的錯誤。每週整理一次，加入的會寫進「更新紀錄」。</p>
     <div id="askAlt"></div>
    </div>
    <div>
@@ -383,7 +382,16 @@ async function initAsk(){
   let db=null,user=null;
   try{db=await claude.use('db');user=await claude.use('user')}catch(e){}
   const uid=user?await user.id():null;
-  if(!db||!uid){send.disabled=true;msg('這個連結目前只能閱讀，無法在這裡留言。'+(D.suggest_url?'請改用表單。':'可以把內容告訴分享這個網址給你的人。'));return}
+  if(!db||!uid){
+    send.textContent='送出（開啟 GitHub 回報頁）';
+    msg('送出後會開新分頁到 GitHub，內容已自動填好，登入 GitHub 後按「Create」即可。');
+    form.addEventListener('submit',e=>{e.preventDefault();const text=$('askText').value.trim(),link=$('askLink').value.trim();
+      if(!text){msg('請先填寫內容。');return}
+      const title=text.replace(/\s+/g,' ').slice(0,60);
+      const body=text+(link?'\n\n相關連結：'+link:'')+'\n\n（來自網站「想追的議題或發現錯誤」）';
+      window.open('https://github.com/zaxnick/taiwan-case-tracker/issues/new?title='+encodeURIComponent(title)+'&body='+encodeURIComponent(body),'_blank','noopener');
+      msg('已開啟 GitHub 回報頁。若沒有跳出，請允許瀏覽器開新分頁。')});
+    return}
   const ref=db.doc('topics/'+uid);let mine=[],busy=false;
   const renderMine=()=>{$('mineTitle').hidden=!mine.length;$('mine').innerHTML=mine.slice().reverse().map(x=>'<li><div><p>'+esc(x.text)+'</p>'+(x.link&&/^https:\/\//.test(x.link)?'<div class="small"><a href="'+esc(x.link)+'" rel="noopener">'+esc(x.link.slice(0,60))+'</a></div>':'')+'<div class="small">'+esc(new Date(x.at).toLocaleString('zh-TW'))+'</div></div><button class="del" type="button" data-id="'+esc(x.id)+'">刪除</button></li>').join('')};
   const tm=setTimeout(()=>msg('留言資料暫時連不上，可能顯示不完整。'),10000);
