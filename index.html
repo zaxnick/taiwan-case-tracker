@@ -173,12 +173,6 @@ th{font-size:13px;color:var(--mute);font-weight:500;background:var(--zone)}
  .stack td:empty{display:none}
 }
 </style>
- <section class="view" id="v-reports"></section>
- <section class="view" id="v-policy"></section>
- <section class="view" id="v-report"></section>
- <section class="view" id="v-stats"></section>
- <section class="view" id="v-reality"></section>
- <section class="view" id="v-people"></section>
 
 <style>
 .ask{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}@media(max-width:820px){.ask{grid-template-columns:1fr}}
@@ -406,7 +400,7 @@ function drawStatic(){
   const pm=D.party_matrix;
   $('v-stats').innerHTML='<h2>比重與黨籍</h2><p class="mute">計數單位是「項」。樣本是挑選的 '+rows.length+' 項，不是全國統計，不能推論哪一黨比較常涉案。</p><div class="two"><div><h3>依程序階段</h3>'+bars(sc,STAGES)+'</div><div><h3>依領域</h3>'+bars(dc,Object.keys(dc).sort((a,b)=>dc[b]-dc[a]))+'</div></div>'+
     '<h3>涉及政治人物：黨籍 × 證據層級</h3><div class="scroll"><table class="stack"><thead><tr>'+pm.head.map(h=>'<th>'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+pm.rows.map(r=>'<tr>'+r.map((x,i)=>'<td data-l="'+esc(pm.head[i])+'">'+T(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div><div class="box">'+T(D.party_note)+'</div><p class="small">上標編號點了會跳到「讀法與來源」頁的總來源清單。</p>';
-  $('v-reality').innerHTML='<h2>官方說法與實際查核</h2><p class="small">判斷四級：'+Object.keys(VD).map(vd).join(' ')+'；「無法查證」不代表說法錯誤。各專題報告另有更多查核。</p><div class="scroll"><table class="stack"><thead><tr><th>項目</th><th>官方或當事方說法</th><th>實際資料與出入</th><th>判斷</th></tr></thead><tbody>'+D.reality.map(([a,b,c,v,n])=>'<tr><td data-l="項目"><b>'+T(a)+'</b></td><td data-l="說法">'+T(b)+'</td><td data-l="實際">'+T(c)+'</td><td data-l="判斷">'+vd(v)+'<div class="small">'+T(n)+'</div></td></tr>').join('')+'</tbody></table></div>';
+  $('v-reality').innerHTML='<h2>官方說法與實際查核</h2><p class="small">判斷四級：'+Object.keys(VD).map(vd).join(' ')+'；「無法查證」不代表說法錯誤。各專題報告另有更多查核。</p><div class="scroll"><table class="stack"><thead><tr><th>項目</th><th>官方或當事方說法</th><th>實際資料與出入</th><th>判斷</th></tr></thead><tbody>'+D.reality.map(([a,b,c,v,n])=>'<tr><td data-l="項目"><b>'+T(a)+'</b></td><td data-l="說法">'+T(b)+'</td><td data-l="實際">'+T(c)+'</td><td data-l="判斷">'+vd(v)+'<div class="small">'+T(n)+'</div></td></tr>').join('')+'</tbody></table></div>'+'<h2 style="margin-top:24px">各專題報告的說法查核（'+(D.reality_all||[]).length+' 項）</h2><p class="small">依報告排列；點報告名稱看完整脈絡。</p><div class="scroll"><table class="stack"><thead><tr><th>說法</th><th>說的人</th><th>實際資料與出入</th><th>判斷</th><th>報告</th></tr></thead><tbody>'+(D.reality_all||[]).map(([a,b,c,v,n,sl])=>{const rp=D.reports.find(x=>x.slug===sl);return '<tr><td data-l="說法"><b>'+esc(plain(a))+'</b></td><td data-l="說的人">'+T(String(b).replace(/〔[^〕]*〕/g,''))+'</td><td data-l="實際">'+esc(plain(c))+'</td><td data-l="判斷">'+vd(v)+'<div class="small">'+esc(plain(n))+'</div></td><td data-l="報告">'+(rp?'<a href="#report-'+sl+'">'+esc(rp.name.replace(/_/g,' '))+'</a>':'')+'</td></tr>'}).join('')+'</tbody></table></div>';
   $('v-people').innerHTML='<h2>人物與目前去向</h2><p class="small">各專題報告列出的人物，依報告分組。黨派以事件當時為準。</p><div class="scroll"><table class="stack"><thead><tr><th>人物</th><th>職務</th><th>黨派</th><th>角色或結果</th><th>目前去向</th><th>報告</th></tr></thead><tbody>'+(D.people_all||[]).map(([a,b,c,r,e,sl])=>{const rp=D.reports.find(x=>x.slug===sl);return '<tr><td data-l="人物"><b>'+esc(a)+'</b></td><td data-l="職務">'+esc(b)+'</td><td data-l="黨派">'+T((c||'').replace(/〔[^〕]*〕/g,''))+'</td><td data-l="角色或結果">'+esc(plain(r))+'</td><td data-l="目前去向">'+esc(plain(e))+'</td><td data-l="報告">'+(rp?'<a href="#report-'+sl+'">'+esc(rp.name.replace(/_/g,' '))+'</a>':'')+'</td></tr>'}).join('')+'</tbody></table></div>';
   $('v-about').innerHTML='<h2>讀法</h2><ul>'+D.notes.map(x=>'<li>'+T(x)+'</li>').join('')+'<li>政黨標示：'+T('{dpp} {kmt} {tpp} {npp}')+'實心＝黨員或代表參選；'+T('{ldpp}')+'虛線＝無黨籍，曾受該黨政府任命，不代表個人立場。</li><li>證據層級：'+Object.values(LV).map(x=>'<span class="lv">'+x+'</span>').join(' ')+'</li></ul><h2>仍待釐清</h2><ol>'+D.open.map(x=>'<li>'+T(x)+'</li>').join('')+'</ol><h2>更新紀錄</h2><ul>'+(D.updates||[]).slice().reverse().map(([d,t])=>'<li><b>'+esc(d)+'</b>　'+T(t)+'</li>').join('')+'</ul><h2>總來源清單</h2><ol class="srcs">'+D.sources.map((s,i)=>srcLi(s,i+1,'s')).join('')+'</ol>';
 }
