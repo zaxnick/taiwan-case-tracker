@@ -54,6 +54,7 @@ main{padding:18px 0 60px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
 .chip{font:inherit;font-size:14px;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
 .chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+mark{background:#fde68a;color:inherit;padding:0 1px;border-radius:2px}
 .chip em{font-style:normal;opacity:.75;margin-left:4px;font-variant-numeric:tabular-nums}
 .tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0 4px}
 .tools input,.tools select{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
@@ -338,27 +339,47 @@ function drawReport(slug){
   if(RC[slug]){show(RC[slug]);return}
   fetch('reports/'+slug+'.json').then(r=>r.json()).then(R=>{RC[slug]=R;if(location.hash==='#report-'+slug)show(R)}).catch(()=>{$('repBody').innerHTML='<p class="mute">報告載入失敗，請重新整理。</p>'});
 }
-let RF={c:'',q:''};
-function drawReports(){
+let RF={c:'',q:''},SIDX=null,SIDXP=null;
+function loadSearch(){if(!SIDXP)SIDXP=fetch('search.json').then(r=>r.json()).then(j=>{SIDX=j;drawReportResults()}).catch(()=>{SIDX={}});return SIDXP}
+function repCats(){
   const cats=(D.report_cats||[]).map(c=>({name:c[0],kind:c[1],slugs:c[2]}));
   const inCat=new Set(cats.flatMap(c=>c.slugs)),rest=D.reports.filter(r=>!inCat.has(r.slug)).map(r=>r.slug);
-  if(rest.length)cats.push({name:'其他',kind:'',slugs:rest});
-  const bySlug=Object.fromEntries(D.reports.map(r=>[r.slug,r]));
-  const q=RF.q.trim().toLowerCase(),hit=r=>!q||(r.name+' '+r.subtitle).toLowerCase().includes(q);
-  const card=r=>'<a class="cc" href="#report-'+r.slug+'" style="--tc:var(--acc)"><h4>'+esc(r.name.replace(/_/g,' '))+'</h4><div class="ln" style="-webkit-line-clamp:3">'+esc(r.subtitle)+'</div></a>';
-  const chip=(v,label,n)=>'<button class="chip" data-v="'+esc(v)+'" aria-pressed="'+(RF.c===v)+'">'+esc(label)+'<em>'+n+'</em></button>';
-  let groups='',shown=0;
-  cats.forEach(c=>{if(RF.c&&RF.c!==c.name)return;const rs=c.slugs.map(s=>bySlug[s]).filter(r=>r&&hit(r));if(!rs.length)return;shown+=rs.length;
-    groups+='<h3 style="margin-top:18px">'+esc(c.name)+' <span class="mute" style="font-weight:400;font-size:14px">'+(c.kind?esc(c.kind)+'｜':'')+rs.length+' 份</span></h3><div class="cards">'+rs.map(card).join('')+'</div>'});
-  const el=$('v-reports');const had=document.activeElement&&document.activeElement.id==='rq';
+  if(rest.length)cats.push({name:'其他',kind:'',slugs:rest});return cats}
+function drawReports(){
+  const el=$('v-reports');
   el.innerHTML='<h2>專題報告</h2><p class="mute">和 PDF 報告同樣深度：背景、時間軸、數字、官方說法查核、人物去向、各方立場與完整來源。</p>'+
     '<div class="cards"><a class="cc" href="#report-tracker" style="--tc:var(--acc)"><h4>'+esc(D.name)+'（總覽）</h4><div class="ln">所有案件的總覽報告：偵查時長、刑度變化、說法查核與人物</div></a></div>'+
-    '<div class="tools" style="margin-top:12px"><input id="rq" type="search" placeholder="搜尋報告：人名、政策、關鍵字" aria-label="搜尋報告" value="'+esc(RF.q)+'"><span class="count">'+shown+' / '+D.reports.length+' 份</span></div>'+
-    '<div class="chips" aria-label="報告分類">'+chip('','全部',D.reports.length)+cats.map(c=>chip(c.name,c.name,c.slugs.length)).join('')+'</div>'+
-    (groups||'<p class="mute">沒有符合的報告。</p>');
-  el.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{RF.c=b.dataset.v;drawReports()}));
-  const inp=$('rq');inp.addEventListener('input',()=>{RF.q=inp.value;drawReports()});
-  if(had){inp.focus();inp.setSelectionRange(inp.value.length,inp.value.length)}
+    '<div class="tools" style="margin-top:12px"><input id="rq" type="search" enterkeyhint="search" placeholder="搜尋報告內容：人名、罪名、金額、關鍵字" aria-label="搜尋報告內容"><span class="count" id="rcount"></span></div>'+
+    '<div class="chips" id="rchips" aria-label="報告分類"></div><div id="rres"></div>';
+  const inp=$('rq');inp.value=RF.q;
+  const upd=()=>{RF.q=inp.value;if(RF.q.trim())loadSearch();drawReportResults()};
+  inp.addEventListener('input',e=>{if(!e.isComposing)upd()});
+  inp.addEventListener('compositionend',upd);
+  inp.addEventListener('focus',loadSearch,{once:true});
+  drawReportResults();
+}
+function drawReportResults(){
+  if(!$('rres'))return;
+  const cats=repCats(),bySlug=Object.fromEntries(D.reports.map(r=>[r.slug,r]));
+  const terms=RF.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const body=r=>((r.name+' '+r.subtitle)+' '+((SIDX&&SIDX[r.slug])||'')).toLowerCase();
+  const hit=r=>!terms.length||terms.every(t=>body(r).includes(t));
+  const snip=r=>{if(!terms.length)return '';const txt=(SIDX&&SIDX[r.slug])||'',low=txt.toLowerCase(),t=terms[0],i=low.indexOf(t);
+    if(i<0)return '';
+    const s=Math.max(0,i-30),seg=txt.slice(s,i+t.length+50);
+    let out=esc(seg);terms.forEach(k=>{out=out.replace(new RegExp(k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'gi'),m=>'<mark>'+m+'</mark>')});
+    return '<div class="small" style="margin-top:6px;color:var(--ink)">'+(s>0?'…':'')+out+'…</div>'};
+  const card=r=>'<a class="cc" href="#report-'+r.slug+'" style="--tc:var(--acc)"><h4>'+esc(r.name.replace(/_/g,' '))+'</h4><div class="ln" style="-webkit-line-clamp:3">'+esc(r.subtitle)+'</div>'+snip(r)+'</a>';
+  let groups='',shown=0;const cnt={};
+  cats.forEach(c=>{const rs=c.slugs.map(s=>bySlug[s]).filter(r=>r&&hit(r));cnt[c.name]=rs.length;
+    if(RF.c&&RF.c!==c.name||!rs.length)return;shown+=rs.length;
+    groups+='<h3 style="margin-top:18px">'+esc(c.name)+' <span class="mute" style="font-weight:400;font-size:14px">'+(c.kind?esc(c.kind)+'｜':'')+rs.length+' 份</span></h3><div class="cards">'+rs.map(card).join('')+'</div>'});
+  const tot=Object.values(cnt).reduce((a,b)=>a+b,0);
+  const chip=(v,label,n)=>'<button class="chip" data-v="'+esc(v)+'" aria-pressed="'+(RF.c===v)+'">'+esc(label)+'<em>'+n+'</em></button>';
+  $('rchips').innerHTML=chip('','全部',tot)+cats.filter(c=>!terms.length||cnt[c.name]||RF.c===c.name).map(c=>chip(c.name,c.name,cnt[c.name])).join('');
+  $('rchips').querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{RF.c=b.dataset.v;drawReportResults()}));
+  $('rcount').textContent=(terms.length&&!SIDX?'載入全文中… ':'')+shown+' / '+D.reports.length+' 份';
+  $('rres').innerHTML=groups||'<p class="mute">沒有符合的報告。可以換個關鍵字，或少打幾個字。</p>';
 }
 function drawStatic(){
   SP='s';
