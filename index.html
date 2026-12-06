@@ -332,7 +332,7 @@ function drawReport(slug){
   const el=$('v-report');
   const meta=slug==='tracker'?{name:'詐騙相關案件總覽',subtitle:D.subtitle}:D.reports.find(x=>x.slug===slug);
   if(!meta){location.hash='reports';return}
-  const isP=(D.policy_slugs||[]).includes(slug);el.innerHTML='<a class="back" href="#'+(isP?'policy':'reports')+'">← 回'+(isP?'政策議題':'案件與報告')+'</a><div class="dhead"><h2>'+esc(meta.name.replace(/_/g,' '))+'</h2>'+ptags(slug)+'<p class="mute" style="margin:0">'+esc(meta.subtitle)+'</p></div><div class="rep" id="repBody"><p class="mute">載入中…</p></div>';
+  const isP=(D.policy_slugs||[]).includes(slug);el.innerHTML=(slug==='tracker'?'<a class="back" href="#report-scam">← 回詐騙與打詐政策</a>':'<a class="back" href="#'+(isP?'policy':'reports')+'">← 回'+(isP?'政策議題':'案件與報告')+'</a>')+'<div class="dhead"><h2>'+esc(meta.name.replace(/_/g,' '))+'</h2>'+ptags(slug)+'<p class="mute" style="margin:0">'+esc(meta.subtitle)+(slug==='scam'?'</p><a class="tklink" style="margin-top:10px" href="#report-tracker"><b>延伸：詐騙與洗錢案件總表</b><span>各案偵查時長、刑度、人物去向</span><i>→</i></a><p style="margin:0">':'')+'</p></div><div class="rep" id="repBody"><p class="mute">載入中…</p></div>';
   const show=R=>{$('repBody').innerHTML=repHTML(R,slug);$('repBody').querySelectorAll('[data-jump]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.getElementById(a.dataset.jump)?.scrollIntoView({behavior:'smooth'})}))};
   if(slug==='tracker'){show(D);return}
   if(RC[slug]){show(RC[slug]);return}
@@ -381,7 +381,7 @@ function drawLibResults(mode){
      '<span class="tag">'+esc(catOfI(r))+'</span>'+(row?'<span class="tag">'+esc(row[3])+'</span>':'')+(c?vd(c.v):'')+
      '<div class="ln" style="-webkit-line-clamp:3">'+esc(r.subtitle)+'</div>'+(row&&row[7]?'<div class="ln"><b>人身與執行</b>　'+esc(plain(row[7]))+'</div>':'')+snip(r)+'</a>'};
   const order=P?PSTAGES:STAGES.filter(x=>x!=='政策追蹤');const allSt=[...order,'其他'];
-  const tk=vis.find(r=>r._t);$(mode+'-res').innerHTML=(tk?'<a class="tklink" href="#report-tracker"><b>詐騙與洗錢案件總表</b><span>各案偵查時長、刑度變化、人物去向一次看</span><i>→</i></a>':'')+allSt.map(sg=>{const g=vis.filter(r=>stOfI(r)===sg);if(!g.length)return '';
+  const tk=vis.find(r=>r._t);$(mode+'-res').innerHTML=(tk&&st.c==='打詐政策與詐騙案'?'<a class="tklink" href="#report-tracker"><b>本類案件總表</b><span>詐騙與洗錢各案的偵查時長、刑度變化、人物去向並排比較</span><i>→</i></a>':'')+allSt.map(sg=>{const g=vis.filter(r=>stOfI(r)===sg);if(!g.length)return '';
     return '<div class="grp"><h3>'+esc(sg)+'<small>'+g.length+(P?' 項':' 案')+'</small></h3><div class="cards">'+g.map(card).join('')+'</div></div>'}).join('')||'<p class="mute">沒有符合的項目。可以換個條件或關鍵字。</p>';
   const cnt=(f)=>items.filter(r=>okQ(r)&&f(r)).length;
   const chip=(key,v,label,n)=>'<button class="chip" data-k="'+key+'" data-v="'+esc(v)+'" aria-pressed="'+(st[key]===v)+'">'+esc(label)+'<em>'+n+'</em></button>';
