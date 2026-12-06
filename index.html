@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>台灣案件與議題追蹤</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 法院卷宗室的冷靜與精確；結論先行，每句有出處。
+   IDEA: 卷宗架——每個案件一份卷宗，按程序階段排列，點開才看細節。
+   PICTURE: 首頁的「程序階段架」與卷宗卡片；詳情與專題報告一次只顯示一份。
+   COLOUR+TYPE: 白紙、墨黑、深青 #0f6e68 唯一強調；政黨色只用在政黨標籤。Noto Sans TC。
+   LAYOUT: 頂部標題與分頁列 → 一次一個畫面；手機單欄，電腦 2–3 欄卡片。 */
+:root{color-scheme:light dark;--bg:light-dark(#f6f7f5,#101518);--card:light-dark(#fff,#182026);--ink:light-dark(#151b20,#e8ecee);--mute:light-dark(#5a6670,#9aa7b0);--line:light-dark(#dfe3e2,#2a343b);--acc:light-dark(#0f6e68,#4cc2b8);--accbg:light-dark(#e3f1ef,#123230);--zone:light-dark(#eef1ee,#151d22)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans TC",system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+h1{font-size:clamp(26px,4vw,40px);line-height:1.12;margin:0 0 6px;font-weight:900;text-wrap:balance}
+h2{font-size:clamp(21px,2.6vw,26px);line-height:1.25;margin:28px 0 8px}
+h3{font-size:17px;margin:20px 0 8px}
+p{margin:0 0 10px}.mute{color:var(--mute)}.small{font-size:13.5px;color:var(--mute)}
+a{color:var(--acc)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--card);border-bottom:1px solid var(--line);padding:22px 0 0}
+.meta{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13.5px;color:var(--mute);margin:6px 0 14px}
+.nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin:0 calc(-1*max(4vw,16px));padding:0 max(4vw,16px)}
+.nav::-webkit-scrollbar{display:none}
+.nav a{flex:none;padding:10px 14px;min-height:44px;display:flex;align-items:center;text-decoration:none;color:var(--mute);font-weight:500;border-bottom:3px solid transparent;white-space:nowrap}
+.nav a[aria-current=page]{color:var(--ink);border-bottom-color:var(--acc)}
+.nav a:focus-visible{outline:2.5px solid var(--acc);outline-offset:-2px}
+</style>
+<header class="top"><div class="wrap">
+ <h1>台灣案件與議題追蹤</h1>
+ <p class="mute" id="sub" style="max-width:62ch">載入中…</p>
+ <div class="meta" id="meta"></div>
+ <nav class="nav" aria-label="分頁">
+  <a href="#list">案件總覽</a><a href="#reports">專題報告</a><a href="#stats">比重與黨籍</a><a href="#reality">說法查核</a><a href="#people">人物去向</a><a href="#ask">想追的議題</a><a href="#about">讀法與來源</a>
+ </nav>
+</div></header>
+
+<style>
+main{padding:18px 0 60px}
+.view{display:none}.view.on{display:block}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px;margin:4px 0 18px}
+.kpi{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:8px;padding:10px 14px}
+.kpi i{display:block;font-style:normal;font-size:13px;color:var(--mute);margin-bottom:2px}.kpi b{display:block;font-size:24px;line-height:1.2;font-variant-numeric:tabular-nums}.kpi span{font-size:13.5px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{font:inherit;font-size:14px;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.chip em{font-style:normal;opacity:.75;margin-left:4px;font-variant-numeric:tabular-nums}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0 4px}
+.tools input,.tools select{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.tools input{flex:1 1 240px}
+.count{font-size:13.5px;color:var(--mute)}
+.grp{margin-top:22px}.grp>h3{display:flex;align-items:baseline;gap:8px;margin:0 0 10px;font-size:18px}.grp>h3 small{color:var(--mute);font-weight:400;font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:12px}
+.cc{display:block;text-align:left;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--tc,#888);border-radius:8px;padding:12px 14px;cursor:pointer;text-decoration:none}
+.cc:hover{border-color:var(--acc);border-left-color:var(--tc,#888)}
+.cc:focus-visible{outline:2.5px solid var(--acc);outline-offset:2px}
+.cc h4{margin:0 0 6px;font-size:16.5px;line-height:1.35}
+.cc .ln{font-size:14px;color:var(--mute);margin-top:4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cc .ln b{color:var(--ink);font-weight:500}
+.tag{display:inline-block;font-size:12.5px;padding:1px 8px;border-radius:9px;background:var(--zone);color:var(--mute);margin:0 4px 4px 0;white-space:nowrap}
+.pt{display:inline-block;font-size:12.5px;font-weight:700;padding:0 7px;border-radius:9px;color:#fff;white-space:nowrap;margin-right:3px}
+.pt.dpp{background:#1b9431}.pt.kmt{background:#1f3a93}.pt.tpp{background:#1a9c9c}.pt.npp{background:#c79a00}
+.pt.ldpp{background:none;color:#1b7a2c;border:1.5px dashed #1b9431}.pt.lkmt{background:none;color:#1f3a93;border:1.5px dashed #1f3a93}
+.lv{display:inline-block;font-size:12px;padding:0 6px;border-radius:4px;border:1px solid var(--line);color:var(--mute);white-space:nowrap}
+.vd{display:inline-block;font-size:12.5px;font-weight:700;padding:1px 8px;border-radius:9px;color:#fff;white-space:nowrap}
+.v1{background:#1a6e6a}.v2{background:#a87a06}.v3{background:#b23b3b}.v4{background:#6b7780}
+sup.sr a{text-decoration:none;font-size:11px;font-weight:700;margin-left:1px}
+</style>
+<main class="wrap">
+ <section class="view" id="v-list">
+  <div class="kpis" id="kpis"></div>
+  <div class="tools">
+   <input id="q" type="search" placeholder="搜尋案件、人物、告發人、罪名" aria-label="搜尋">
+   <select id="fParty" aria-label="政治人物"><option value="">政治人物：全部</option><option value="pol">只看涉及政治人物</option><option value="kmt">國民黨</option><option value="dpp">民進黨</option><option value="tpp">民眾黨</option><option value="npp">時代力量</option><option value="ldpp">民進黨政府任命</option><option value="none">無黨籍</option><option value="no">不涉及政治人物</option></select>
+   <span class="count" id="count"></span>
+  </div>
+  <div class="chips" id="fDomain" aria-label="領域"></div>
+  <div class="chips" id="fStage" aria-label="程序階段"></div>
+  <div id="groups"></div>
+ </section>
+
+<style>
+.back{display:inline-flex;align-items:center;min-height:44px;font-weight:500;text-decoration:none}
+.dhead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:6px 0 14px}
+.dhead h2{margin:0 0 8px}
+.dl{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:0;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.dl dt,.dl dd{margin:0;padding:10px 14px;border-bottom:1px solid var(--line)}
+.dl dt{color:var(--mute);font-size:14px;background:var(--zone)}
+.dl dt:last-of-type,.dl dd:last-of-type{border-bottom:0}
+@media(max-width:760px){.dl{display:block;padding:12px 14px}.dl dt{display:inline;border:0;padding:0;background:none;font-weight:700;color:var(--acc);font-size:14px}.dl dt::after{content:'：'}.dl dd{display:inline;border:0;padding:0}.dl dd::after{content:'';display:block;height:9px}.dl dd:last-of-type::after{height:0}}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 18px;border-radius:8px;border:0;background:var(--acc);color:#fff;font:inherit;font-weight:700;cursor:pointer;text-decoration:none;margin:6px 8px 6px 0}
+.btn.alt{background:none;color:var(--acc);border:1.5px solid var(--acc)}
+.btn:focus-visible{outline:2.5px solid var(--ink);outline-offset:2px}
+.srcs{font-size:14px;padding-left:1.8em}.srcs li{margin-bottom:6px;overflow-wrap:anywhere}.srcs li.hit{background:var(--accbg);border-radius:4px}
+</style>
+ <section class="view" id="v-item"></section>
+
+<style>
+.rep h2{border-top:1px solid var(--line);padding-top:20px}
+.toc{display:flex;gap:6px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:thin}
+.toc a{flex:none;font-size:14px;padding:6px 12px;border-radius:16px;background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--ink);white-space:nowrap}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}@media(max-width:820px){.two{grid-template-columns:1fr}}
+.box{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:6px;padding:12px 14px;margin:10px 0;font-size:15px}
+.box ul{margin:6px 0 0;padding-left:1.3em}
+.br{display:grid;grid-template-columns:minmax(6em,10em) minmax(0,1fr) auto;gap:8px;align-items:center;font-size:14px;margin:6px 0}
+.br .tr{height:12px;background:var(--zone);border-radius:3px}.br .f{height:100%;background:var(--acc);border-radius:0 4px 4px 0}.br b{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.stk{display:flex;height:22px;border-radius:4px;overflow:hidden;margin:6px 0}.stk div+div{border-left:2px solid var(--card)}
+.tl{list-style:none;margin:0;padding:0 0 0 14px;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 12px 12px;font-size:15px}
+.tl li::before{content:"";position:absolute;left:-21px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--acc)}
+.tl time{font-weight:700;font-variant-numeric:tabular-nums;margin-right:6px}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:14.5px;border:1px solid var(--line);border-radius:8px}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:500;background:var(--zone)}
+.scroll{overflow-x:auto;container-type:inline-size;margin:8px 0 14px}
+.stack td:first-child{min-width:6.5em}
+.stack td{line-height:1.6}
+.tlsvg{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin:8px 0 14px}.tlsvg svg{display:block;width:100%;height:auto}
+@media (max-width:760px){.tlsvg{display:none}}
+@media (min-width:761px){ol.tl.has-svg{display:none}}
+.stack td.tiny{white-space:nowrap}
+@container (max-width:900px){
+ .scroll table.stack{border:0;background:none}
+ .stack thead{display:none}
+ .stack,.stack tbody{display:block}
+ .stack tr{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+ .stack td{display:block;border:0;padding:0;min-width:0}
+ .stack td+td{margin-top:6px}
+ .stack td::before{content:attr(data-l) "：";color:var(--acc);font-size:13.5px;font-weight:700}
+ .stack td.nil{display:none}
+ .stack td.short{display:inline-block;margin:6px 16px 0 0}
+ .stack td.short+td:not(.short){margin-top:8px}
+ .stack td:first-child{font-size:16.5px;font-weight:700}
+ .stack td:first-child::before{display:none}
+ .stack td:empty{display:none}
+}
+</style>
+ <section class="view" id="v-reports"></section>
+ <section class="view" id="v-report"></section>
+ <section class="view" id="v-stats"></section>
+ <section class="view" id="v-reality"></section>
+ <section class="view" id="v-people"></section>
+
+<style>
+.ask{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}@media(max-width:820px){.ask{grid-template-columns:1fr}}
+@media (max-width:760px){
+ .scroll table.stack{border:0;background:none}
+ .stack thead{display:none}
+ .stack,.stack tbody{display:block}
+ .stack tr{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+ .stack td{display:block;border:0;padding:0;min-width:0}
+ .stack td+td{margin-top:6px}
+ .stack td::before{content:attr(data-l) "：";color:var(--acc);font-size:13.5px;font-weight:700}
+ .stack td.nil{display:none}
+ .stack td.short{display:inline-block;margin:6px 16px 0 0}
+ .stack td.short+td:not(.short){margin-top:8px}
+ .stack td:first-child{font-size:16.5px;font-weight:700}
+ .stack td:first-child::before{display:none}
+ .stack td:empty{display:none}
+}
+</style>
+ <section class="view" id="v-reports"></section>
+ <section class="view" id="v-report"></section>
+ <section class="view" id="v-stats"></section>
+ <section class="view" id="v-reality"></section>
+ <section class="view" id="v-people"></section>
+
+<style>
+.ask{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}@media(max-width:820px){.ask{grid-template-columns:1fr}}
+.form{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--acc);border-radius:10px;padding:16px}
+.form label{display:block;font-weight:700;margin:8px 0 4px;font-size:15px}
+.form textarea,.form input{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.form textarea{min-height:120px;resize:vertical}
+.msg{font-size:14px;color:var(--mute);margin-top:6px;min-height:1.5em}
+.mine{list-style:none;padding:0;margin:8px 0 0}.mine li{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-bottom:8px;display:flex;gap:10px;justify-content:space-between;align-items:flex-start}
+.mine li p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}.mine li .small{margin-top:4px}
+.del{flex:none;font:inherit;font-size:14px;min-height:40px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:#b23b3b;cursor:pointer}
+</style>
+ <section class="view" id="v-ask">
+  <h2>想追的議題或發現錯誤</h2>
+  <div class="ask">
+   <div>
+    <p>告訴我們想追的案件、想查證的說法，或你發現的錯誤。每週整理一次；符合收案標準的會用同一套欄位加入，並寫進「更新紀錄」。</p>
+    <p class="small">收案標準（各黨一致）：涉及民代、政務官或政黨人物；重大公共安全事故；影響全國的食安、公衛或進口政策；金額 1 億以上或被害人 100 人以上；官方說法與實際資料明顯有出入。請盡量附新聞或判決連結。</p>
+    <div id="askAlt"></div>
+   </div>
+   <div>
+    <form class="form" id="askForm">
+     <label for="askText">議題或更正內容</label>
+     <textarea id="askText" maxlength="2000" placeholder="例如：想追某某案的二審結果；或某頁某句的數字有誤"></textarea>
+     <label for="askLink">相關連結（選填）</label>
+     <input id="askLink" type="url" inputmode="url" placeholder="https://">
+     <button class="btn" type="submit" id="askSend">送出</button><button class="btn alt" type="button" id="askCancel">清除</button>
+     <div class="msg" id="askMsg" role="status"></div>
+    </form>
+    <h3 id="mineTitle" hidden>你送出的留言</h3>
+    <ul class="mine" id="mine"></ul>
+    <h3 id="allTitle" hidden>所有留言（只有擁有者看得到）</h3>
+    <ul class="mine" id="all"></ul>
+   </div>
+  </div>
+ </section>
+ <section class="view" id="v-about"></section>
+</main>
+
+<script>
+{
+new MutationObserver(()=>{for(const td of document.querySelectorAll('.stack td:not([data-t])')){td.dataset.t='1';if(/^[—\-\s]*$/.test(td.textContent))td.classList.add('nil');else{const n=td.textContent.trim().length;if(n<=7)td.classList.add('tiny');if(td.previousElementSibling&&n<=22)td.classList.add('short')}}}).observe(document.body,{childList:true,subtree:true});
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const PN={dpp:'民進黨',kmt:'國民黨',tpp:'民眾黨',npp:'時代力量',ldpp:'民進黨政府任命',lkmt:'國民黨政府任命'};
+const LV={L1:'判決',L2:'起訴',L3:'監察院',L4:'官方說法',L5:'指控'};
+const VD={'相符':'v1','部分相符':'v2','有落差':'v3','無法查證':'v4'};
+const STAGES=['偵查中','一審中','已判未確定','部分確定','全案確定','政策追蹤'];
+const TC=['#0f6e68','#c0562a','#5b5fc7','#a87a06','#7a8691','#2c8fbf','#b23b6a'];
+let SP='s';
+function T(s){
+  let h=esc(s).replace(/&lt;(\/?b|br)&gt;/g,'<$1>');
+  h=h.replace(/〔([0-9,，–\- ]+)〕/g,(m,g)=>'<sup class="sr">'+g.split(/[,，]/).map(x=>{x=x.trim();const n=x.split(/[–-]/)[0];return '<a href="#" data-src="'+SP+n+'">'+x+'</a>'}).join(',')+'</sup>');
+  h=h.replace(/\{(dpp|kmt|tpp|npp|ldpp|lkmt)\}/g,(m,k)=>'<span class="pt '+k+'">'+PN[k]+'</span>');
+  h=h.replace(/\[(L[1-5])\]/g,(m,k)=>'<span class="lv">'+LV[k]+'</span>');
+  return h;
+}
+const plain=s=>String(s??'').replace(/〔[^〕]*〕/g,'').replace(/\{(\w+)\}/g,(m,k)=>PN[k]||'').replace(/<[^>]+>/g,'');
+const cites=strs=>{const n=new Set();strs.forEach(s=>String(s).replace(/〔([0-9,，–\- ]+)〕/g,(m,g)=>{g.split(/[,，]/).forEach(x=>{const [a,b]=x.trim().split(/[–-]/).map(Number);if(a){for(let i=a;i<=(b||a);i++)n.add(i)}})}));return [...n].sort((a,b)=>a-b)};
+const srcLi=(s,i,p)=>{const k=s.lastIndexOf(' http');const t=k>0?s.slice(0,k):s,u=k>0?s.slice(k+1):'';return '<li value="'+i+'" id="'+p+i+'">'+esc(t)+(u&&/^https:\/\//.test(u)?' <a href="'+esc(u)+'" rel="noopener">'+esc(u.replace(/^https?:\/\//,'').slice(0,48))+'…</a>':'')+'</li>'};
+const vd=v=>'<span class="vd '+(VD[v]||'v4')+'">'+esc(v)+'</span>';
+let D,F={stage:'',domain:'',party:'',q:''},RC={};
+function partyOf(r){const t=r[5];if(t==='—'||t==='無'||(t.startsWith('無')&&!t.startsWith('無黨籍')))return 'no';const m=t.match(/\{(dpp|kmt|tpp|npp)\}/)||t.match(/\{(ldpp|lkmt)\}/);return m?m[1]:'none'}
+const caseFor=r=>D.cases.find(c=>c.key===r[1]);
+const idOf=r=>'item-'+D.classify.rows.indexOf(r);
+
+fetch('cases.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{D=j;init()}).catch(()=>{$('sub').textContent='資料載入失敗，請重新整理。'});
+
+function init(){
+  $('sub').textContent=D.subtitle;
+  $('meta').innerHTML='<span>資料截至 '+esc(D.as_of)+'</span><span>'+D.classify.rows.length+' 項・'+D.sources.length+' 個來源</span><span>官方與在野說法都比對獨立資料</span>';
+  window.DOM=[...new Set(D.classify.rows.map(r=>r[2]))];
+  window.TCOL=Object.fromEntries(DOM.map((t,i)=>[t,TC[i%TC.length]]));
+  {const R=D.classify.rows,n=k=>R.filter(r=>r[0]===k).length,pol=n('政策追蹤'),poli=R.filter(r=>!/^(無($|（)|—|$)/.test((r[5]||'').trim())).length,cats=(D.report_cats||[]).length;
+   const t=[['追蹤項目',R.length+' 項','案件 '+(R.length-pol)+'、政策 '+pol+'；涉及政治人物或政務官 '+poli+' 項'],
+     ['判決確定',(n('全案確定')+n('部分確定'))+' 項','全案確定 '+n('全案確定')+'、部分確定 '+n('部分確定')],
+     ['偵查或審理中',(n('偵查中')+n('一審中')+n('已判未確定'))+' 項','偵查 '+n('偵查中')+'、一審 '+n('一審中')+'、已判未確定 '+n('已判未確定')],
+     ['專題報告',D.reports.length+' 份','分 '+cats+' 類，可在「專題報告」篩選']];
+   $('kpis').innerHTML=t.map(([l,a,b])=>'<div class="kpi"><i>'+esc(l)+'</i><b>'+esc(a)+'</b><span>'+esc(b)+'</span></div>').join('');}
+  $('q').addEventListener('input',e=>{F.q=e.target.value.trim();drawList()});
+  $('fParty').addEventListener('change',e=>{F.party=e.target.value;drawList()});
+  document.addEventListener('click',e=>{const a=e.target.closest('[data-src]');if(!a)return;e.preventDefault();const id=a.dataset.src;
+    const go=el=>{document.querySelectorAll('li.hit').forEach(x=>x.classList.remove('hit'));el.classList.add('hit');el.scrollIntoView({block:'center',behavior:'smooth'})};
+    const here=document.querySelector('.view.on [id="'+id+'"]');if(here){go(here);return}
+    if(id.startsWith('s')&&!id.startsWith('s-')){location.hash='about';setTimeout(()=>{const el=document.querySelector('#v-about [id="'+id+'"]');if(el)go(el)},80)}});
+  drawStatic();drawList();route();
+  window.addEventListener('hashchange',route);
+  initAsk();
+}
+function route(){
+  const h=location.hash.slice(1)||'list';let v=h;
+  if(h.startsWith('item-')){v='item';drawItem(+h.slice(5))}
+  else if(h.startsWith('report-')){v='report';drawReport(h.slice(7))}
+  if(!$('v-'+v))v='list';
+  document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
+  const tab={item:'list',report:'reports'}[v]||v;
+  document.querySelectorAll('.nav a').forEach(a=>{if(a.getAttribute('href')==='#'+tab)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  if(v==='item'||v==='report')window.scrollTo(0,0);
+}
+function match(r){
+  if(F.stage&&r[0]!==F.stage)return false;if(F.domain&&r[2]!==F.domain)return false;
+  const p=partyOf(r);if(F.party==='pol'&&p==='no')return false;if(F.party&&F.party!=='pol'&&p!==F.party)return false;
+  if(F.q){const c=caseFor(r);const hay=plain(r.join(' ')+' '+(c?c.rows.map(x=>x.join(' ')).join(' '):''));if(!hay.includes(F.q))return false}
+  return true;
+}
+function chips(el,list,key,label){
+  const rows=D.classify.rows;
+  el.innerHTML='<button class="chip" type="button" data-v="" aria-pressed="'+(!F[key])+'">'+label+'<em>'+rows.length+'</em></button>'+list.map(v=>'<button class="chip" type="button" data-v="'+esc(v)+'" aria-pressed="'+(F[key]===v)+'">'+esc(v)+'<em>'+rows.filter(r=>r[key==='stage'?0:2]===v).length+'</em></button>').join('');
+  el.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{F[key]=b.dataset.v;drawList()}));
+}
+function drawList(){
+  chips($('fDomain'),DOM,'domain','全部領域');chips($('fStage'),STAGES,'stage','全部階段');
+  const vis=D.classify.rows.filter(match);
+  $('count').textContent='顯示 '+vis.length+' / '+D.classify.rows.length+' 項';
+  $('groups').innerHTML=STAGES.map(s=>{const g=vis.filter(r=>r[0]===s);if(!g.length)return '';
+    return '<div class="grp"><h3>'+s+'<small>'+g.length+' 項</small></h3><div class="cards">'+g.map(r=>{const c=caseFor(r);
+      return '<a class="cc" style="--tc:'+TCOL[r[2]]+'" href="#'+idOf(r)+'"><h4>'+esc(r[1])+'</h4><span class="tag">'+esc(r[2])+'</span><span class="tag">'+esc(r[3])+'</span>'+(c?vd(c.v):'')+
+      '<div class="ln"><b>當事人</b>　'+esc(plain(r[4]))+'</div>'+(partyOf(r)!=='no'?'<div class="ln"><b>政治人物</b>　'+T(r[5].replace(/〔[^〕]*〕/g,''))+'</div>':'')+
+      '<div class="ln"><b>下一步</b>　'+esc(plain(r[8]))+'</div></a>'}).join('')+'</div></div>'}).join('')||'<p class="mute">沒有符合條件的項目。</p>';
+}
+function drawItem(i){
+  const r=D.classify.rows[i];if(!r){location.hash='list';return}
+  SP='s';const c=caseFor(r);const H=D.classify.head;
+  const links=(D.links||{})[r[1]]||[];
+  const used=cites([...r,...(c?c.rows.flat():[])]);
+  $('v-item').innerHTML='<a class="back" href="#list">← 回案件總覽</a><div class="dhead"><h2>'+esc(r[1])+'</h2><span class="tag">'+esc(r[0])+'</span><span class="tag">'+esc(r[2])+'</span><span class="tag">'+esc(r[3])+'</span>'+(c?vd(c.v):'')+
+    (links.length?'<div>'+links.map(s=>{const rp=D.reports.find(x=>x.slug===s);return rp?'<a class="btn" href="#report-'+s+'">閱讀完整專題報告：'+esc(rp.name.replace(/_/g,' '))+'</a>':''}).join('')+'</div>':'')+'</div>'+
+    '<h3>分類摘要</h3><dl class="dl">'+H.slice(3).map((h,k)=>'<dt>'+esc(h)+'</dt><dd>'+T(r[k+3])+'</dd>').join('')+'</dl>'+
+    (c&&c.rows.some(([k,v])=>!r.includes(v))?'<h3>卷宗：詳細欄位</h3><dl class="dl">'+c.rows.filter(([k,v])=>!r.includes(v)).map(([k,v])=>'<dt>'+esc(k)+'</dt><dd>'+T(v)+'</dd>').join('')+'</dl>':'')+
+    '<h3>本項引用的來源</h3><ol class="srcs">'+used.map(n=>D.sources[n-1]?srcLi(D.sources[n-1],n,'s'):'').join('')+'</ol>'+
+    '<p class="small">起訴、聲押都是檢方主張，判決確定前推定無罪。「未查到」不等於「沒有」。</p>';
+}
+function blk(b){
+  if(b.type==='bars'){const mx=Math.max(...b.items.map(x=>x[2]));return '<h3>'+T(b.title)+'</h3>'+b.items.map(([l,vs,v])=>'<div class="br"><span>'+esc(l)+'</span><div class="tr"><div class="f" style="width:'+(v/mx*100).toFixed(1)+'%"></div></div><b>'+esc(vs)+'</b></div>').join('')+(b.note?'<p class="small">'+T(b.note)+'</p>':'')}
+  if(b.type==='stack'){const tot=b.items.reduce((a,x)=>a+x[1],0),C=['#0f6e68','#c0562a','#5b5fc7'];return '<h3>'+T(b.title)+'</h3><div class="stk">'+b.items.map(([l,v],i)=>'<div style="width:'+(v/tot*100).toFixed(1)+'%;background:'+C[i%3]+'"></div>').join('')+'</div><div class="small">'+b.items.map(([l,v],i)=>'<span style="margin-right:12px"><i style="display:inline-block;width:10px;height:10px;border-radius:2px;background:'+C[i%3]+';margin-right:4px"></i>'+esc(l)+'</span>').join('')+'</div>'+(b.note?'<p class="small">'+T(b.note)+'</p>':'')}
+  if(b.type==='box')return '<div class="box">'+T(b.text)+'</div>';
+  if(b.type==='table')return '<h3>'+T(b.title)+'</h3><div class="scroll"><table class="'+(b.head.length>=2?'stack':'')+'"><thead><tr>'+b.head.map(h=>'<th>'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+b.rows.map(r=>'<tr>'+r.map((x,i)=>'<td data-l="'+esc(b.head[i]||'')+'">'+T(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+  return '';
+}
+function repHTML(R,slug){
+  SP='r'+slug+'-';
+  const sec=[];const add=(id,t,h)=>{if(h)sec.push(['r'+slug+'-'+id,t,h])};
+  add('sum','重點',(R.kpis?'<div class="kpis">'+R.kpis.map(([a,b])=>'<div class="kpi"><b>'+esc(a)+'</b><span>'+T(b)+'</span></div>').join('')+'</div>':'')+(R.conclusion||[]).map(([a,b])=>'<p><b>'+esc(a)+'：</b>'+T(b)+'</p>').join(''));
+  add('bg','背景與制度',(R.bg_left||R.bg_right)?'<div class="two"><div>'+(R.bg_left||[]).map(([a,b])=>'<h3>'+esc(a)+'</h3><p>'+T(b)+'</p>').join('')+'</div><div>'+(R.bg_right||[]).map(([a,xs])=>'<div class="box"><b>'+T(a)+'</b><ul>'+xs.map(x=>'<li>'+T(x)+'</li>').join('')+'</ul></div>').join('')+'</div></div>':'');
+  add('tl','時間軸',(R.timelines||[]).map(t=>'<h3>'+esc(t.title)+'</h3><p class="small">'+T(t.lead||'')+'</p>'+(t.svg?'<div class="tlsvg">'+t.svg+'<p class="small">點的顏色＝證據層級：判決（深）、起訴（橘）、監察院（綠）、官方說法（灰）、指控（淺灰）；政黨色塊標示事件主角所屬政黨。出處編號見下方清單。</p></div>':'')+'<ol class="tl'+(t.svg?' has-svg':'')+'">'+[...t.events].sort((a,b)=>a[0]<b[0]?-1:1).map(e=>'<li><time>'+esc(e[0])+'</time><span class="tag">'+esc(e[1])+'</span>'+(e[3]?'<span class="lv">'+LV[e[3]]+'</span> ':'')+(e[4]?'<span class="pt '+esc(e[4])+'">'+PN[e[4]]+'</span>':'')+T(e[2])+'</li>').join('')+'</ol>'+(t.note?'<div class="box">'+T(t.note)+'</div>':'')).join(''));
+  add('num','數字',(R.numbers||[]).map(n=>'<h3 style="font-size:18px">'+esc(n.title)+'</h3><p class="small">'+T(n.lead||'')+'</p>'+(n.cols.length>1?'<div class="two">'+n.cols.map(c=>'<div>'+c.map(blk).join('')+'</div>').join('')+'</div>':n.cols[0].map(blk).join(''))).join(''));
+  add('cases','案件卷宗',(R.cases&&slug==='tracker')?'<p class="small">每案的完整欄位請從「案件總覽」點進去看。</p>':'');
+  add('real','官方說法與實際',(R.reality||[]).length?'<p class="small">判斷四級：'+Object.keys(VD).map(vd).join(' ')+'；「無法查證」不代表說法錯誤。</p><div class="scroll"><table class="stack"><thead><tr><th>項目</th><th>官方或當事方說法</th><th>實際資料與出入</th><th>判斷</th></tr></thead><tbody>'+R.reality.map(([a,b,c,v,n])=>'<tr><td data-l="項目"><b>'+T(a)+'</b></td><td data-l="說法">'+T(b)+'</td><td data-l="實際">'+T(c)+'</td><td data-l="判斷">'+vd(v)+'<div class="small">'+T(n)+'</div></td></tr>').join('')+'</tbody></table></div>':'');
+  add('ppl','人物與去向',(R.people||[]).length?'<div class="scroll"><table class="stack"><thead><tr><th>人物</th><th>職務</th><th>黨派</th><th>角色</th><th>結果與去向</th></tr></thead><tbody>'+R.people.map(([a,b,c,r,e])=>'<tr><td data-l="人物"><b>'+esc(a)+'</b></td><td data-l="職務">'+esc(b)+'</td><td data-l="黨派">'+(c?T(c):'—')+'</td><td data-l="角色">'+T(r)+'</td><td data-l="結果與去向">'+T(e)+'</td></tr>').join('')+'</tbody></table></div>'+(R.people_note?'<p class="small">'+T(R.people_note)+'</p>':''):'');
+  add('iss','爭點對照',(R.issues||[]).length?'<div class="scroll"><table class="stack"><thead><tr><th>爭點</th><th>指控或質疑</th><th>回應</th><th>認定</th><th>狀態</th></tr></thead><tbody>'+R.issues.map(([t,a,b,c,s])=>'<tr><td data-l="爭點"><b>'+esc(t)+'</b></td><td data-l="指控">'+T(a)+'</td><td data-l="回應">'+T(b)+'</td><td data-l="認定">'+T(c)+'</td><td data-l="狀態">'+esc(s)+'</td></tr>').join('')+'</tbody></table></div>':'');
+  add('pos','各方立場',(R.positions||[]).map(([a,xs])=>'<div class="box"><b>'+esc(a)+'</b><ul>'+xs.map(x=>'<li>'+T(x)+'</li>').join('')+'</ul></div>').join(''));
+  add('open','仍待釐清',((R.open||[]).length?'<ol>'+R.open.map(x=>'<li>'+T(x)+'</li>').join('')+'</ol>':'')+((R.notes||[]).length?'<h3>判讀提醒</h3><ul class="small">'+R.notes.map(x=>'<li>'+T(x)+'</li>').join('')+'</ul>':''));
+  add('src','來源','<ol class="srcs">'+(R.sources||[]).map((s,i)=>srcLi(s,i+1,'r'+slug+'-')).join('')+'</ol>');
+  return '<div class="toc">'+sec.map(([id,t])=>'<a href="#" data-jump="'+id+'">'+t+'</a>').join('')+'</div>'+sec.map(([id,t,h])=>'<h2 id="'+id+'">'+t+'</h2>'+h).join('');
+}
+function drawReport(slug){
+  const el=$('v-report');
+  const meta=slug==='tracker'?{name:D.name,subtitle:D.subtitle}:D.reports.find(x=>x.slug===slug);
+  if(!meta){location.hash='reports';return}
+  el.innerHTML='<a class="back" href="#reports">← 回專題報告</a><div class="dhead"><h2>'+esc(meta.name.replace(/_/g,' '))+'</h2><p class="mute" style="margin:0">'+esc(meta.subtitle)+'</p></div><div class="rep" id="repBody"><p class="mute">載入中…</p></div>';
+  const show=R=>{$('repBody').innerHTML=repHTML(R,slug);$('repBody').querySelectorAll('[data-jump]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.getElementById(a.dataset.jump)?.scrollIntoView({behavior:'smooth'})}))};
+  if(slug==='tracker'){show(D);return}
+  if(RC[slug]){show(RC[slug]);return}
+  fetch('reports/'+slug+'.json').then(r=>r.json()).then(R=>{RC[slug]=R;if(location.hash==='#report-'+slug)show(R)}).catch(()=>{$('repBody').innerHTML='<p class="mute">報告載入失敗，請重新整理。</p>'});
+}
+let RF={c:'',q:''};
+function drawReports(){
+  const cats=(D.report_cats||[]).map(c=>({name:c[0],kind:c[1],slugs:c[2]}));
+  const inCat=new Set(cats.flatMap(c=>c.slugs)),rest=D.reports.filter(r=>!inCat.has(r.slug)).map(r=>r.slug);
+  if(rest.length)cats.push({name:'其他',kind:'',slugs:rest});
+  const bySlug=Object.fromEntries(D.reports.map(r=>[r.slug,r]));
+  const q=RF.q.trim().toLowerCase(),hit=r=>!q||(r.name+' '+r.subtitle).toLowerCase().includes(q);
+  const card=r=>'<a class="cc" href="#report-'+r.slug+'" style="--tc:var(--acc)"><h4>'+esc(r.name.replace(/_/g,' '))+'</h4><div class="ln" style="-webkit-line-clamp:3">'+esc(r.subtitle)+'</div></a>';
+  const chip=(v,label,n)=>'<button class="chip" data-v="'+esc(v)+'" aria-pressed="'+(RF.c===v)+'">'+esc(label)+'<em>'+n+'</em></button>';
+  let groups='',shown=0;
+  cats.forEach(c=>{if(RF.c&&RF.c!==c.name)return;const rs=c.slugs.map(s=>bySlug[s]).filter(r=>r&&hit(r));if(!rs.length)return;shown+=rs.length;
+    groups+='<h3 style="margin-top:18px">'+esc(c.name)+' <span class="mute" style="font-weight:400;font-size:14px">'+(c.kind?esc(c.kind)+'｜':'')+rs.length+' 份</span></h3><div class="cards">'+rs.map(card).join('')+'</div>'});
+  const el=$('v-reports');const had=document.activeElement&&document.activeElement.id==='rq';
+  el.innerHTML='<h2>專題報告</h2><p class="mute">和 PDF 報告同樣深度：背景、時間軸、數字、官方說法查核、人物去向、各方立場與完整來源。</p>'+
+    '<div class="cards"><a class="cc" href="#report-tracker" style="--tc:var(--acc)"><h4>'+esc(D.name)+'（總覽）</h4><div class="ln">所有案件的總覽報告：偵查時長、刑度變化、說法查核與人物</div></a></div>'+
+    '<div class="tools" style="margin-top:12px"><input id="rq" type="search" placeholder="搜尋報告：人名、政策、關鍵字" aria-label="搜尋報告" value="'+esc(RF.q)+'"><span class="count">'+shown+' / '+D.reports.length+' 份</span></div>'+
+    '<div class="chips" aria-label="報告分類">'+chip('','全部',D.reports.length)+cats.map(c=>chip(c.name,c.name,c.slugs.length)).join('')+'</div>'+
+    (groups||'<p class="mute">沒有符合的報告。</p>');
+  el.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{RF.c=b.dataset.v;drawReports()}));
+  const inp=$('rq');inp.addEventListener('input',()=>{RF.q=inp.value;drawReports()});
+  if(had){inp.focus();inp.setSelectionRange(inp.value.length,inp.value.length)}
+}
+function drawStatic(){
+  SP='s';
+  drawReports();
+  const rows=D.classify.rows,sc={},dc={};rows.forEach(r=>{sc[r[0]]=(sc[r[0]]||0)+1;dc[r[2]]=(dc[r[2]]||0)+1});
+  const bars=(o,keys)=>{const mx=Math.max(1,...Object.values(o));return keys.map(k=>'<div class="br"><span>'+esc(k)+'</span><div class="tr"><div class="f" style="width:'+((o[k]||0)/mx*100).toFixed(1)+'%"></div></div><b>'+(o[k]||0)+' 項</b></div>').join('')};
+  const pm=D.party_matrix;
+  $('v-stats').innerHTML='<h2>比重與黨籍</h2><p class="mute">計數單位是「項」。樣本是挑選的 '+rows.length+' 項，不是全國統計，不能推論哪一黨比較常涉案。</p><div class="two"><div><h3>依程序階段</h3>'+bars(sc,STAGES)+'</div><div><h3>依領域</h3>'+bars(dc,Object.keys(dc).sort((a,b)=>dc[b]-dc[a]))+'</div></div>'+
+    '<h3>涉及政治人物：黨籍 × 證據層級</h3><div class="scroll"><table class="stack"><thead><tr>'+pm.head.map(h=>'<th>'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+pm.rows.map(r=>'<tr>'+r.map((x,i)=>'<td data-l="'+esc(pm.head[i])+'">'+T(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div><div class="box">'+T(D.party_note)+'</div><p class="small">上標編號點了會跳到「讀法與來源」頁的總來源清單。</p>';
+  $('v-reality').innerHTML='<h2>官方說法與實際查核</h2><p class="small">判斷四級：'+Object.keys(VD).map(vd).join(' ')+'；「無法查證」不代表說法錯誤。各專題報告另有更多查核。</p><div class="scroll"><table class="stack"><thead><tr><th>項目</th><th>官方或當事方說法</th><th>實際資料與出入</th><th>判斷</th></tr></thead><tbody>'+D.reality.map(([a,b,c,v,n])=>'<tr><td data-l="項目"><b>'+T(a)+'</b></td><td data-l="說法">'+T(b)+'</td><td data-l="實際">'+T(c)+'</td><td data-l="判斷">'+vd(v)+'<div class="small">'+T(n)+'</div></td></tr>').join('')+'</tbody></table></div>';
+  $('v-people').innerHTML='<h2>人物與目前去向</h2><p class="small">'+T(D.people_note||'')+'</p><div class="scroll"><table class="stack"><thead><tr><th>人物</th><th>職務</th><th>黨派</th><th>角色</th><th>司法結果與目前去向</th></tr></thead><tbody>'+D.people.map(([a,b,c,r,e])=>'<tr><td data-l="人物"><b>'+esc(a)+'</b></td><td data-l="職務">'+esc(b)+'</td><td data-l="黨派">'+(c?T(c):'—')+'</td><td data-l="角色">'+T(r)+'</td><td data-l="去向">'+T(e)+'</td></tr>').join('')+'</tbody></table></div>';
+  $('v-about').innerHTML=(D.anomaly?'<h2>吃案與打壓：怎麼標示</h2><div class="box">'+T(D.anomaly.note)+'</div><div class="scroll"><table class="stack"><thead><tr>'+D.anomaly.head.map(h=>'<th>'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+D.anomaly.rows.map(r=>'<tr>'+r.map((x,i)=>'<td data-l="'+esc(D.anomaly.head[i])+'">'+T(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>':'')+'<h2>讀法</h2><ul>'+D.notes.map(x=>'<li>'+T(x)+'</li>').join('')+'<li>政黨標示：'+T('{dpp} {kmt} {tpp} {npp}')+'實心＝黨員或代表參選；'+T('{ldpp}')+'虛線＝無黨籍，曾受該黨政府任命，不代表個人立場。</li><li>證據層級：'+Object.values(LV).map(x=>'<span class="lv">'+x+'</span>').join(' ')+'</li></ul><h2>仍待釐清</h2><ol>'+D.open.map(x=>'<li>'+T(x)+'</li>').join('')+'</ol><h2>更新紀錄</h2><ul>'+(D.updates||[]).slice().reverse().map(([d,t])=>'<li><b>'+esc(d)+'</b>　'+T(t)+'</li>').join('')+'</ul><h2>總來源清單</h2><ol class="srcs">'+D.sources.map((s,i)=>srcLi(s,i+1,'s')).join('')+'</ol>';
+}
+
+/* ---------- 留言：登入且有權限者可送出、清除、刪除自己的留言 ---------- */
+async function initAsk(){
+  const msg=t=>$('askMsg').textContent=t;
+  const form=$('askForm'),send=$('askSend');
+  if(D.suggest_url&&/^https:\/\//.test(D.suggest_url))$('askAlt').innerHTML='<a class="btn alt" href="'+esc(D.suggest_url)+'" rel="noopener">用表單留言（不需登入）</a>';
+  $('askCancel').addEventListener('click',()=>{$('askText').value='';$('askLink').value='';msg('已清除。')});
+  let db=null,user=null;
+  try{db=await claude.use('db');user=await claude.use('user')}catch(e){}
+  const uid=user?await user.id():null;
+  if(!db||!uid){send.disabled=true;msg('這個連結目前只能閱讀，無法在這裡留言。'+(D.suggest_url?'請改用表單。':'可以把內容告訴分享這個網址給你的人。'));return}
+  const ref=db.doc('topics/'+uid);let mine=[],busy=false;
+  const renderMine=()=>{$('mineTitle').hidden=!mine.length;$('mine').innerHTML=mine.slice().reverse().map(x=>'<li><div><p>'+esc(x.text)+'</p>'+(x.link&&/^https:\/\//.test(x.link)?'<div class="small"><a href="'+esc(x.link)+'" rel="noopener">'+esc(x.link.slice(0,60))+'</a></div>':'')+'<div class="small">'+esc(new Date(x.at).toLocaleString('zh-TW'))+'</div></div><button class="del" type="button" data-id="'+esc(x.id)+'">刪除</button></li>').join('')};
+  const tm=setTimeout(()=>msg('留言資料暫時連不上，可能顯示不完整。'),10000);
+  ref.onSnapshot(s=>{clearTimeout(tm);mine=(s.exists&&Array.isArray(s.data().items))?s.data().items:[];renderMine()},()=>{clearTimeout(tm)});
+  const save=async items=>{if(busy)return false;busy=true;try{await ref.set({items});return true}catch(e){if(e&&e.code==='invalid_argument'){send.disabled=true;msg('你目前的權限只能閱讀，無法留言。')}else msg('沒有送出，請稍後再試。');return false}finally{busy=false}};
+  form.addEventListener('submit',async e=>{e.preventDefault();const text=$('askText').value.trim(),link=$('askLink').value.trim();
+    if(!text){msg('請先寫下內容。');return}
+    if(link&&!/^https:\/\//.test(link)){msg('連結請以 https:// 開頭。');return}
+    msg('送出中…');
+    if(await save([...mine,{id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),text:text.slice(0,2000),link,at:Date.now()}])){$('askText').value='';$('askLink').value='';msg('已送出。可在下方刪除。')}});
+  $('mine').addEventListener('click',async e=>{const b=e.target.closest('.del');if(!b)return;
+    if(b.dataset.confirm!=='1'){b.dataset.confirm='1';b.textContent='確定刪除？';setTimeout(()=>{b.dataset.confirm='';b.textContent='刪除'},4000);return}
+    if(await save(mine.filter(x=>x.id!==b.dataset.id)))msg('已刪除。')});
+  if(await user.isOwner()){
+    let all=[];
+    db.collection('topics').onSnapshot(q=>{all=q.docs.filter(d=>d.id!==uid).map(d=>({uid:d.id,items:(d.data().items||[])}));
+      const flat=all.flatMap(d=>d.items.map(x=>({...x,uid:d.uid})));$('allTitle').hidden=!flat.length;
+      $('all').innerHTML=flat.sort((a,b)=>b.at-a.at).map(x=>'<li><div><p>'+esc(x.text)+'</p>'+(x.link&&/^https:\/\//.test(x.link)?'<div class="small"><a href="'+esc(x.link)+'" rel="noopener">'+esc(x.link.slice(0,60))+'</a></div>':'')+'<div class="small">'+esc(new Date(x.at).toLocaleString('zh-TW'))+'</div></div><button class="del" type="button" data-u="'+esc(x.uid)+'" data-id="'+esc(x.id)+'">刪除</button></li>').join('')},()=>{});
+    $('all').addEventListener('click',async e=>{const b=e.target.closest('.del');if(!b)return;
+      if(b.dataset.confirm!=='1'){b.dataset.confirm='1';b.textContent='確定刪除？';setTimeout(()=>{b.dataset.confirm='';b.textContent='刪除'},4000);return}
+      const d=all.find(x=>x.uid===b.dataset.u);if(!d)return;
+      try{await db.doc('topics/'+d.uid).set({items:d.items.filter(x=>x.id!==b.dataset.id)});msg('已刪除。')}catch(e){msg('刪除失敗。')}});
+  }
+}
+}
+</script>
+</body>
+</html>
