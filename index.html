@@ -71,6 +71,8 @@ mark{background:#fde68a;color:inherit;padding:0 1px;border-radius:2px}
 .tag{display:inline-block;font-size:12.5px;padding:1px 8px;border-radius:9px;background:var(--zone);color:var(--mute);margin:0 4px 4px 0;white-space:nowrap}
 .pt{display:inline-block;font-size:12.5px;font-weight:700;padding:0 7px;border-radius:9px;color:#fff;white-space:nowrap;margin-right:3px}
 .pt.dpp{background:#1b9431}.pt.kmt{background:#1f3a93}.pt.tpp{background:#1a9c9c}.pt.npp{background:#c79a00}
+.pt.dash{background:none!important;border:1.5px dashed currentColor}.pt.dash.dpp{color:#1b7a2c}.pt.dash.kmt{color:#1f3a93}.pt.dash.tpp{color:#127b7b}.pt.dash.npp{color:#8a6a00}.pt.none{background:#eef0f2;color:#5a6670}
+.ptags{margin:4px 0 2px;display:flex;flex-wrap:wrap;gap:4px}.ptags .pt{margin:0}
 .pt.ldpp{background:none;color:#1b7a2c;border:1.5px dashed #1b9431}.pt.lkmt{background:none;color:#1f3a93;border:1.5px dashed #1f3a93}
 .lv{display:inline-block;font-size:12px;padding:0 6px;border-radius:4px;border:1px solid var(--line);color:var(--mute);white-space:nowrap}
 .vd{display:inline-block;font-size:12.5px;font-weight:700;padding:1px 8px;border-radius:9px;color:#fff;white-space:nowrap}
@@ -333,12 +335,15 @@ function drawReport(slug){
   const el=$('v-report');
   const meta=slug==='tracker'?{name:D.name,subtitle:D.subtitle}:D.reports.find(x=>x.slug===slug);
   if(!meta){location.hash='reports';return}
-  el.innerHTML='<a class="back" href="#reports">← 回專題報告</a><div class="dhead"><h2>'+esc(meta.name.replace(/_/g,' '))+'</h2><p class="mute" style="margin:0">'+esc(meta.subtitle)+'</p></div><div class="rep" id="repBody"><p class="mute">載入中…</p></div>';
+  el.innerHTML='<a class="back" href="#reports">← 回專題報告</a><div class="dhead"><h2>'+esc(meta.name.replace(/_/g,' '))+'</h2>'+ptags(slug)+'<p class="mute" style="margin:0">'+esc(meta.subtitle)+'</p></div><div class="rep" id="repBody"><p class="mute">載入中…</p></div>';
   const show=R=>{$('repBody').innerHTML=repHTML(R,slug);$('repBody').querySelectorAll('[data-jump]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.getElementById(a.dataset.jump)?.scrollIntoView({behavior:'smooth'})}))};
   if(slug==='tracker'){show(D);return}
   if(RC[slug]){show(RC[slug]);return}
   fetch('reports/'+slug+'.json').then(r=>r.json()).then(R=>{RC[slug]=R;if(location.hash==='#report-'+slug)show(R)}).catch(()=>{$('repBody').innerHTML='<p class="mute">報告載入失敗，請重新整理。</p>'});
 }
+const PN2={dpp:'民進黨',kmt:'國民黨',tpp:'民眾黨',npp:'時代力量'};
+function ptags(slug){const t=(D.party_tags||{})[slug];if(!t||!t.length)return '';
+  return '<div class="ptags">'+t.map(([p,st,l])=>p==='none'?'<span class="pt none">'+esc(l)+'</span>':'<span class="pt '+p+(st==='d'?' dash':'')+'">'+(st==='d'?'親近':'')+PN2[p]+(l?'・'+esc(l):'')+'</span>').join('')+'</div>'}
 let RF={c:'',q:''},SIDX=null,SIDXP=null;
 function loadSearch(){if(!SIDXP)SIDXP=fetch('search.json').then(r=>r.json()).then(j=>{SIDX=j;drawReportResults()}).catch(()=>{SIDX={}});return SIDXP}
 function repCats(){
@@ -349,7 +354,7 @@ function drawReports(){
   const el=$('v-reports');
   el.innerHTML='<h2>專題報告</h2><p class="mute">和 PDF 報告同樣深度：背景、時間軸、數字、官方說法查核、人物去向、各方立場與完整來源。</p>'+
     '<div class="cards"><a class="cc" href="#report-tracker" style="--tc:var(--acc)"><h4>'+esc(D.name)+'（總覽）</h4><div class="ln">所有案件的總覽報告：偵查時長、刑度變化、說法查核與人物</div></a></div>'+
-    '<div class="tools" style="margin-top:12px"><input id="rq" type="search" enterkeyhint="search" placeholder="搜尋報告內容：人名、罪名、金額、關鍵字" aria-label="搜尋報告內容"><span class="count" id="rcount"></span></div>'+
+    '<p class="small" style="margin:6px 0 0">政黨標示：實心＝黨員、代表參選或政黨本身；虛線「親近」＝非黨員但有關聯，後面寫明關係（親屬、任命、主管等）；灰色＝不涉政黨人物。黨籍以事件當時為準。</p>'+'<div class="tools" style="margin-top:12px"><input id="rq" type="search" enterkeyhint="search" placeholder="搜尋報告內容：人名、罪名、金額、關鍵字" aria-label="搜尋報告內容"><span class="count" id="rcount"></span></div>'+
     '<div class="chips" id="rchips" aria-label="報告分類"></div><div id="rres"></div>';
   const inp=$('rq');inp.value=RF.q;
   const upd=()=>{RF.q=inp.value;if(RF.q.trim())loadSearch();drawReportResults()};
@@ -369,7 +374,7 @@ function drawReportResults(){
     const s=Math.max(0,i-30),seg=txt.slice(s,i+t.length+50);
     let out=esc(seg);terms.forEach(k=>{out=out.replace(new RegExp(k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'gi'),m=>'<mark>'+m+'</mark>')});
     return '<div class="small" style="margin-top:6px;color:var(--ink)">'+(s>0?'…':'')+out+'…</div>'};
-  const card=r=>'<a class="cc" href="#report-'+r.slug+'" style="--tc:var(--acc)"><h4>'+esc(r.name.replace(/_/g,' '))+'</h4><div class="ln" style="-webkit-line-clamp:3">'+esc(r.subtitle)+'</div>'+snip(r)+'</a>';
+  const card=r=>'<a class="cc" href="#report-'+r.slug+'" style="--tc:var(--acc)"><h4>'+esc(r.name.replace(/_/g,' '))+'</h4>'+ptags(r.slug)+'<div class="ln" style="-webkit-line-clamp:3">'+esc(r.subtitle)+'</div>'+snip(r)+'</a>';
   let groups='',shown=0;const cnt={};
   cats.forEach(c=>{const rs=c.slugs.map(s=>bySlug[s]).filter(r=>r&&hit(r));cnt[c.name]=rs.length;
     if(RF.c&&RF.c!==c.name||!rs.length)return;shown+=rs.length;
