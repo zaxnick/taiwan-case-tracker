@@ -335,7 +335,7 @@ function repHTML(R,slug){
 }
 function drawReport(slug){
   const el=$('v-report');
-  const meta=slug==='tracker'?{name:D.name,subtitle:D.subtitle}:D.reports.find(x=>x.slug===slug);
+  const meta=slug==='tracker'?{name:'詐騙相關案件總覽',subtitle:D.subtitle}:D.reports.find(x=>x.slug===slug);
   if(!meta){location.hash='reports';return}
   const isP=(D.policy_slugs||[]).includes(slug);el.innerHTML='<a class="back" href="#'+(isP?'policy':'reports')+'">← 回'+(isP?'政策議題':'案件與報告')+'</a><div class="dhead"><h2>'+esc(meta.name.replace(/_/g,' '))+'</h2>'+ptags(slug)+'<p class="mute" style="margin:0">'+esc(meta.subtitle)+'</p></div><div class="rep" id="repBody"><p class="mute">載入中…</p></div>';
   const show=R=>{$('repBody').innerHTML=repHTML(R,slug);$('repBody').querySelectorAll('[data-jump]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.getElementById(a.dataset.jump)?.scrollIntoView({behavior:'smooth'})}))};
@@ -346,23 +346,23 @@ function drawReport(slug){
 const PN2={dpp:'民進黨',kmt:'國民黨',tpp:'民眾黨',npp:'時代力量'};
 function ptags(slug){const t=(D.party_tags||{})[slug];if(!t||!t.length)return '';
   return '<div class="ptags">'+t.map(([p,st,l])=>p==='none'?'<span class="pt none">'+esc(l)+'</span>':'<span class="pt '+p+(st==='d'?' dash':'')+'">'+(st==='d'?'親近':'')+PN2[p]+(l?'・'+esc(l):'')+'</span>').join('')+'</div>'}
-let RF={reports:{c:'',q:''},policy:{c:'',q:''}},SIDX=null,SIDXP=null;
+let RF={reports:{c:'',q:'',s:'',p:''},policy:{c:'',q:'',s:'',p:''}},SIDX=null,SIDXP=null;
 function loadSearch(){if(!SIDXP)SIDXP=fetch('search.json').then(r=>r.json()).then(j=>{SIDX=j;drawLibResults('reports');drawLibResults('policy')}).catch(()=>{SIDX={}});return SIDXP}
 const isPol=s=>(D.policy_slugs||[]).includes(s);
-function libCats(mode){
-  const cats=(D.report_cats||[]).map(c=>({name:c[0],kind:c[1],slugs:c[2].filter(s=>mode==='policy'?isPol(s):!isPol(s))})).filter(c=>c.slugs.length);
-  const inCat=new Set(cats.flatMap(c=>c.slugs)),rest=D.reports.filter(r=>!inCat.has(r.slug)&&(mode==='policy'?isPol(r.slug):!isPol(r.slug))).map(r=>r.slug);
-  if(rest.length)cats.push({name:'其他',kind:'',slugs:rest});return cats}
+const PSTAGES=['立法中','審查中','執行中','已施行','已簽署','已開放','已結束'];
+const PARTYF=[['dpp','民進黨'],['kmt','國民黨'],['tpp','民眾黨'],['near','親近（親屬、任命等）'],['ind','無黨籍'],['nop','不涉政黨人物']];
+function catOf(slug){const c=(D.report_cats||[]).find(c=>c[2].includes(slug));return c?c[0]:'其他'}
 function rowFor(slug){const L=D.links||{};const k=Object.keys(L).find(k=>L[k].includes(slug)&&!(L[k].length>1&&slug==='kpcompare'));return k?D.classify.rows.find(r=>r[1]===k):null}
+function stageOf(slug){if(isPol(slug))return (D.policy_stage||{})[slug]||'其他';const r=rowFor(slug);return r?r[0]:(slug==='kpcompare'?'已判未確定':'其他')}
+function partiesOf(slug){const t=(D.party_tags||{})[slug]||[],o=new Set();t.forEach(([p,st,l])=>{if(p==='none'){o.add(/無黨籍/.test(l)?'ind':'nop')}else if(st==='d')o.add('near');else o.add(p)});return o}
 function drawReports(){drawLib('reports');drawLib('policy')}
 function drawLib(mode){
   const el=$('v-'+mode),P=mode==='policy',st=RF[mode];
   el.innerHTML=(P?'<h2>政策議題</h2><p class="mute">每項政策：推動者與提案者、修改內容、目前階段、官方說法與實際成效。標籤寫的是各黨在這項政策中的角色。</p>'
-     :'<h2>案件與報告</h2><div class="kpis">'+$('kpis').innerHTML+'</div><p class="mute">每張卡是一個案件：目前階段、涉及人物與政黨、人身與執行狀態；點進去是完整深度報告（背景、時間軸、數字、說法查核、人物去向與來源）。</p>'+
-     '<div class="cards"><a class="cc" href="#report-tracker" style="--tc:var(--acc)"><h4>'+esc(D.name)+'（總覽）</h4><div class="ln">所有案件的總覽報告：偵查時長、刑度變化、說法查核與人物</div></a></div>')+
+     :'<h2>案件與報告</h2><div class="kpis">'+$('kpis').innerHTML+'</div><p class="mute">依司法階段排列。每張卡是一個案件：涉及人物與政黨、人身與執行狀態；點進去是完整深度報告。</p>')+
     '<p class="small" style="margin:6px 0 0">政黨標示：實心＝黨員、代表參選或政黨本身；虛線「親近」＝非黨員但有關聯，後面寫明關係（親屬、任命、主管等）；灰色＝不涉政黨人物。黨籍以事件當時為準。</p>'+
-    '<div class="tools" style="margin-top:12px"><input id="'+mode+'-q" type="search" enterkeyhint="search" placeholder="'+(P?'搜尋政策內容：法案、機關、金額、關鍵字':'搜尋案件與報告內容：人名、罪名、金額、關鍵字')+'" aria-label="搜尋"><span class="count" id="'+mode+'-count"></span></div>'+
-    '<div class="chips" id="'+mode+'-chips"></div><div id="'+mode+'-res"></div>';
+    '<div class="tools" style="margin-top:12px"><input id="'+mode+'-q" type="search" enterkeyhint="search" placeholder="'+(P?'搜尋政策內容：法案、機關、金額、關鍵字':'搜尋案件內容：人名、罪名、金額、關鍵字')+'" aria-label="搜尋"><span class="count" id="'+mode+'-count"></span></div>'+
+    '<div class="small" style="margin-top:8px">階段</div><div class="chips" id="'+mode+'-cs"></div><div class="small">黨派</div><div class="chips" id="'+mode+'-cp"></div><div class="small">主題</div><div class="chips" id="'+mode+'-cc"></div><div id="'+mode+'-res"></div>';
   const inp=$(mode+'-q');inp.value=st.q;
   const upd=()=>{st.q=inp.value;if(st.q.trim())loadSearch();drawLibResults(mode)};
   inp.addEventListener('input',e=>{if(!e.isComposing)upd()});inp.addEventListener('compositionend',upd);inp.addEventListener('focus',loadSearch,{once:true});
@@ -370,27 +370,33 @@ function drawLib(mode){
 }
 function drawLibResults(mode){
   if(!$(mode+'-res'))return;const st=RF[mode],P=mode==='policy';
-  const cats=libCats(mode),bySlug=Object.fromEntries(D.reports.map(r=>[r.slug,r]));
+  let items=D.reports.filter(r=>P?isPol(r.slug):!isPol(r.slug));
+  if(!P)items=[{slug:'tracker',name:'詐騙相關案件總覽',subtitle:'詐騙與洗錢相關案件的總覽：偵查時長、刑度變化、說法查核與人物去向',_t:1},...items];
   const terms=st.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const body=r=>{const row=rowFor(r.slug);return ((r.name+' '+r.subtitle+' '+(row?plain(row.join(' ')):''))+' '+((SIDX&&SIDX[r.slug])||'')).toLowerCase()};
-  const hit=r=>!terms.length||terms.every(t=>body(r).includes(t));
+  const catOfI=r=>r._t?'打詐政策與詐騙案':catOf(r.slug),stOfI=r=>r._t?'總覽':stageOf(r.slug);
+  const okQ=r=>!terms.length||terms.every(t=>body(r).includes(t));
+  const okS=r=>!st.s||(!r._t&&stOfI(r)===st.s),okC=r=>!st.c||catOfI(r)===st.c,okP=r=>!st.p||(!r._t&&partiesOf(r.slug).has(st.p));
+  const vis=items.filter(r=>okQ(r)&&okS(r)&&okC(r)&&okP(r));
   const snip=r=>{if(!terms.length)return '';const txt=(SIDX&&SIDX[r.slug])||'',low=txt.toLowerCase(),t=terms[0],i=low.indexOf(t);if(i<0)return '';
     const s=Math.max(0,i-30),seg=txt.slice(s,i+t.length+50);let out=esc(seg);terms.forEach(k=>{out=out.replace(new RegExp(k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'gi'),m=>'<mark>'+m+'</mark>')});
     return '<div class="small" style="margin-top:6px;color:var(--ink)">'+(s>0?'…':'')+out+'…</div>'};
-  const card=r=>{const row=P?null:rowFor(r.slug),c=row?caseFor(row):null,stg=P?((D.policy_stage||{})[r.slug]||''):(row?row[0]:'');
+  const card=r=>{const row=(P||r._t)?null:rowFor(r.slug),c=row?caseFor(row):null;
     return '<a class="cc" href="#report-'+r.slug+'" style="--tc:'+(row?TCOL[row[2]]:'var(--acc)')+'"><h4>'+esc(r.name.replace(/_/g,' '))+'</h4>'+ptags(r.slug)+
-     (stg?'<span class="tag">'+esc(stg)+'</span>':'')+(row?'<span class="tag">'+esc(row[3])+'</span>':'')+(c?vd(c.v):'')+
+     '<span class="tag">'+esc(catOfI(r))+'</span>'+(row?'<span class="tag">'+esc(row[3])+'</span>':'')+(c?vd(c.v):'')+
      '<div class="ln" style="-webkit-line-clamp:3">'+esc(r.subtitle)+'</div>'+(row&&row[7]?'<div class="ln"><b>人身與執行</b>　'+esc(plain(row[7]))+'</div>':'')+snip(r)+'</a>'};
-  let groups='',shown=0;const cnt={};
-  cats.forEach(c=>{const rs=c.slugs.map(s=>bySlug[s]).filter(r=>r&&hit(r));cnt[c.name]=rs.length;
-    if(st.c&&st.c!==c.name||!rs.length)return;shown+=rs.length;
-    groups+='<h3 style="margin-top:18px">'+esc(c.name)+' <span class="mute" style="font-weight:400;font-size:14px">'+rs.length+' '+(P?'項':'案')+'</span></h3><div class="cards">'+rs.map(card).join('')+'</div>'});
-  const tot=Object.values(cnt).reduce((a,b)=>a+b,0),all=cats.reduce((a,c)=>a+c.slugs.length,0);
-  const chip=(v,label,n)=>'<button class="chip" data-v="'+esc(v)+'" aria-pressed="'+(st.c===v)+'">'+esc(label)+'<em>'+n+'</em></button>';
-  $(mode+'-chips').innerHTML=chip('','全部',tot)+cats.filter(c=>!terms.length||cnt[c.name]||st.c===c.name).map(c=>chip(c.name,c.name,cnt[c.name])).join('');
-  $(mode+'-chips').querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{st.c=b.dataset.v;drawLibResults(mode)}));
-  $(mode+'-count').textContent=(terms.length&&!SIDX?'載入全文中… ':'')+shown+' / '+all+(P?' 項':' 案');
-  $(mode+'-res').innerHTML=groups||'<p class="mute">沒有符合的項目。可以換個關鍵字，或少打幾個字。</p>';
+  const order=P?PSTAGES:STAGES.filter(x=>x!=='政策追蹤');const allSt=[...order,'其他'];
+  const tk=vis.find(r=>r._t);$(mode+'-res').innerHTML=(tk?'<div class="grp"><h3>打詐政策與詐騙案：總覽<small>依階段的詐騙相關案件整理</small></h3><div class="cards">'+card(tk)+'</div></div>':'')+allSt.map(sg=>{const g=vis.filter(r=>stOfI(r)===sg);if(!g.length)return '';
+    return '<div class="grp"><h3>'+esc(sg)+'<small>'+g.length+(P?' 項':' 案')+'</small></h3><div class="cards">'+g.map(card).join('')+'</div></div>'}).join('')||'<p class="mute">沒有符合的項目。可以換個條件或關鍵字。</p>';
+  const cnt=(f)=>items.filter(r=>okQ(r)&&f(r)).length;
+  const chip=(key,v,label,n)=>'<button class="chip" data-k="'+key+'" data-v="'+esc(v)+'" aria-pressed="'+(st[key]===v)+'">'+esc(label)+'<em>'+n+'</em></button>';
+  const stList=allSt.filter(x=>items.some(r=>stOfI(r)===x));
+  $(mode+'-cs').innerHTML=chip('s','','全部',cnt(r=>okC(r)&&okP(r)))+stList.map(x=>chip('s',x,x,cnt(r=>stOfI(r)===x&&okC(r)&&okP(r)))).join('');
+  $(mode+'-cp').innerHTML=chip('p','','全部',cnt(r=>okC(r)&&okS(r)))+PARTYF.filter(([k])=>items.some(r=>!r._t&&partiesOf(r.slug).has(k))).map(([k,l])=>chip('p',k,l,cnt(r=>!r._t&&partiesOf(r.slug).has(k)&&okC(r)&&okS(r)))).join('');
+  const cats=[...new Set(items.map(catOfI))];
+  $(mode+'-cc').innerHTML=chip('c','','全部',cnt(r=>okS(r)&&okP(r)))+cats.map(x=>chip('c',x,x,cnt(r=>catOfI(r)===x&&okS(r)&&okP(r)))).join('');
+  [mode+'-cs',mode+'-cp',mode+'-cc'].forEach(id=>$(id).querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{st[b.dataset.k]=b.dataset.v;drawLibResults(mode)})));
+  $(mode+'-count').textContent=(terms.length&&!SIDX?'載入全文中… ':'')+vis.length+' / '+items.length+(P?' 項':' 案');
 }
 function drawStatic(){
   SP='s';
