@@ -377,7 +377,7 @@ function drawStatic(){
 async function initAsk(){
   const msg=t=>$('askMsg').textContent=t;
   const form=$('askForm'),send=$('askSend');
-  if(D.suggest_url&&/^https:\/\//.test(D.suggest_url))$('askAlt').innerHTML='<a class="btn alt" href="'+esc(D.suggest_url)+'" rel="noopener">用表單留言（不需登入）</a>';
+  if(D.suggest_url&&/^https:\/\//.test(D.suggest_url))$('askAlt').innerHTML='<a class="btn alt" href="'+esc(D.suggest_url)+'" target="_blank" rel="noopener">用表單留言（不需登入）</a><p class="small" style="margin-top:6px">有 GitHub 帳號的人，也可以用右邊的欄位送出。</p>';
   $('askCancel').addEventListener('click',()=>{$('askText').value='';$('askLink').value='';msg('已清除。')});
   let db=null,user=null;
   try{db=await claude.use('db');user=await claude.use('user')}catch(e){}
