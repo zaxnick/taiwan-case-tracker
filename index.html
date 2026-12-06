@@ -339,7 +339,7 @@ function drawReport(slug){
 }
 const PN2={dpp:'民進黨',kmt:'國民黨',tpp:'民眾黨',npp:'時代力量'};
 function ptags(slug){const t=(D.party_tags||{})[slug];if(!t||!t.length)return '';
-  return '<div class="ptags">'+t.map(([p,st,l])=>p==='none'?'<span class="pt none">'+esc(l)+'</span>':'<span class="pt '+p+(st==='d'?' dash':'')+'">'+(st==='d'?'親近':'')+PN2[p]+(l?'・'+esc(l):'')+'</span>').join('')+'</div>'}
+  return '<div class="ptags">'+(isPol(slug)&&t.length>1?'<span class="small" style="align-self:center;color:#5a6670">跨黨時序</span>':'')+t.map(([p,st,l])=>p==='none'?'<span class="pt none">'+esc(l)+'</span>':'<span class="pt '+p+(st==='d'?' dash':'')+'">'+(st==='d'?'親近':'')+PN2[p]+(l?'・'+esc(l):'')+'</span>').join('')+'</div>'}
 let RF={reports:{c:'',q:'',s:'',p:''},policy:{c:'',q:'',s:'',p:''}},SIDX=null,SIDXP=null;
 function loadSearch(){if(!SIDXP)SIDXP=fetch('search.json').then(r=>r.json()).then(j=>{SIDX=j;drawLibResults('reports');drawLibResults('policy')}).catch(()=>{SIDX={}});return SIDXP}
 const isPol=s=>(D.policy_slugs||[]).includes(s);
@@ -352,7 +352,7 @@ function partiesOf(slug){const t=(D.party_tags||{})[slug]||[],o=new Set();t.forE
 function drawReports(){drawLib('reports');drawLib('policy')}
 function drawLib(mode){
   const el=$('v-'+mode),P=mode==='policy',st=RF[mode];
-  el.innerHTML=(P?'<h2>政策議題</h2><p class="mute">每項政策：推動者與提案者、修改內容、目前階段、官方說法與實際成效。標籤寫的是各黨在這項政策中的角色。</p>'
+  el.innerHTML=(P?'<h2>政策議題</h2><p class="mute">每項政策：推動者與提案者、修改內容、目前階段、官方說法與實際成效。標籤依時間排列各黨在這項政策中的角色，同一黨在野與執政時分開列，方便看立場前後是否一致。</p>'
      :'<h2>案件與報告</h2><div class="kpis">'+$('kpis').innerHTML+'</div><p class="mute">依司法階段排列。每張卡是一個案件：涉及人物與政黨、人身與執行狀態；點進去是完整深度報告。</p>')+
     '<p class="small" style="margin:6px 0 0">政黨標示：實心＝黨員、代表參選或政黨本身；虛線「親近」＝非黨員但有關聯，後面寫明關係（親屬、任命、主管等）；灰色＝不涉政黨人物。黨籍以事件當時為準。</p>'+
     '<div class="tools" style="margin-top:12px"><input id="'+mode+'-q" type="search" enterkeyhint="search" placeholder="'+(P?'搜尋政策內容：法案、機關、金額、關鍵字':'搜尋案件內容：人名、罪名、金額、關鍵字')+'" aria-label="搜尋"><span class="count" id="'+mode+'-count"></span></div>'+
