@@ -392,6 +392,51 @@ function drawLibResults(mode){
   [mode+'-cs',mode+'-cp',mode+'-cc'].forEach(id=>$(id).querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{st[b.dataset.k]=b.dataset.v;drawLibResults(mode)})));
   $(mode+'-count').textContent=(terms.length&&!SIDX?'載入全文中… ':'')+vis.length+' / '+items.length+(P?' 項':' 案');
 }
+let PF={q:'',p:'',c:'',v:''},RFL={q:'',p:'',c:'',v:''};
+const pPartyOf=c=>{c=c||'';if(/\{dpp\}/.test(c))return 'dpp';if(/\{kmt\}/.test(c))return 'kmt';if(/\{tpp\}/.test(c))return 'tpp';if(/\{npp\}/.test(c))return 'npp';if(/\{l(dpp|kmt)\}/.test(c))return 'near';return 'none'};
+const PPL=[['dpp','民進黨'],['kmt','國民黨'],['tpp','民眾黨'],['npp','時代力量'],['near','政府任命或親近'],['none','無黨籍或未標']];
+function filterUI(id,st,redraw,groups,ph){
+  const el=$(id);el.innerHTML='<div class="tools"><input id="'+id+'-q" type="search" enterkeyhint="search" placeholder="'+ph+'" aria-label="搜尋"><span class="count" id="'+id+'-n"></span></div>'+
+    groups.map(([k,label])=>'<div class="small">'+label+'</div><div class="chips" id="'+id+'-'+k+'"></div>').join('')+'<div id="'+id+'-out"></div>';
+  const inp=$(id+'-q');inp.value=st.q;const up=()=>{st.q=inp.value;redraw()};
+  inp.addEventListener('input',e=>{if(!e.isComposing)up()});inp.addEventListener('compositionend',up);
+}
+function chipRow(id,key,st,opts,counts,redraw){
+  const el=$(id+'-'+key);const total=counts('');
+  el.innerHTML='<button class="chip" data-v="" aria-pressed="'+(!st[key])+'">全部<em>'+total+'</em></button>'+opts.filter(([v])=>counts(v)||st[key]===v).map(([v,l])=>'<button class="chip" data-v="'+esc(v)+'" aria-pressed="'+(st[key]===v)+'">'+esc(l)+'<em>'+counts(v)+'</em></button>').join('');
+  el.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{st[key]=b.dataset.v;redraw()}));
+}
+function drawPeople(){
+  const el=$('v-people');
+  if(!$('ppl-q')){el.innerHTML='<h2>人物與目前去向</h2><p class="small">各專題報告列出的人物。黨派以事件當時為準；可搜尋人名、職務、刑度或去向。</p><div id="ppl"></div>';
+    filterUI('ppl',PF,drawPeople,[['p','黨派'],['c','主題']],'搜尋人物：姓名、職務、刑度、去向');}
+  const all=(D.people_all||[]),terms=PF.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const txt=r=>plain(r.slice(0,5).join(' ')).toLowerCase()+' '+((D.reports.find(x=>x.slug===r[5])||{}).name||'').toLowerCase();
+  const okQ=r=>terms.every(t=>txt(r).includes(t)),okP=r=>!PF.p||pPartyOf(r[2])===PF.p,okC=r=>!PF.c||catOf(r[5])===PF.c;
+  const vis=all.filter(r=>okQ(r)&&okP(r)&&okC(r));
+  chipRow('ppl','p',PF,PPL,v=>all.filter(r=>okQ(r)&&okC(r)&&(!v||pPartyOf(r[2])===v)).length,drawPeople);
+  const cats=[...new Set(all.map(r=>catOf(r[5])))].map(c=>[c,c]);
+  chipRow('ppl','c',PF,cats,v=>all.filter(r=>okQ(r)&&okP(r)&&(!v||catOf(r[5])===v)).length,drawPeople);
+  $('ppl-n').textContent=vis.length+' / '+all.length+' 人';
+  $('ppl-out').innerHTML='<div class="scroll"><table class="stack"><thead><tr><th>人物</th><th>職務</th><th>黨派</th><th>角色或結果</th><th>目前去向</th><th>報告</th></tr></thead><tbody>'+vis.map(([a,b,c,r,e,sl])=>{const rp=D.reports.find(x=>x.slug===sl);return '<tr><td data-l="人物"><b>'+esc(a)+'</b></td><td data-l="職務">'+esc(b)+'</td><td data-l="黨派">'+T((c||'').replace(/〔[^〕]*〕/g,''))+'</td><td data-l="角色或結果">'+esc(plain(r))+'</td><td data-l="目前去向">'+esc(plain(e))+'</td><td data-l="報告">'+(rp?'<a href="#report-'+sl+'">'+esc(rp.name.replace(/_/g,' '))+'</a>':'')+'</td></tr>'}).join('')+'</tbody></table></div>'+(vis.length?'':'<p class="mute">沒有符合的人物。</p>');
+}
+function drawReality(){
+  const el=$('v-reality');
+  if(!$('rl-q')){el.innerHTML='<h2>官方說法與實際查核</h2><p class="small">判斷四級：'+Object.keys(VD).map(vd).join(' ')+'；「無法查證」不代表說法錯誤。黨派篩選依報告的政黨標示。</p><div id="rl"></div>';
+    filterUI('rl',RFL,drawReality,[['v','判斷'],['p','黨派'],['c','主題']],'搜尋說法：關鍵字、人名、機關');}
+  const base=(D.reality||[]).map(r=>[...r.slice(0,5),'']),all=[...base,...(D.reality_all||[])];
+  const terms=RFL.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const txt=r=>plain(r.slice(0,5).join(' ')).toLowerCase()+' '+((D.reports.find(x=>x.slug===r[5])||{}).name||'').toLowerCase();
+  const catR=r=>r[5]?catOf(r[5]):'跨案總覽',parR=r=>r[5]?partiesOf(r[5]):new Set();
+  const okQ=r=>terms.every(t=>txt(r).includes(t)),okV=r=>!RFL.v||r[3]===RFL.v,okP=r=>!RFL.p||parR(r).has(RFL.p),okC=r=>!RFL.c||catR(r)===RFL.c;
+  const vis=all.filter(r=>okQ(r)&&okV(r)&&okP(r)&&okC(r));
+  chipRow('rl','v',RFL,Object.keys(VD).map(k=>[k,k]),v=>all.filter(r=>okQ(r)&&okP(r)&&okC(r)&&(!v||r[3]===v)).length,drawReality);
+  chipRow('rl','p',RFL,PARTYF,v=>all.filter(r=>okQ(r)&&okV(r)&&okC(r)&&(!v||parR(r).has(v))).length,drawReality);
+  const cats=[...new Set(all.map(catR))].map(c=>[c,c]);
+  chipRow('rl','c',RFL,cats,v=>all.filter(r=>okQ(r)&&okV(r)&&okP(r)&&(!v||catR(r)===v)).length,drawReality);
+  $('rl-n').textContent=vis.length+' / '+all.length+' 項';
+  $('rl-out').innerHTML='<div class="scroll"><table class="stack"><thead><tr><th>說法</th><th>說的人</th><th>實際資料與出入</th><th>判斷</th><th>報告</th></tr></thead><tbody>'+vis.map(([a,b,c,v,n,sl])=>{const rp=sl?D.reports.find(x=>x.slug===sl):null;return '<tr><td data-l="說法"><b>'+esc(plain(a))+'</b></td><td data-l="說的人">'+T(String(b).replace(/〔[^〕]*〕/g,''))+'</td><td data-l="實際">'+esc(plain(c))+'</td><td data-l="判斷">'+vd(v)+'<div class="small">'+esc(plain(n))+'</div></td><td data-l="報告">'+(rp?'<a href="#report-'+sl+'">'+esc(rp.name.replace(/_/g,' '))+'</a>':'跨案總覽')+'</td></tr>'}).join('')+'</tbody></table></div>'+(vis.length?'':'<p class="mute">沒有符合的項目。</p>');
+}
 function drawStatic(){
   SP='s';
   drawReports();
@@ -400,8 +445,8 @@ function drawStatic(){
   const pm=D.party_matrix;
   $('v-stats').innerHTML='<h2>比重與黨籍</h2><p class="mute">計數單位是「項」。樣本是挑選的 '+rows.length+' 項，不是全國統計，不能推論哪一黨比較常涉案。</p><div class="two"><div><h3>依程序階段</h3>'+bars(sc,STAGES)+'</div><div><h3>依領域</h3>'+bars(dc,Object.keys(dc).sort((a,b)=>dc[b]-dc[a]))+'</div></div>'+
     '<h3>涉及政治人物：黨籍 × 證據層級</h3><div class="scroll"><table class="stack"><thead><tr>'+pm.head.map(h=>'<th>'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+pm.rows.map(r=>'<tr>'+r.map((x,i)=>'<td data-l="'+esc(pm.head[i])+'">'+T(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div><div class="box">'+T(D.party_note)+'</div><p class="small">上標編號點了會跳到「讀法與來源」頁的總來源清單。</p>';
-  $('v-reality').innerHTML='<h2>官方說法與實際查核</h2><p class="small">判斷四級：'+Object.keys(VD).map(vd).join(' ')+'；「無法查證」不代表說法錯誤。各專題報告另有更多查核。</p><div class="scroll"><table class="stack"><thead><tr><th>項目</th><th>官方或當事方說法</th><th>實際資料與出入</th><th>判斷</th></tr></thead><tbody>'+D.reality.map(([a,b,c,v,n])=>'<tr><td data-l="項目"><b>'+T(a)+'</b></td><td data-l="說法">'+T(b)+'</td><td data-l="實際">'+T(c)+'</td><td data-l="判斷">'+vd(v)+'<div class="small">'+T(n)+'</div></td></tr>').join('')+'</tbody></table></div>'+'<h2 style="margin-top:24px">各專題報告的說法查核（'+(D.reality_all||[]).length+' 項）</h2><p class="small">依報告排列；點報告名稱看完整脈絡。</p><div class="scroll"><table class="stack"><thead><tr><th>說法</th><th>說的人</th><th>實際資料與出入</th><th>判斷</th><th>報告</th></tr></thead><tbody>'+(D.reality_all||[]).map(([a,b,c,v,n,sl])=>{const rp=D.reports.find(x=>x.slug===sl);return '<tr><td data-l="說法"><b>'+esc(plain(a))+'</b></td><td data-l="說的人">'+T(String(b).replace(/〔[^〕]*〕/g,''))+'</td><td data-l="實際">'+esc(plain(c))+'</td><td data-l="判斷">'+vd(v)+'<div class="small">'+esc(plain(n))+'</div></td><td data-l="報告">'+(rp?'<a href="#report-'+sl+'">'+esc(rp.name.replace(/_/g,' '))+'</a>':'')+'</td></tr>'}).join('')+'</tbody></table></div>';
-  $('v-people').innerHTML='<h2>人物與目前去向</h2><p class="small">各專題報告列出的人物，依報告分組。黨派以事件當時為準。</p><div class="scroll"><table class="stack"><thead><tr><th>人物</th><th>職務</th><th>黨派</th><th>角色或結果</th><th>目前去向</th><th>報告</th></tr></thead><tbody>'+(D.people_all||[]).map(([a,b,c,r,e,sl])=>{const rp=D.reports.find(x=>x.slug===sl);return '<tr><td data-l="人物"><b>'+esc(a)+'</b></td><td data-l="職務">'+esc(b)+'</td><td data-l="黨派">'+T((c||'').replace(/〔[^〕]*〕/g,''))+'</td><td data-l="角色或結果">'+esc(plain(r))+'</td><td data-l="目前去向">'+esc(plain(e))+'</td><td data-l="報告">'+(rp?'<a href="#report-'+sl+'">'+esc(rp.name.replace(/_/g,' '))+'</a>':'')+'</td></tr>'}).join('')+'</tbody></table></div>';
+  drawReality();
+  drawPeople();
   $('v-about').innerHTML='<h2>讀法</h2><ul>'+D.notes.map(x=>'<li>'+T(x)+'</li>').join('')+'<li>政黨標示：'+T('{dpp} {kmt} {tpp} {npp}')+'實心＝黨員或代表參選；'+T('{ldpp}')+'虛線＝無黨籍，曾受該黨政府任命，不代表個人立場。</li><li>證據層級：'+Object.values(LV).map(x=>'<span class="lv">'+x+'</span>').join(' ')+'</li></ul><h2>仍待釐清</h2><ol>'+D.open.map(x=>'<li>'+T(x)+'</li>').join('')+'</ol><h2>更新紀錄</h2><ul>'+(D.updates||[]).slice().reverse().map(([d,t])=>'<li><b>'+esc(d)+'</b>　'+T(t)+'</li>').join('')+'</ul><h2>總來源清單</h2><ol class="srcs">'+D.sources.map((s,i)=>srcLi(s,i+1,'s')).join('')+'</ol>';
 }
 
