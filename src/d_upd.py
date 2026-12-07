@@ -54,8 +54,33 @@ def apply(D):
             if isinstance(y, (list, tuple)): return type(y)(_b(i) for i in y)
             return y
         D = _b(D)
+    D = _dedupe(D)
     D = fix_dead(D)
     D['_upd'] = True
+    return D
+
+def _dedupe(D):
+    srcs = list(D['sources']); keep = []; m = {}; seen = {}
+    for i, t in enumerate(srcs, 1):
+        u = t.rsplit(' ', 1)[-1] if 'http' in t else t
+        if u in seen: m[i] = seen[u]
+        else:
+            keep.append(t); seen[u] = len(keep); m[i] = len(keep)
+    if len(keep) == len(srcs): return D
+    def fx(x):
+        if isinstance(x, str):
+            def cite(mm):
+                nums = []
+                for n in re.findall(r'\d+', mm.group(1)):
+                    v = m.get(int(n), int(n))
+                    if v not in nums: nums.append(v)
+                return '〔' + ','.join(map(str, nums)) + '〕'
+            return re.sub(r'〔([0-9, ，]+)〕', cite, x)
+        if isinstance(x, list): return [fx(i) for i in x]
+        if isinstance(x, tuple): return tuple(fx(i) for i in x)
+        if isinstance(x, dict): return {k: (fx(v) if k not in ('sources', 'slug') else v) for k, v in x.items()}
+        return x
+    D = fx(D); D['sources'] = keep
     return D
 
 def _rep(x, old, new):
@@ -453,8 +478,27 @@ T8 = "關鍵數字證據核對（2026/12/7）"
 H_VT = ["報告寫的", "核對依據", "等級", "結果"]
 VT_LEAD = "由沒參與撰寫的查核者逐條對原始文件（判決書、法院與地檢署新聞稿、法規、主計總處等）。等級：文件（判決、法規、統計等原始文件）＞官方（只證明官方這樣說）＞媒體（只有新聞報導）。「原始文件未找到」不代表說法錯。"
 TIER = {'文件': '文件', '官方說法': '官方', '僅媒體報導': '媒體'}
+DOM = [('cna.com.tw', '中央社'), ('pts.org.tw', '公視'), ('udn.com', '聯合報'), ('ltn.com.tw', '自由時報'), ('ettoday', 'ETtoday'),
+       ('judicial.gov.tw/tw', '司法院新聞稿'), ('judgment.judicial.gov.tw', '判決書'), ('data.judicial.gov.tw', '判決書'),
+       ('moj.gov.tw', '檢察機關新聞稿'), ('ey.gov.tw', '行政院'), ('newtalk', '新頭殼'), ('setn', '三立'), ('tvbs', 'TVBS'),
+       ('mirrormedia', '鏡週刊'), ('storm.mg', '風傳媒'), ('nownews', 'NOWnews'), ('mohw.gov.tw', '衛福部'), ('dgbas', '主計總處'),
+       ('president.gov.tw', '總統府'), ('law.moj', '全國法規資料庫'), ('wikisource', '維基文庫（判決全文轉載）'), ('tdns.net.tw', '天地傳媒'), ('thenewslens', '關鍵評論網'), ('chinatimes', '中國時報')]
+def _lab(lab, url, prev):
+    lab = lab.replace('（2026/12/7 核對）', '').strip()
+    if not any(k in url for k in ('gov.tw', 'wikisource', 'ustr.gov')):
+        host = re.sub(r'^https?://(www\.)?', '', url).split('/')[0]
+        return next((n for k, n in DOM if k in url), host) + '報導'
+    if lab.startswith('同上') or lab == '查核來源' or not lab:
+        lab = next((n for k, n in DOM if k in url), prev if lab.startswith('同上') and prev else '媒體報導')
+    return lab
 def vt(slug, src, rows):
     rows = [[r[0], r[1], TIER.get(r[2], r[2]), r[3]] for r in rows]
+    fixed, prev = [], ''
+    for t in src:
+        lab, _, url = t.rpartition(' ')
+        lab = _lab(lab, url, prev); prev = lab
+        fixed.append(f'{lab}（2026/12/7 核對） {url}')
+    src = fixed
     more(slug, src=list(src), tables=[(T8, VT_LEAD, H_VT, [list(r) for r in rows])])
 vt('fee_lyj', ["臺灣臺南地方法院114年度訴字第2517號（判決書未能取得，判決網址連線逾時）（2026/12/7 核對） https://tdns.net.tw/news_view.php?new_sn=134118", "臺灣臺南地方法院114年度訴字第2517號（判決書未能取得，判決網址連線逾時）（2026/12/7 核對） https://news.pts.org.tw/article/815860", "同上（2026/12/7 核對） https://tdns.net.tw/news_view.php?new_sn=134118", "同上（2026/12/7 核對） https://udn.com/news/story/7321/9603945", "同上（2026/12/7 核對） https://udn.com/news/story/7321/9603945", "同上（2026/12/7 核對） https://news.pts.org.tw/article/815860", "查核來源（2026/12/7 核對） https://www.cna.com.tw/news/asoc/202510090223.aspx", "查核來源（2026/12/7 核對） https://udn.com/news/story/7321/9603945", "查核來源（2026/12/7 核對） https://news.pts.org.tw/article/815860", "臺灣臺南地方法院114年度訴字第2517號（2026/12/7 核對） https://tdns.net.tw/news_view.php?new_sn=134118", "臺南地院偽證案判決（案號未見）（2026/12/7 核對） https://www.cna.com.tw/news/asoc/202602090253.aspx", "臺南地院偽證案判決（案號未見）（2026/12/7 核對） https://www.ettoday.net/news/20260209/3116205.htm"], [["7 年 — 一審刑度，褫奪公權 4 年，未緩刑", "臺灣臺南地方法院114年度訴字第2517號（判決書未能取得，判決網址連線逾時）〔+1,+2〕", "僅媒體報導", "相符：判決書與法院新聞稿均未取得；公視、聯合報、天地傳媒各自報導，天地傳媒列出案號與主文式內容（疑據法院資料），但非原文。"], ["1,412 萬 — 認定詐領金額，已全數繳回", "同上〔+3,+4〕", "僅媒體報導", "相符：公視引的是檢方「超過1412萬」；天地傳媒、聯合報稱判決認定1412萬7388元。"], ["6 罪 — 橫跨六屆任期，法院認定非一時失慮", "同上〔+5,+6〕", "僅媒體報導", "相符：「橫跨6屆」為聯合報標題用語。"], ["約 14 個月 — 2024/8 搜索到 2025/10 起訴", "—〔+7,+8〕", "僅媒體報導", "相符：起訴書／地檢署新聞稿未取得，僅媒體。"], ["林宜瑾 | 立委 | 民進黨 | 被告 | 一審 7 年，上訴中", "—〔+9〕", "僅媒體報導", "相符：是否已實際提出上訴、二審是否已繫屬，未見文件。"], ["黃姓主任 | 服務處主任 | 共犯 | 2 年、緩刑 5 年", "臺灣臺南地方法院114年度訴字第2517號〔+10〕", "僅媒體報導", "相符：報告漏列褫奪公權3年及200小時義務勞務條件。"], ["黃姓助理 | 助理 | 偽證 | 6 月、緩刑 2 年", "臺南地院偽證案判決（案號未見）〔+11,+12〕", "僅媒體報導", "相符：判決書未取得；中央社、ETtoday各自報導。另中央社稱「黃姓女助理」、ETtoday稱男性，性別不一。"]])
 vt('fee_cyj', ["臺灣士林地方法院一審判決（案號未取得）（2026/12/7 核對） https://www.cna.com.tw/news/asoc/202601120163.aspx", "臺灣士林地方法院一審判決（案號未取得）（2026/12/7 核對） https://udn.com/news/story/7321/9260244", "臺灣高等法院114年度抗字第2227號刑事裁定（114/9/12）；同院114年度抗字第1397號（114/6/16）（2026/12/7 核對） https://judgment.judicial.gov.tw/FILES/TPHM/114%2c%e6%8a%97%2c2227%2c20250912%2c1.pdf", "臺灣高等法院114年度抗字第2227號刑事裁定（114/9/12）；同院114年度抗字第1397號（114/6/16）（2026/12/7 核對） https://www.cna.com.tw/news/ait/202502130363.aspx", "士林地院一審判決（未取得）（2026/12/7 核對） https://udn.com/news/story/7321/9260244", "中選會公告（未直接取得）（2026/12/7 核對） https://www.nownews.com/news/6896549", "中選會公告（未直接取得）（2026/12/7 核對） https://news.tvbs.com.tw/politics/3120315", "查核來源（2026/12/7 核對） https://www.cna.com.tw/news/asoc/202601120163.aspx", "查核來源（2026/12/7 核對） https://news.tvbs.com.tw/politics/3120315", "查核來源（2026/12/7 核對） https://www.cna.com.tw/news/asoc/202601120163.aspx", "查核來源（2026/12/7 核對） https://udn.com/news/story/7321/9629793", "查核來源（2026/12/7 核對） https://udn.com/news/story/7321/9260244"], [["7 年 10 月 — 一審合併刑度，褫奪公權 5 年", "臺灣士林地方法院一審判決（案號未取得）〔+1,+2〕", "僅媒體報導", "相符：判決書與士林地院新聞稿未取得；中央社、聯合報。檢方已以量刑過輕上訴（中央社2026/2/9）。"], ["約 7 個月 — 2025/2 搜索後羈押禁見，9 月高院裁定交保", "臺灣高等法院114年度抗字第2227號刑事裁定（114/9/12）；同院114年度抗字第1397號（114/6/16）〔+3,+4〕", "文件", "有出入：搜索後並未羈押而是當天100萬交保；羈押是2025/6/3至9/12，約3個多月，不是約7個月，也不是從2月起算。（本次已依原始文件更正）"], ["455 萬 — 繳回並宣告沒收的犯罪所得", "士林地院一審判決（未取得）〔+5〕", "僅媒體報導", "相符：僅聯合報；中央社報導中為起訴指控384萬助理費+70萬餘賄款。"], ["落選 — 脫黨參選 2026 議員，未能連任", "中選會公告（未直接取得）〔+6,+7〕", "僅媒體報導", "相符：落選相符；「脫黨」措辭待確認——資料顯示她遭停權後以無黨籍參選，未查到她正式退黨的紀錄。NOWnews與數位時代皆整理自中選會開票資料。"], ["陳怡君 | 台北市議員 | 民進黨 | 一審 7 年 10 月；停權；落選", "—〔+8,+9〕", "僅媒體報導", "相符"], ["張惠霖 | 辦公室主任 | 一審 5 年 10 月；二審改口", "—〔+10,+11〕", "僅媒體報導", "相符"], ["胡偉良、高明義 | 品嘉建設 | 行賄 | 1 年、6 月", "—〔+12〕", "僅媒體報導", "相符：僅聯合報一家；是否緩刑或易科未查到。"]])
