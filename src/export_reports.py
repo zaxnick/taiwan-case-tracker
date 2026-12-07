@@ -9,7 +9,7 @@ def all_D():
     Ds = [d_upd.apply(d_deep.apply(copy.deepcopy(importlib.import_module(m).D))) for m in MODS]
     import d_fee, d_rest
     import d_policy
-    Ds += [renumber(d_upd.apply(copy.deepcopy(D))) for D in d_fee.ALL + d_rest.ALL + [d_deep.apply(copy.deepcopy(x)) for x in d_policy.ALL] + __import__("d_dpp").ALL + __import__("d_kmt").ALL + __import__("d_tnpv").ALL + [x for x in __import__("d_new3").ALL if x["slug"]!="oil_bap"] + __import__("d_av").ALL]
+    Ds += [renumber(d_upd.apply(copy.deepcopy(D))) for D in d_fee.ALL + d_rest.ALL + [d_deep.apply(copy.deepcopy(x)) for x in d_policy.ALL] + __import__("d_dpp").ALL + __import__("d_kmt").ALL + __import__("d_tnpv").ALL + [x for x in __import__("d_new3").ALL if x["slug"]!="oil_bap"] + __import__("d_av").ALL + __import__("d_alleg").ALL]
     return Ds
 
 PAT = re.compile(r'〔([0-9,]+)〕')
