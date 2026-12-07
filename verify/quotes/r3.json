@@ -1,0 +1,875 @@
+[
+ {
+  "id": "pol_budget#196",
+  "quote": "預算由行政院編、立院不能換角色",
+  "result": "措辭不同",
+  "original": "國家的預算經過行政院的編製，請立法院審議，「不能亂了這個角色，或是對換這個角色」",
+  "speaker": "行政院長卓榮泰",
+  "url": "https://www.cna.com.tw/news/aipl/202612040034.aspx",
+  "note": "報告為濃縮改寫；聯合報9892001無此句（李慧芝稱「形同由立法權代替行政部門規劃預算」）"
+ },
+ {
+  "id": "pol_budget#197",
+  "quote": "總預算延宕是因為賴清德不尊重立院",
+  "result": "措辭不同",
+  "original": "總預算之所以沒有辦法順利送到立法院（無法付委），是因為賴清德不尊重立法院三讀通過的法案",
+  "speaker": "國民黨主席鄭麗文",
+  "url": "https://newtalk.tw/news/view/2026-01-05/1013287",
+  "note": "原文是「不尊重立法院三讀通過的法案」；中央社、聯合報出處皆無"
+ },
+ {
+  "id": "pol_budget#198",
+  "quote": "延宕是藍白政治操作",
+  "result": "措辭不同",
+  "original": "關鍵原因在於藍白掌控的立法院政治操作不斷",
+  "speaker": "民進黨發言人吳崢",
+  "url": "https://newtalk.tw/news/view/2026-01-05/1013287",
+  "note": "中央社、旺得富出處皆無此說法"
+ },
+ {
+  "id": "pol_defense#199",
+  "quote": "預算中心以新GDP估2.92%",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://udn.com/news/story/10930/8955077",
+  "note": "聯合報此頁只有3.32%，無2.92%與預算中心。但同清單#200的中國時報20260524000341有「國防經費9495億元占GDP比率將降至2.92％」，引述立法院預算中心評估，可作出處"
+ },
+ {
+  "id": "pol_defense#200",
+  "quote": "國防預算占 GDP 3.32%",
+  "result": "措辭不同",
+  "original": "預計占GDP的3.32％（標題：佔GDP3.32%）",
+  "speaker": "公視記者敘述（行政院會通過總預算）",
+  "url": "https://news.pts.org.tw/article/766796",
+  "note": "數字相符，屬改寫；中時另寫「約占GDP之3.32％」"
+ },
+ {
+  "id": "pol_defense#201",
+  "quote": "藍白刪國防預算",
+  "result": "原文找不到",
+  "original": "行政院版的1.25兆元規模、遭刪除約4700億元",
+  "speaker": "公視記者敘述",
+  "url": "https://news.pts.org.tw/article/807508",
+  "note": "無「藍白刪國防預算」一語；標題為「藍白聯手通過7800億上限版本」"
+ },
+ {
+  "id": "pol_defense#202",
+  "quote": "國防預算只剩 GDP 1.8%",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://thethemeshop.xyz/2026/08/10/kan-xin-wen-huan-hao-li-5-ji-jiang-huo-de2mei-0-50-ci-pianget2mei-zai-chuang-xin/",
+  "note": "該網址現為「網域出售」JS頁，無文章；公視、中時也無1.8%"
+ },
+ {
+  "id": "pol_moda#203",
+  "quote": "33 億刪到剩 1 元",
+  "result": "措辭不同",
+  "original": "原則預算 33 億元……總預算最終被砍到剩下 1 元",
+  "speaker": "懶人包網站作者",
+  "url": "https://neww.tw/budget-delete/",
+  "note": "中央社202501210298無此說，實為刪35.82億、約4成"
+ },
+ {
+  "id": "pol_moda#204",
+  "quote": "33 億刪到 1 元",
+  "result": "措辭不同",
+  "original": "數發部預算 – 原編列 33 億 → 1 元",
+  "speaker": "懶人包網站（小標）",
+  "url": "https://neww.tw/budget-delete/",
+  "note": "網站小標與內文均無「刪到1元」原字"
+ },
+ {
+  "id": "pol_moda#205",
+  "quote": "114年度預算總說明",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://news.pts.org.tw/article/734795",
+  "note": "公視頁無「114年度預算總說明」字樣（這是數發部文件名稱）；公視有「將86.59億元預算大砍35.82億元，刪減比率達40%」"
+ },
+ {
+  "id": "pol_moda#206",
+  "quote": "凍結26件、10.6億元",
+  "result": "措辭不同",
+  "original": "數發部主管 26 10.6（表頭單位：件,億元）",
+  "speaker": "行政院主計總處文件（凍結案件分析表）",
+  "url": "https://www.ey.gov.tw/File/F69CAB227DC1D5F4?A=C",
+  "note": "數字相符，為報告依表格概括"
+ },
+ {
+  "id": "pol_moda#207",
+  "quote": "刪減26億元、10.6%",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.ey.gov.tw/File/F69CAB227DC1D5F4?A=C",
+  "note": "文件無數發部刪減數；26、10.6是凍結件數與金額，與報告的更正說明一致"
+ },
+ {
+  "id": "pol_moda#208",
+  "quote": "原訂2025年底",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://ec.ltn.com.tw/article/breakingnews/5358456",
+  "note": "自由時報無原訂上線時間的說法"
+ },
+ {
+  "id": "pol_moda#209",
+  "quote": "預算被刪影響打詐與資安",
+  "result": "措辭不同",
+  "original": "打詐當然也受到影響……對國家資安防護有很大影響",
+  "speaker": "數位發展部長黃彥男",
+  "url": "https://www.cna.com.tw/news/aipl/202501210298.aspx",
+  "note": "兩段話合併改寫"
+ },
+ {
+  "id": "pol_moda#210",
+  "quote": "數發部預算 33 億刪到 1 元",
+  "result": "措辭不同",
+  "original": "數發部預算 – 原編列 33 億 → 1 元",
+  "speaker": "懶人包網站（小標）",
+  "url": "https://neww.tw/budget-delete/",
+  "note": "同#204；中央社無此說"
+ },
+ {
+  "id": "pol_nsl#211",
+  "quote": "國安修法刻不容緩",
+  "result": "措辭不同",
+  "original": "儘速完成修法程序，以強固國家安全法制",
+  "speaker": "行政院長卓榮泰",
+  "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//a2b2b045-c4cd-4113-bdc0-d7c2af63d391",
+  "note": "無「刻不容緩」一詞；TVBS英文版被擋無法開啟"
+ },
+ {
+  "id": "pol_nsl#212",
+  "quote": "行政擴權、限制言論",
+  "result": "措辭不同",
+  "original": "對行政單位太擴權了",
+  "speaker": "國民黨立委王鴻薇（另高金素梅、廖先翔談言論與寒蟬效應）",
+  "url": "https://udn.com/news/story/6656/9474636",
+  "note": "「行政擴權、限制言論」為多位藍委說法的歸納"
+ },
+ {
+  "id": "pol_nuclear#213",
+  "quote": "今年（2026）11月",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://udn.com/news/story/6656/9844158",
+  "note": "聯合報此頁無此字樣。但Yahoo（#215出處）有經長龔明鑫「原定今（2026）年11月再生能源占比20%目標，預計要2029年會達到」"
+ },
+ {
+  "id": "pol_nuclear#214",
+  "quote": "2028年底左右",
+  "result": "原文有",
+  "original": "大約2028年底左右",
+  "speaker": "經濟部次長何晉滄",
+  "url": "https://udn.com/news/story/7238/9393319",
+  "note": "正文另作「大概2028年的年底左右」"
+ },
+ {
+  "id": "pol_nuclear#215",
+  "quote": "2025 年綠電 20%",
+  "result": "措辭不同",
+  "original": "2025年原目標為燃氣發電50%、燃煤30%與再生能源20%，因疫情關係延後到2026年11月達成",
+  "speaker": "中央社記者敘述（依經濟部規劃）",
+  "url": "https://www.cna.com.tw/news/afe/202509260253.aspx",
+  "note": "能源署澄清稿無法開啟；Yahoo另寫「2025年達成能源占比『532』目標」"
+ },
+ {
+  "id": "pol_nuclear#216",
+  "quote": "綠電跳票是環評三法害的",
+  "result": "措辭不同",
+  "original": "因為光電環評三法修法通過，讓光電推動更為困難",
+  "speaker": "經濟部長龔明鑫",
+  "url": "https://e-info.org.tw/node/243007",
+  "note": "官方確有歸因環評三法，但「害的」是改寫；中央社無"
+ },
+ {
+  "id": "pol_nuclear#217",
+  "quote": "重啟省 1 兆電費",
+  "result": "措辭不同",
+  "original": "依計畫延役20年，全民最多將省超過1兆元電費",
+  "speaker": "工商時報撰稿人王玉樹（敘述）",
+  "url": "https://www.ctee.com.tw/news/20261205700831-430503",
+  "note": "標題「全民估省1兆元電費」；註明未計入重啟費用"
+ },
+ {
+  "id": "pol_power#218",
+  "quote": "1/31",
+  "result": "措辭不同",
+  "original": "要求政府於2028年1月底前，應全面凍漲油、電價",
+  "speaker": "聯合報記者敘述（主決議內容）",
+  "url": "https://udn.com/news/story/6656/9891693",
+  "note": "原文寫「1月底」，無「1/31」"
+ },
+ {
+  "id": "pol_power#219",
+  "quote": "電價凍漲照顧民生",
+  "result": "措辭不同",
+  "original": "經濟部已表態支持民生電價凍漲",
+  "speaker": "經濟部",
+  "url": "https://money.udn.com/money/story/7307/9909393",
+  "note": "無「照顧民生」；民視頁無法開啟"
+ },
+ {
+  "id": "pol_power#220",
+  "quote": "能源配比錯誤造成虧損",
+  "result": "原文找不到",
+  "original": "本期電價主要受到中東戰事影響國際燃料價格大幅上漲",
+  "speaker": "經濟部次長賴建信轉述審議會",
+  "url": "https://www.cna.com.tw/news/afe/202609180272.aspx",
+  "note": "無能源配比說法；民視頁無法開啟"
+ },
+ {
+  "id": "pol_social#221",
+  "quote": "台灣未來帳戶",
+  "result": "原文有",
+  "original": "藍白今天共同宣布推出『台灣未來帳戶』政策",
+  "speaker": "國民黨鄭麗文、民眾黨黃國昌",
+  "url": "https://www.cna.com.tw/news/aipl/202512250082.aspx",
+  "note": "原出處自由時報主題頁無法開啟，搜尋取得中央社2025/12/25替代出處"
+ },
+ {
+  "id": "pol_social#222",
+  "quote": "選擇性審查總預算",
+  "result": "原文有",
+  "original": "在民進黨團持續反對「選擇性審查總預算」",
+  "speaker": "世界日報記者敘述（民進黨團立場）",
+  "url": "https://www.worldjournal.com/wj/amp/story/121218/9300323",
+  "note": ""
+ },
+ {
+  "id": "pol_social#223",
+  "quote": "讓年輕人敢婚、敢生、敢養",
+  "result": "措辭不同",
+  "original": "打造讓年輕世代願意成家、安心育兒的環境",
+  "speaker": "衛福部",
+  "url": "https://news.nextapple.com/life/20260520/DD83C13DDFB30FA61A6D15ADC08C493A",
+  "note": "工商時報出處無"
+ },
+ {
+  "id": "pol_social#224",
+  "quote": "健保費不會漲",
+  "result": "措辭不同",
+  "original": "健保費不會調漲",
+  "speaker": "衛福部長石崇良",
+  "url": "https://health.tvbs.com.tw/medical/366268",
+  "note": "僅差「調」字；健保署精算報告反指需調升費率"
+ },
+ {
+  "id": "puyuma#225",
+  "quote": "普悠瑪出軌害6歲童終身殘疾 台鐵、司機員確定賠1949萬",
+  "result": "原文有",
+  "original": "普悠瑪出軌害6歲童終身殘疾 台鐵、司機員確定賠1949萬",
+  "speaker": "世界日報標題",
+  "url": "https://www.worldjournal.com/wj/amp/story/121221/8938724",
+  "note": "網頁被robots擋無法讀取；以WebSearch結果標題核對相同"
+ },
+ {
+  "id": "puyuma#226",
+  "quote": "台鐵給了故障列車",
+  "result": "原文找不到",
+  "original": "尤振仲因ATP系統故障，誤判列車動力已切斷",
+  "speaker": "中央社轉述宜蘭地院",
+  "url": "https://www.cna.com.tw/news/asoc/202303035003.aspx",
+  "note": "自由時報（律師主張）無法開啟；中央社無此句"
+ },
+ {
+  "id": "racto#227",
+  "quote": "1 批超標",
+  "result": "措辭不同",
+  "original": "1批檢出「超標」萊克多巴胺",
+  "speaker": "行政院",
+  "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/d2d9c4c2-3d3a-49ba-8add-7360e0a411e3",
+  "note": "僅用字小差"
+ },
+ {
+  "id": "racto#228",
+  "quote": "美豬 0 批含萊劑",
+  "result": "措辭不同",
+  "original": "美國豬肉……檢驗263批，合格率100%，且「每一批」均不含微量萊劑",
+  "speaker": "行政院",
+  "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/d2d9c4c2-3d3a-49ba-8add-7360e0a411e3",
+  "note": "查核中心寫「美國進口豬肉在邊境查驗均未檢出萊劑」；台灣英文新聞無法開啟"
+ },
+ {
+  "id": "racto#229",
+  "quote": "驗了多少",
+  "result": "無出處",
+  "original": "",
+  "speaker": "",
+  "url": "",
+  "note": "報告自己的用語；搜尋無對應出處"
+ },
+ {
+  "id": "racto#230",
+  "quote": "逾 5,200 公噸",
+  "result": "原文找不到",
+  "original": "自110年至113年7月……美國輸入2.8萬公噸",
+  "speaker": "食藥署",
+  "url": "https://news.pts.org.tw/article/712235",
+  "note": ""
+ },
+ {
+  "id": "racto#231",
+  "quote": "只有 1 批超標",
+  "result": "措辭不同",
+  "original": "1批檢出「超標」萊克多巴胺",
+  "speaker": "行政院",
+  "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/d2d9c4c2-3d3a-49ba-8add-7360e0a411e3",
+  "note": "原文無「只有」"
+ },
+ {
+  "id": "racto#232",
+  "quote": "冷凍豬肉",
+  "result": "原文有",
+  "original": "美國豬肉在台灣的進口冷凍豬肉市場占有率一直相當高",
+  "speaker": "曾志超（工商時報專家傳真）",
+  "url": "https://chinatimes.com/realtimenews/20230605000125-261509",
+  "note": "同文有「2022年……美豬進口量剩847公噸」"
+ },
+ {
+  "id": "scam#233",
+  "quote": "月均降 59%",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://n.yam.com/Article/20250109432510",
+  "note": "三個出處（警政時報、TVBS兩篇）均無59%"
+ },
+ {
+  "id": "scam#234",
+  "quote": "提高 3%",
+  "result": "原文有",
+  "original": "查扣不法所得提高3%",
+  "speaker": "行政院綱領2.0頁（內政部等）",
+  "url": "https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/c93637bd-ddc2-4447-8829-246a5ca0befc",
+  "note": "iThome無法開啟"
+ },
+ {
+  "id": "scam#235",
+  "quote": "預算翻倍詐騙不減",
+  "result": "原文有",
+  "original": "預算翻倍詐騙不減 檢視打詐實效與被害人權益保障",
+  "speaker": "國民黨立委公聽會名稱（照片說明）",
+  "url": "https://udn.com/news/story/6656/9191714",
+  "note": ""
+ },
+ {
+  "id": "scam#236",
+  "quote": "電信網路詐欺",
+  "result": "原文有",
+  "original": "電信網路詐欺犯罪抑制成效",
+  "speaker": "行政院打詐綱領3.0簡報",
+  "url": "https://www.ey.gov.tw/File/4B6B270F78E03701?A=C",
+  "note": "165儀錶板首頁與今周刊均無此詞"
+ },
+ {
+  "id": "scam#237",
+  "quote": "提高 5%",
+  "result": "原文有",
+  "original": "電信詐騙案件查獲集團數提高5%",
+  "speaker": "行政院綱領2.0頁",
+  "url": "https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/c93637bd-ddc2-4447-8829-246a5ca0befc",
+  "note": ""
+ },
+ {
+  "id": "scam#238",
+  "quote": "財損降 30%",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/8aade677-8e91-4ec3-95e2-f757d9e43894",
+  "note": "3.0新聞稿與2.0頁均無30%；3.0簡報（#236出處）有「-30%」字樣，可能才是出處"
+ },
+ {
+  "id": "scam#239",
+  "quote": "一夕暴增",
+  "result": "原文有",
+  "original": "致使詐騙案件一夕暴增",
+  "speaker": "風傳媒鍾秉哲文章摘要",
+  "url": "https://www.storm.mg/keyword/打詐國家隊",
+  "note": ""
+ },
+ {
+  "id": "scam#240",
+  "quote": "詐騙逐年惡化",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.storm.mg/keyword/打詐國家隊",
+  "note": "報告自身的假設性說法"
+ },
+ {
+  "id": "scam#241",
+  "quote": "打詐見效",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.storm.mg/keyword/打詐國家隊",
+  "note": "報告自身的假設性說法"
+ },
+ {
+  "id": "scam#242",
+  "quote": "還給被害人",
+  "result": "無出處",
+  "original": "",
+  "speaker": "",
+  "url": "",
+  "note": "報告自身用語；搜尋無對應"
+ },
+ {
+  "id": "scam#243",
+  "quote": "詐騙之島",
+  "result": "原文有",
+  "original": "台灣被貼上「詐騙之島」標籤",
+  "speaker": "民眾黨團",
+  "url": "https://wantrich.chinatimes.com/news/20250705900079-420501",
+  "note": ""
+ },
+ {
+  "id": "scam#244",
+  "quote": "併科罰金 150 萬元",
+  "result": "原文有",
+  "original": "併科罰金新臺幣150萬元（陳振坤部分為壹佰伍拾萬元）",
+  "speaker": "臺北地院新聞稿",
+  "url": "https://www.judicial.gov.tw/tw/cp-1888-1136239-6a348-1.html",
+  "note": "張淑芬、陳振坤洗錢罪皆併科150萬"
+ },
+ {
+  "id": "scam#245",
+  "quote": "向公庫支付 100 萬元",
+  "result": "原文有",
+  "original": "陳振坤緩刑4年，並應向公庫支付新臺幣100萬元",
+  "speaker": "臺北地院新聞稿",
+  "url": "https://www.judicial.gov.tw/tw/cp-1888-1136239-6a348-1.html",
+  "note": ""
+ },
+ {
+  "id": "scam#246",
+  "quote": "定讞 13 年",
+  "result": "原文找不到",
+  "original": "曾耀鋒銀行法部分處有期徒刑13年6月",
+  "speaker": "臺北地院新聞稿",
+  "url": "https://www.judicial.gov.tw/tw/cp-1888-1136239-6a348-1.html",
+  "note": "此為一審新聞稿，無「定讞」；稱「本案得上訴」"
+ },
+ {
+  "id": "scam#247",
+  "quote": "一直羈押",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.judicial.gov.tw/tw/cp-1888-1136239-6a348-1.html",
+  "note": "無「羈押」字樣"
+ },
+ {
+  "id": "scam#248",
+  "quote": "月均財損降 59%",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.ey.gov.tw/File/4B6B270F78E03701?A=C",
+  "note": "3.0簡報只有-41%、-30%；今周刊稱同期降約48%"
+ },
+ {
+  "id": "scam#249",
+  "quote": "全數達標",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/8aade677-8e91-4ec3-95e2-f757d9e43894",
+  "note": "3.0新聞稿、2.0頁均無；iThome無法開啟"
+ },
+ {
+  "id": "scam#250",
+  "quote": "攔阻 218 億、查扣 243 億",
+  "result": "措辭不同",
+  "original": "攔阻金額 218 億餘元……查扣不法所得 243 億餘元",
+  "speaker": "行政院打詐綱領3.0簡報",
+  "url": "https://www.ey.gov.tw/File/4B6B270F78E03701?A=C",
+  "note": "科技新報、今周刊均無此數"
+ },
+ {
+  "id": "scam#251",
+  "quote": "北檢主動偵辦",
+  "result": "措辭不同",
+  "original": "台北地檢署去年10月15日主動分案偵辦太子集團洗錢案",
+  "speaker": "中央社記者敘述（遠見轉載）",
+  "url": "https://www.gvm.com.tw/article/128452",
+  "note": "分案在美方10/8、10/14行動之後"
+ },
+ {
+  "id": "scam#252",
+  "quote": "帶回台灣審",
+  "result": "措辭不同",
+  "original": "爭取將台灣人遣返回台受審",
+  "speaker": "刑事局駐胡志明市聯絡官",
+  "url": "https://www.cna.com.tw/news/asoc/202504100139.aspx",
+  "note": "為「爭取」，非已帶回；公視稱送中國可能性高"
+ },
+ {
+  "id": "taroko#253",
+  "quote": "判 12 年 6 月",
+  "result": "原文有",
+  "original": "二審改判12年6月徒刑",
+  "speaker": "中央社／鏡週刊敘述",
+  "url": "https://www.cna.com.tw/news/asoc/202604230216.aspx",
+  "note": "中央社寫「妨害投標罪10月徒刑定讞」"
+ },
+ {
+  "id": "taroko#254",
+  "quote": "民事判賠，台鐵負4成",
+  "result": "措辭不同",
+  "original": "台鐵也有過失，需負4成責任",
+  "speaker": "三立引花蓮地院判決",
+  "url": "https://www.setn.com/klist/453115",
+  "note": "標題「包商判賠台鐵2326萬」，確為李義祥等賠台鐵"
+ },
+ {
+  "id": "tn_chenkl#255",
+  "quote": "他的話不被相信也沒人想聽",
+  "result": "原文有",
+  "original": "他的話不被相信也沒人想聽（標題）；內文：因為他所說的話不會被相信，也沒人要聽",
+  "speaker": "陳凱凌",
+  "url": "https://udn.com/news/story/7321/9519906",
+  "note": "標題逐字相符，內文用字不同"
+ },
+ {
+  "id": "tn_chenkl#256",
+  "quote": "不該過就不會過",
+  "result": "原文有",
+  "original": "不該過就不會過",
+  "speaker": "農業局陳姓前專員",
+  "url": "https://udn.com/news/story/7321/8955999",
+  "note": ""
+ },
+ {
+  "id": "tn_kuoxl#257",
+  "quote": "親自催辦",
+  "result": "原文有",
+  "original": "還將市府承辦人員叫到服務處「親自催辦」",
+  "speaker": "檢方",
+  "url": "https://udn.com/news/story/7321/9047072",
+  "note": ""
+ },
+ {
+  "id": "tn_kuoxl#258",
+  "quote": "100萬交保",
+  "result": "原文找不到",
+  "original": "郭則以30萬元交保",
+  "speaker": "鏡週刊",
+  "url": "https://www.mirrormedia.mg/story/20250818inv004",
+  "note": "此頁無「100萬交保」，寫30萬元"
+ },
+ {
+  "id": "tn_kuoxl#259",
+  "quote": "莫名其妙，無言以對",
+  "result": "原文有",
+  "original": "覺得「莫名其妙，無言以對」",
+  "speaker": "郭信良",
+  "url": "https://udn.com/news/story/7321/9047072",
+  "note": "LINE TODAY頁無此句"
+ },
+ {
+  "id": "tn_kuoxl#260",
+  "quote": "感謝司法還我清白",
+  "result": "原文有",
+  "original": "感謝司法還我清白",
+  "speaker": "郭信良（貼文）",
+  "url": "https://www.worldjournal.com/wj/story/121218/9092097",
+  "note": ""
+ },
+ {
+  "id": "tp_nuke#261",
+  "quote": "標案賺錢就分好處",
+  "result": "措辭不同",
+  "original": "標案賺錢就會分享給核二廠公務員",
+  "speaker": "檢方",
+  "url": "https://www.cna.com.tw/news/asoc/202608130069.aspx",
+  "note": "業者郝致衡原話為「我有賺錢都有你好處」"
+ },
+ {
+  "id": "tp_nuke#262",
+  "quote": "檢廉今搜索核一、核二",
+  "result": "原文找不到",
+  "original": "台電核一、核二廠再爆洩密收賄弊端 經理與業者2官商聲押禁見",
+  "speaker": "聯合報相關新聞標題",
+  "url": "https://udn.com/news/story/7321/9572622",
+  "note": "最接近的是相關新聞標題，非此字樣"
+ },
+ {
+  "id": "tp_nuke#263",
+  "quote": "涉案時為修配組經理",
+  "result": "措辭不同",
+  "original": "時任修配組經理陳聰德",
+  "speaker": "中央社",
+  "url": "https://www.cna.com.tw/news/asoc/202608130291.aspx",
+  "note": ""
+ },
+ {
+  "id": "tp_nuke#264",
+  "quote": "配合調查，將精進採購制度",
+  "result": "措辭不同",
+  "original": "台電回應配合調查，也將精進採購制度",
+  "speaker": "台電",
+  "url": "https://news.pts.org.tw/article/747223",
+  "note": "公視此文日期2025/4/18（出處標2025/7）；中央社、遠見無台電回應"
+ },
+ {
+  "id": "tsai_cy#265",
+  "quote": "不知道妻子在做什麼",
+  "result": "措辭不同",
+  "original": "蔡原本喊冤，稱對妻子工作內容不知情",
+  "speaker": "蔡政宜（記者轉述）",
+  "url": "https://udn.com/news/story/7321/9233340",
+  "note": "後改口承認"
+ },
+ {
+  "id": "vaccine#266",
+  "quote": "超前部署",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.cna.com.tw/news/aipl/202303010242.aspx",
+  "note": "監察院報導無「超前部署」"
+ },
+ {
+  "id": "vaccine#267",
+  "quote": "與 AZ 比抗體",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://mohw.gov.tw/cp-6651-78877-1.html",
+  "note": "康健兩頁無法開啟；衛福部頁無AZ。報導者標題有「得和AZ做療效PK」"
+ },
+ {
+  "id": "vaccine#268",
+  "quote": "採購契約＋捐贈契約",
+  "result": "措辭不同",
+  "original": "由疾管署周志浩署長完成捐贈契約之簽署手續",
+  "speaker": "行政院",
+  "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/c74220f4-44ca-4fca-afb8-377c3debbe93",
+  "note": "搜尋所得；僅有「捐贈契約」，另稱「採購前置作業所需之法律文件」，無「採購契約」"
+ },
+ {
+  "id": "vaccine#269",
+  "quote": "30 年",
+  "result": "原文有",
+  "original": "將公文「保存年限」最長者訂為30年，未滿30年不得銷毀",
+  "speaker": "疾管署（指揮中心）",
+  "url": "https://mohw.gov.tw/cp-16-71955-1.html",
+  "note": "搜尋所得，2022/10/17"
+ },
+ {
+  "id": "vaccine#270",
+  "quote": "封存 30 年",
+  "result": "原文有",
+  "original": "絕非「封存」30 年",
+  "speaker": "行政院（高端合約專案報告）",
+  "url": "https://www.ey.gov.tw/File/CF01BF8A398906C3",
+  "note": "以政府否認的形式出現"
+ },
+ {
+  "id": "vaccine#271",
+  "quote": "保障國人健康 已向國外採購2,000萬劑及預採購國產1,000萬劑COVID-19疫苗",
+  "result": "原文有",
+  "original": "保障國人健康 已向國外採購2,000萬劑及預採購國產1,000萬劑COVID-19疫苗",
+  "speaker": "衛福部",
+  "url": "https://mohw.gov.tw/cp-16-61081-1.html",
+  "note": ""
+ },
+ {
+  "id": "vaccine#272",
+  "quote": "近2,000萬",
+  "result": "原文找不到",
+  "original": "目前已完成採購……疫苗約2,000萬劑",
+  "speaker": "衛福部",
+  "url": "https://mohw.gov.tw/cp-16-61081-1.html",
+  "note": "無「近2,000萬」"
+ },
+ {
+  "id": "vaccine#273",
+  "quote": "約2,000萬",
+  "result": "原文有",
+  "original": "疫苗約2,000萬劑",
+  "speaker": "衛福部",
+  "url": "https://mohw.gov.tw/cp-16-61081-1.html",
+  "note": ""
+ },
+ {
+  "id": "vaccine#274",
+  "quote": "嚴正澄清…趕在高端解盲前，食藥署搶發審查標準",
+  "result": "原文有",
+  "original": "嚴正澄清有關媒體報導「趕在高端解盲前，食藥署搶發審查標準！…」",
+  "speaker": "衛福部/食藥署（標題）",
+  "url": "https://mohw.gov.tw/cp-17-61390-1.html",
+  "note": ""
+ },
+ {
+  "id": "vaccine#275",
+  "quote": "6月10日上午",
+  "result": "原文有",
+  "original": "食藥署於今(110)年6月10日上午新聞稿",
+  "speaker": "衛福部/食藥署",
+  "url": "https://mohw.gov.tw/cp-17-61390-1.html",
+  "note": ""
+ },
+ {
+  "id": "vaccine#276",
+  "quote": "不起訴或簽結",
+  "result": "措辭不同",
+  "original": "檢方認為罪證不足簽結",
+  "speaker": "聯合報敘述",
+  "url": "https://udn.com/news/story/7321/9457275",
+  "note": "只有「簽結」，無「不起訴」"
+ },
+ {
+  "id": "vaccine#277",
+  "quote": "事後請辭",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://judgment.judicial.gov.tw/FILES/SLDM/112%2c%e7%9f%9a%e8%a8%b4%2c1%2c20230906%2c1.pdf",
+  "note": "判決無請辭/辭職字樣"
+ },
+ {
+  "id": "vaccine#278",
+  "quote": "多件告發簽結",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/a18a12af-8a7e-4570-a31f-f18f8fa43440",
+  "note": "此頁是長照3.0新聞稿，與疫苗無關，出處疑貼錯"
+ },
+ {
+  "id": "vaccine#279",
+  "quote": "沒有先射箭再畫靶",
+  "result": "措辭不同",
+  "original": "並無所謂先射箭再畫靶情形",
+  "speaker": "疾管署",
+  "url": "https://mohw.gov.tw/cp-6651-78877-1.html",
+  "note": "報導者頁無射箭畫靶"
+ },
+ {
+  "id": "vaccine#280",
+  "quote": "有做三期",
+  "result": "措辭不同",
+  "original": "高端疫苗有做幾個第3期臨床試驗",
+  "speaker": "指揮官王必勝",
+  "url": "https://www.cna.com.tw/news/ahel/202211050116.aspx",
+  "note": ""
+ },
+ {
+  "id": "vaccine#281",
+  "quote": "並非沒有做或沒有通過",
+  "result": "原文有",
+  "original": "並非沒有做或沒有通過",
+  "speaker": "指揮官王必勝（臉書）",
+  "url": "https://www.cna.com.tw/news/ahel/202211050116.aspx",
+  "note": ""
+ },
+ {
+  "id": "vaccine#282",
+  "quote": "沒有問題",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://mohw.gov.tw/cp-6651-78877-1.html",
+  "note": "三出處皆無；疾管署用「絕無不法情事」「查無不法」"
+ },
+ {
+  "id": "vaccine#283",
+  "quote": "合約封存 30 年",
+  "result": "措辭不同",
+  "original": "同樣沒有「封存」30 年的問題",
+  "speaker": "行政院（專案報告）",
+  "url": "https://www.ey.gov.tw/File/CF01BF8A398906C3",
+  "note": "只以政府否認形式出現；NOWnews國民黨團稿、中央社均無"
+ },
+ {
+  "id": "vaccine#284",
+  "quote": "把全民當白老鼠",
+  "result": "措辭不同",
+  "original": "沒有正當理由把大家當成白老鼠",
+  "speaker": "精神科醫師沈政男",
+  "url": "https://www.nownews.com/news/5293435",
+  "note": "搜尋所得；說話者是醫師，非在野政黨，用「大家」非「全民」"
+ },
+ {
+  "id": "vaccine#285",
+  "quote": "台灣政府",
+  "result": "措辭不同",
+  "original": "必須寫『獨立的台灣政府』（Independent Government of Taiwan）",
+  "speaker": "郭台銘辦公室聲明（引信件）",
+  "url": "https://www.storm.mg/article/4788458",
+  "note": "搜尋所得；原文為「獨立的台灣政府」"
+ },
+ {
+  "id": "vaccine#286",
+  "quote": "我也打高端",
+  "result": "無出處",
+  "original": "",
+  "speaker": "",
+  "url": "",
+  "note": "搜尋後開中央社、新頭殼兩篇均無"
+ },
+ {
+  "id": "vaccine#287",
+  "quote": "安全又有效",
+  "result": "無出處",
+  "original": "",
+  "speaker": "",
+  "url": "",
+  "note": "搜尋後開中央社、自由兩篇均無"
+ },
+ {
+  "id": "vaccine#288",
+  "quote": "遲來的清白與公道",
+  "result": "無出處",
+  "original": "",
+  "speaker": "",
+  "url": "",
+  "note": "搜尋結果自由時報無法開啟；新頭殼頁無此句"
+ },
+ {
+  "id": "vaccine#289",
+  "quote": "總分是一萬分嗎？",
+  "result": "無出處",
+  "original": "",
+  "speaker": "",
+  "url": "",
+  "note": "搜尋後TVBS頁無此句"
+ },
+ {
+  "id": "vaccine#290",
+  "quote": "害命謀財",
+  "result": "無出處",
+  "original": "",
+  "speaker": "",
+  "url": "",
+  "note": "搜尋後聯合報兩篇均無（柯批「不要臉」「沒有天良」）"
+ },
+ {
+  "id": "xiao_qh#291",
+  "quote": "民進黨政府任命",
+  "result": "無出處",
+  "original": "",
+  "speaker": "",
+  "url": "",
+  "note": "報告標註用語，搜尋無對應"
+ },
+ {
+  "id": "xiao_qh#292",
+  "quote": "只是選民陳情",
+  "result": "原文找不到",
+  "original": "透過這種民眾陳情的方式來讓民意代表來開協調會",
+  "speaker": "洪孟楷",
+  "url": "https://news.tvbs.com.tw/politics/2466755",
+  "note": "意思相近但未說「只是」選民陳情，反指業者謊稱合法"
+ }
+]

@@ -1,0 +1,936 @@
+[
+ {
+  "id": "ace#0",
+  "slug": "ace",
+  "quote": "資產代幣化",
+  "context": "新北刑大稱同集團另以藝術品、普洱茶等「資產代幣化」虛擬幣詐騙逾 400 人、24 億餘元，來姓主嫌等 9 人到案",
+  "sources": [
+   "三立（王牌交易所新聞列表）：第 2 波 133 人北院審理中；新北刑大另查同集團資產代幣化詐騙 24 億餘、9 人到案（2025/7/21） https://www.setn.com/klist/588046"
+  ]
+ },
+ {
+  "id": "ace#1",
+  "slug": "ace",
+  "quote": "是否重複未查到",
+  "context": "有出入：主嫌潘奕彰兩波都被起訴，兩波名單至少有1人重複，165是相加人次而非不重複人數；「是否重複未查到」應改為「至少潘奕彰重複，165為人次」。（本次已依查得資料更正）",
+  "sources": [
+   "臺北地檢署113/4/26偵查終結新聞稿（第一波）；第二波僅中央社（2026/12/7 核對） https://www.tpc.moj.gov.tw/media/357022/1130426%E8%87%BA%E5%8C%97%E5%9C%B0%E6%AA%A2%E5%81%B5%E8%BE%A6%E7%8E%8Bo%E4%BA%A4%E6%98%93%E6%89%80%E7%AD%89%E6%B6%89%E8%A9%90%E6%AC%BA%E6%A1%88%E5%81%B5%E6%9F%A5%E7%B5%82%E7%B5%90%E6%96%B0%E8%81%9E%E7%A8%BF.pdf",
+   "中央社：ACE 第 2 波起訴 133 人、被害逾 10 億 https://www.cna.com.tw/news/asoc/202409040171.aspx"
+  ]
+ },
+ {
+  "id": "ace#2",
+  "slug": "ace",
+  "quote": "至少潘奕彰重複，165為人次",
+  "context": "有出入：主嫌潘奕彰兩波都被起訴，兩波名單至少有1人重複，165是相加人次而非不重複人數；「是否重複未查到」應改為「至少潘奕彰重複，165為人次」。（本次已依查得資料更正）",
+  "sources": [
+   "臺北地檢署113/4/26偵查終結新聞稿（第一波）；第二波僅中央社（2026/12/7 核對） https://www.tpc.moj.gov.tw/media/357022/1130426%E8%87%BA%E5%8C%97%E5%9C%B0%E6%AA%A2%E5%81%B5%E8%BE%A6%E7%8E%8Bo%E4%BA%A4%E6%98%93%E6%89%80%E7%AD%89%E6%B6%89%E8%A9%90%E6%AC%BA%E6%A1%88%E5%81%B5%E6%9F%A5%E7%B5%82%E7%B5%90%E6%96%B0%E8%81%9E%E7%A8%BF.pdf",
+   "中央社：ACE 第 2 波起訴 133 人、被害逾 10 億 https://www.cna.com.tw/news/asoc/202409040171.aspx"
+  ]
+ },
+ {
+  "id": "ace#3",
+  "slug": "ace",
+  "quote": "金檢後首例裁罰",
+  "context": "原始文件未找到；金額一致；金管會新聞稿未取得。用語宜精確為「金檢後首例裁罰」，中央社未稱是虛擬資產業者有史以來首例。",
+  "sources": [
+   "中央社報導（2026/12/7 核對） https://www.cna.com.tw/news/afe/202407180392.aspx"
+  ]
+ },
+ {
+  "id": "art#4",
+  "slug": "art",
+  "quote": "逐顆檢查",
+  "context": "美國馬鈴薯法定抽批區間（食藥署稱現階段實際 2%）；院長曾說「逐顆檢查」",
+  "sources": [
+   "中時：逐顆檢驗爭議（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20260424900042-420301",
+   "世界日報：抽驗率爭議、逐顆定調 https://www.worldjournal.com/wj/story/121220/9799868"
+  ]
+ },
+ {
+  "id": "art#5",
+  "slug": "art",
+  "quote": "四大不變",
+  "context": "「四大不變」：敏感品項禁令、原產地標示、校園國產、食安機制。",
+  "sources": [
+   "衛福部：美牛四大不變 https://mohw.gov.tw/cp-7396-85455-1.html"
+  ]
+ },
+ {
+  "id": "art#6",
+  "slug": "art",
+  "quote": "萊牛萊豬",
+  "context": "在野時期對美國農產品開放的立場：見「萊牛萊豬」報告",
+  "sources": [
+   "自由時報：賴總統 2/13 籲儘速送立院（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/news/politics/breakingnews/5342410"
+  ]
+ },
+ {
+  "id": "art#7",
+  "slug": "art",
+  "quote": "對等貿易協定",
+  "context": "行政院新聞稿 115/2/13〈臺美簽署「對等貿易協定」確立對等關稅15%且不疊加…〉；聯合報 2026/4/1",
+  "sources": [
+   "行政院新聞稿 115/2/13〈臺美簽署「對等貿易協定」確立對等關稅15%且不疊加…〉；聯合報 2026/4/1（2026/12/7 核對） https://www.ey.gov.tw/Page/9277F759E41CCD91/472c4eba-b7c3-4a7d-8b39-e482e5a1548d"
+  ]
+ },
+ {
+  "id": "art#8",
+  "slug": "art",
+  "quote": "4/10 仍未送",
+  "context": "原始文件未找到；2/13「儘速」有行政院新聞稿為證，相符。「4/10 仍未送」找不到 4/10 當天的原始文件或報導；最接近的是聯合報 4/1 報導的「尚未送、待美方確認」。立法院收文紀錄未查。",
+  "sources": [
+   "行政院新聞稿 115/2/13〈臺美簽署「對等貿易協定」確立對等關稅15%且不疊加…〉；聯合報 2026/4/1（2026/12/7 核對） https://www.ey.gov.tw/Page/9277F759E41CCD91/472c4eba-b7c3-4a7d-8b39-e482e5a1548d"
+  ]
+ },
+ {
+  "id": "art#9",
+  "slug": "art",
+  "quote": "尚未送、待美方確認",
+  "context": "原始文件未找到；2/13「儘速」有行政院新聞稿為證，相符。「4/10 仍未送」找不到 4/10 當天的原始文件或報導；最接近的是聯合報 4/1 報導的「尚未送、待美方確認」。立法院收文紀錄未查。",
+  "sources": [
+   "行政院新聞稿 115/2/13〈臺美簽署「對等貿易協定」確立對等關稅15%且不疊加…〉；聯合報 2026/4/1（2026/12/7 核對） https://www.ey.gov.tw/Page/9277F759E41CCD91/472c4eba-b7c3-4a7d-8b39-e482e5a1548d"
+  ]
+ },
+ {
+  "id": "art#10",
+  "slug": "art",
+  "quote": "現階段 2%",
+  "context": "原始文件未找到；兩篇聯合報引述的食藥署說法一致，但沒有找到食藥署公告原文或立法院公報。另注意：食藥署說的是「現階段 2%」，2%–10% 是法定區間，不是實際比例。（本次已依查得資料更正）",
+  "sources": [
+   "聯合報報導（2026/12/7 核對） https://udn.com/news/story/7266/9458551"
+  ]
+ },
+ {
+  "id": "art#11",
+  "slug": "art",
+  "quote": "待美方確認後送國會",
+  "context": "相符：職稱和率團都相符。「待美方確認後送國會」在聯合報 4/1 是以行政院名義說的，沒有直接引述鄭麗君；若報告要寫成她本人的話，需要另找出處。黨籍未查核。",
+  "sources": [
+   "行政院新聞稿 115/2/13〈臺美簽署「對等貿易協定」確立對等關稅15%且不疊加…〉；聯合報 2026/4/1（2026/12/7 核對） https://www.ey.gov.tw/Page/9277F759E41CCD91/472c4eba-b7c3-4a7d-8b39-e482e5a1548d"
+  ]
+ },
+ {
+  "id": "art#12",
+  "slug": "art",
+  "quote": "15% 不疊加",
+  "context": "「15% 不疊加」",
+  "sources": [
+   "行政院：協定簽署新聞稿 https://www.ey.gov.tw/Page/9277F759E41CCD91/57ccb4e9-e592-4755-9b6f-3aaf9b49294c",
+   "台灣英文新聞：白宮稱 15% 全球關稅與 232 無關 https://www.taiwannews.com.tw/zh/news/6307474",
+   "中時：122 條款 10%→15%（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20260223900043-420201"
+  ]
+ },
+ {
+  "id": "art#13",
+  "slug": "art",
+  "quote": "報請行政院核轉立法院審議",
+  "context": "條文是「報請行政院核轉立法院審議」；政院舉的帛琉前例，報院後約 2 個月送立院。截至最後確認日 4/10，已超過前例間隔；之後狀態未查到。",
+  "sources": [
+   "中央社：30 天送立院規定 https://www.cna.com.tw/news/aipl/202602130234.aspx",
+   "經濟日報：政院解釋 30 天、帛琉協定前例 https://money.udn.com/money/story/7307/9361099"
+  ]
+ },
+ {
+  "id": "art#14",
+  "slug": "art",
+  "quote": "標準不變",
+  "context": "馬鈴薯「標準不變」",
+  "sources": [
+   "衛福部（轉行政院）：馬鈴薯標準不變 https://mohw.gov.tw/cp-16-86211-1.html"
+  ]
+ },
+ {
+  "id": "art#15",
+  "slug": "art",
+  "quote": "發芽怎麼處理",
+  "context": "含量標準確實沒變；改變的是「發芽怎麼處理」：從整批退運改為送加工廠剔除。",
+  "sources": [
+   "衛福部（轉行政院）：馬鈴薯標準不變 https://mohw.gov.tw/cp-16-86211-1.html"
+  ]
+ },
+ {
+  "id": "art#16",
+  "slug": "art",
+  "quote": "要有東西才能審",
+  "context": "「要有東西才能審」",
+  "sources": [
+   "中央社：柯文哲籲儘速送立院 https://www.cna.com.tw/news/aipl/202602130102.aspx"
+  ]
+ },
+ {
+  "id": "cambodia#17",
+  "slug": "cambodia",
+  "quote": "精品代購",
+  "context": "被害人被以「精品代購」名義騙往柬埔寨，遭囚禁逼做詐騙，家人付贖金後才獲釋。",
+  "sources": [
+   "刑事警察局新聞資料：柬埔寨誘騙囚禁案 https://www.ey.gov.tw/File/CA24493B990F6447"
+  ]
+ },
+ {
+  "id": "cambodia#18",
+  "slug": "cambodia",
+  "quote": "9年以上",
+  "context": "原始文件未找到；與說法一致（聯合報寫「9年以上」）；報告另引之中國時報未能讀取。",
+  "sources": [
+   "聯合報：誘騙情侶赴柬勒贖、起訴 5 人 https://udn.com/news/story/7321/9881057"
+  ]
+ },
+ {
+  "id": "chen_imb#19",
+  "slug": "chen_imb",
+  "quote": "逾 2 年應瞭解原因",
+  "context": "從告發起算已超過 3 年未見偵結公告。法務部規定的「逾 2 年應瞭解原因」是從檢察官開始偵查之日起算，該日期未公開，所以無法確認是否已逾線；只能列為時間偏長，不能據此推論原因。",
+  "sources": [
+   "法務部：檢察官偵查案件逾 2 年應瞭解原因 https://mojlaw.moj.gov.tw/LawContent.aspx?LSID=FL054792"
+  ]
+ },
+ {
+  "id": "chen_imb#20",
+  "slug": "chen_imb",
+  "quote": "褫奪公權 6 年",
+  "context": "相符：16 年是應執行刑，建議同時寫出「褫奪公權 6 年」",
+  "sources": [
+   "臺灣臺北地方法院114年度金訴字第43號判決新聞稿（115/4/14）（2026/12/7 核對） https://www.judicial.gov.tw/tw/cp-1888-1526086-5a4c0-1.html"
+  ]
+ },
+ {
+  "id": "chen_imb#21",
+  "slug": "chen_imb",
+  "quote": "約 174 天（媒體報導，173 或 174 天）",
+  "context": "原始文件未找到；沒有找到裁定書。從 6/4 算到 11/24、不含交保當日是 173 天，含交保當日是 174 天，媒體兩種寫法都有。報告可以寫「約 174 天（媒體報導，173 或 174 天）」。",
+  "sources": [
+   "news.nextapple.com報導（2026/12/7 核對） https://news.nextapple.com/local/20251124/205869B69DF0BF037B01482D00BC2CEB"
+  ]
+ },
+ {
+  "id": "chen_imb#22",
+  "slug": "chen_imb",
+  "quote": "與 im.B 無關",
+  "context": "「與 im.B 無關」",
+  "sources": [
+   "聯合報：陳歐珀 im.B 部分仍偵辦；告發人與揭弊者 https://udn.com/news/story/7321/9442079"
+  ]
+ },
+ {
+  "id": "dpp_chensb#23",
+  "slug": "dpp_chensb",
+  "quote": "實質影響力說",
+  "context": "部分判決採「實質影響力說」，被批評標準不一。",
+  "sources": [
+   "風傳媒：扁案纏訟、實質影響力說爭議（原連結失效，依 2026/12/7 審查） https://www.storm.mg/article/126544"
+  ]
+ },
+ {
+  "id": "dpp_chensb#24",
+  "slug": "dpp_chensb",
+  "quote": "合併執行20年",
+  "context": "有出入：罰金2.5億有檢方新聞稿轉述裁定；「合併執行20年」僅聯合報寫「遭判刑20年定讞」，裁定原文未取得。（本次已依查得資料更正）",
+  "sources": [
+   "最高法院檢察署104年1月5日新聞稿（引臺灣高等法院102年度聲字第615號裁定）（2026/12/7 核對） https://www.tps.moj.gov.tw/16314/16462/16490/16494/226475"
+  ]
+ },
+ {
+  "id": "dpp_chensb#25",
+  "slug": "dpp_chensb",
+  "quote": "遭判刑20年定讞",
+  "context": "有出入：罰金2.5億有檢方新聞稿轉述裁定；「合併執行20年」僅聯合報寫「遭判刑20年定讞」，裁定原文未取得。（本次已依查得資料更正）",
+  "sources": [
+   "最高法院檢察署104年1月5日新聞稿（引臺灣高等法院102年度聲字第615號裁定）（2026/12/7 核對） https://www.tps.moj.gov.tw/16314/16462/16490/16494/226475"
+  ]
+ },
+ {
+  "id": "dpp_chensb#26",
+  "slug": "dpp_chensb",
+  "quote": "健康狀況不佳需保外",
+  "context": "「健康狀況不佳需保外」",
+  "sources": [
+   "聯合報：保外就醫11年展延43次、五不原則 https://udn.com/news/story/6656/9243615"
+  ]
+ },
+ {
+  "id": "dpp_chenzz#27",
+  "slug": "dpp_chenzz",
+  "quote": "陳致中條款",
+  "context": "當時修法討論洗錢罪定讞者不得參選，被稱為「陳致中條款」。",
+  "sources": [
+   "TVBS：選罷法修法與陳致中 https://news.tvbs.com.tw/politics/2113861"
+  ]
+ },
+ {
+  "id": "dpp_chenzz#28",
+  "slug": "dpp_chenzz",
+  "quote": "2008查扣",
+  "context": "原始文件未找到；定讞日2023/4/26有文件；「2008查扣」未以文件確認。",
+  "sources": [
+   "最高法院111年度台上字第4948號刑事判決（112/4/26宣判）新聞稿（2026/12/7 核對） https://www.judicial.gov.tw/tw/cp-1888-853666-7389d-1.html"
+  ]
+ },
+ {
+  "id": "dpp_chenzz#29",
+  "slug": "dpp_chenzz",
+  "quote": "判決邏輯有點怪",
+  "context": "「判決邏輯有點怪」",
+  "sources": [
+   "TVBS：選罷法修法與陳致中 https://news.tvbs.com.tw/politics/2113861",
+   "TVBS：陳致中黃睿靚判決內容 https://news.tvbs.com.tw/politics/2107483"
+  ]
+ },
+ {
+  "id": "dpp_gaozp#30",
+  "slug": "dpp_gaozp",
+  "quote": "實質影響力說",
+  "context": "同黨立委質疑最高法院採「實質影響力說」；最高法院說明是依圖利罪成立，與職務上行為無關。",
+  "sources": [
+   "公視：高志鵬4年半定讞（2018/12） https://news.pts.org.tw/article/417563"
+  ]
+ },
+ {
+  "id": "dpp_gaozp#31",
+  "slug": "dpp_gaozp",
+  "quote": "政治獻金名義",
+  "context": "原始文件未找到；判決是否認定為「政治獻金名義」未以文件確認。",
+  "sources": [
+   "公視：高志鵬4年半定讞（2018/12） https://news.pts.org.tw/article/417563"
+  ]
+ },
+ {
+  "id": "dpp_gaozp#32",
+  "slug": "dpp_gaozp",
+  "quote": "去年1月",
+  "context": "原始文件未找到；中央社與說法一致；未見矯正署文件。另鏡週刊2020/10稱其「去年1月」入監。",
+  "sources": [
+   "中央社：高志鵬再審抗告駁回；2019/1/10入獄、2021/2假釋 https://www.cna.com.tw/news/asoc/202307150032.aspx"
+  ]
+ },
+ {
+  "id": "dpp_gaozp#33",
+  "slug": "dpp_gaozp",
+  "quote": "高志鵬二度聲請延至1/15入監",
+  "context": "風傳媒報導；公視「高志鵬二度聲請延至1/15入監」",
+  "sources": [
+   "風傳媒：新北檢將依法拘提高志鵬（原連結失效，依 2026/12/7 審查） https://www.storm.mg/article/810031"
+  ]
+ },
+ {
+  "id": "dpp_gaozp#34",
+  "slug": "dpp_gaozp",
+  "quote": "前幾次判無罪又改判有罪",
+  "context": "「前幾次判無罪又改判有罪」",
+  "sources": [
+   "公視：高志鵬4年半定讞（2018/12） https://news.pts.org.tw/article/417563"
+  ]
+ },
+ {
+  "id": "dpp_gaozp#35",
+  "slug": "dpp_gaozp",
+  "quote": "審判長與我有嫌隙",
+  "context": "「審判長與我有嫌隙」",
+  "sources": [
+   "中央社：高志鵬再審抗告駁回；2019/1/10入獄、2021/2假釋 https://www.cna.com.tw/news/asoc/202307150032.aspx"
+  ]
+ },
+ {
+  "id": "dpp_hsufn#36",
+  "slug": "dpp_hsufn",
+  "quote": "再生瀝青許可證",
+  "context": "任議員時在議會要求道路工程投標須附「再生瀝青許可證」，限縮投標家數，再按噸數收取權利金。",
+  "sources": [
+   "中央社：許富男再生瀝青案收賄 判刑6年定讞（2025/12/10） https://www.cna.com.tw/news/asoc/202512100273.aspx",
+   "NOWnews：許富男一審 18 年、更二審改認收賄並依速審法減為 6 年 https://www.nownews.com/news/6527949"
+  ]
+ },
+ {
+  "id": "dpp_hsufn#37",
+  "slug": "dpp_hsufn",
+  "quote": "不違背職務",
+  "context": "原始文件未找到；判決書（最高法院2025/12/10、高院更二審）以 site:judgment 搜尋未找到。媒體未明寫「不違背職務」收賄，罪名細目未能以文件確認。",
+  "sources": [
+   "NOWnews：許富男創黨黨員、與陳水扁關係 https://www.nownews.com/news/6763629"
+  ]
+ },
+ {
+  "id": "dpp_hsufn#38",
+  "slug": "dpp_hsufn",
+  "quote": "一審18年",
+  "context": "原始文件未找到；「一審18年」未在任何取得資料中找到，無法確認；速審法減刑部分僅媒體。",
+  "sources": [
+   "NOWnews：許富男創黨黨員、與陳水扁關係 https://www.nownews.com/news/6763629"
+  ]
+ },
+ {
+  "id": "dpp_hsufn#39",
+  "slug": "dpp_hsufn",
+  "quote": "通知發監",
+  "context": "原始文件未找到；「通知發監」及黨籍未在取得資料中查證。",
+  "sources": [
+   "NOWnews：許富男創黨黨員、與陳水扁關係 https://www.nownews.com/news/6763629"
+  ]
+ },
+ {
+  "id": "dpp_hsufn#40",
+  "slug": "dpp_hsufn",
+  "quote": "纏訟近 20 年",
+  "context": "「纏訟近 20 年」",
+  "sources": [
+   "NOWnews：許富男創黨黨員、與陳水扁關係 https://www.nownews.com/news/6763629",
+   "中央社：許富男再生瀝青案收賄 判刑6年定讞（2025/12/10） https://www.cna.com.tw/news/asoc/202512100273.aspx"
+  ]
+ },
+ {
+  "id": "dpp_linzl#41",
+  "slug": "dpp_linzl",
+  "quote": "前縣議員",
+  "context": "原始文件未找到；新頭殼稱其為「現任」雲林縣議員（報導當時），說法寫「前縣議員」，依入監後是否解職而定，未查證。",
+  "sources": [
+   "中央社（新頭殼轉）：歷審 10 年、褫奪公權 8 年，未扣案 400 萬沒收；2026/5/8 發監 https://newtalk.tw/news/view/2026-05-08/1034094"
+  ]
+ },
+ {
+  "id": "dpp_linzl#42",
+  "slug": "dpp_linzl",
+  "quote": "是土地開發佣金",
+  "context": "「是土地開發佣金」",
+  "sources": [
+   "聯合報：林哲凌收賄10年定讞（2026/5/7） https://udn.com/news/story/7321/9488249"
+  ]
+ },
+ {
+  "id": "dpp_qiull#43",
+  "slug": "dpp_qiull",
+  "quote": "判決與民間觀感有落差",
+  "context": "「判決與民間觀感有落差」",
+  "sources": [
+   "聯合報：國民黨議員質疑判決 https://udn.com/news/story/6656/9691268",
+   "聯合報：二審仍無罪、高分院理由 https://udn.com/news/story/7321/9329518"
+  ]
+ },
+ {
+  "id": "dpp_wunr#44",
+  "slug": "dpp_wunr",
+  "quote": "只租不售",
+  "context": "任台糖董事長時，在前立委洪奇昌引見下，改變「只租不售」，將土地賣給春龍公司。",
+  "sources": [
+   "台灣英文新聞（轉中央社）：吳乃仁遭管收、刑事9月、2015/1出獄 https://www.taiwannews.com.tw/zh/news/6381957",
+   "聯合報：2012一審背信3年10月 https://udn.com/news/story/6656/9543493"
+  ]
+ },
+ {
+  "id": "dpp_wunr#45",
+  "slug": "dpp_wunr",
+  "quote": "圖利春龍公司",
+  "context": "背信（再審確定 9 月）；「圖利春龍公司」是案情描述",
+  "sources": [
+   "聯合報：北院拘提吳乃仁撲空；背信罪9月 https://udn.com/news/story/6656/9544469"
+  ]
+ },
+ {
+  "id": "dpp_wunr#46",
+  "slug": "dpp_wunr",
+  "quote": "月還 5 萬",
+  "context": "「月還 5 萬」是在野引述，台糖未公開方案內容",
+  "sources": [
+   "自由時報：經長稱管收最多 2 次、已用 1 次；吳提新清償方案 https://ec.ltn.com.tw/article/breakingnews/5654415",
+   "聯合報：國民黨團批月還 5 萬是特權，要求再管收 https://udn.com/news/story/6656/9905362",
+   "聯合報：截至 2026/8 債權連利息近 1.8 億、實際追回約 750 萬；6/22 撤回管收 https://udn.com/news/story/6656/9903576"
+  ]
+ },
+ {
+  "id": "dpp_wunr#47",
+  "slug": "dpp_wunr",
+  "quote": "4人共同負擔",
+  "context": "原始文件未找到；「4人共同負擔」在取得資料中未見；聯合報快評僅稱與相關被告連帶。",
+  "sources": [
+   "聯合報報導（2026/12/7 核對） https://udn.com/news/story/6656/9601500"
+  ]
+ },
+ {
+  "id": "dpp_wunr#48",
+  "slug": "dpp_wunr",
+  "quote": "約5,000萬",
+  "context": "有出入：查得數字為約3,976萬（全體）或約750萬（吳本人），未見「約5,000萬」。（本次已依查得資料更正）",
+  "sources": [
+   "聯合報報導（2026/12/7 核對） https://udn.com/news/story/6656/9601500"
+  ]
+ },
+ {
+  "id": "dpp_wunr#49",
+  "slug": "dpp_wunr",
+  "quote": "6/11至6/22",
+  "context": "有出入：日期相符；報導算法（含首尾）為12天，日期相減為11天，建議改寫「6/11至6/22」或「12天」並註明計法。（本次已依查得資料更正）",
+  "sources": [
+   "聯合報報導（2026/12/7 核對） https://udn.com/news/story/6656/9601500"
+  ]
+ },
+ {
+  "id": "dpp_wunr#50",
+  "slug": "dpp_wunr",
+  "quote": "判決是冤獄",
+  "context": "「判決是冤獄」",
+  "sources": [
+   "新頭殼：2013年賴清德等人記者會稱冤獄 https://newtalk.tw/news/view/2026-06-03/1039053",
+   "台灣英文新聞（轉中央社）：吳乃仁遭管收、刑事9月、2015/1出獄 https://www.taiwannews.com.tw/zh/news/6381957"
+  ]
+ },
+ {
+  "id": "dpp_wunr#51",
+  "slug": "dpp_wunr",
+  "quote": "司法雙標",
+  "context": "「司法雙標」",
+  "sources": [
+   "鏡週刊：台糖撤回管收、釋放、命查報財產 https://www.mirrormedia.mg/story/20260806-167inv-115633"
+  ]
+ },
+ {
+  "id": "du_liu#52",
+  "slug": "du_liu",
+  "quote": "徐巧芯涉潛艦、回扣",
+  "context": "「徐巧芯涉潛艦、回扣」",
+  "sources": [
+   "鏡週刊：杜秉澄出庭批評徐巧芯 https://www.mirrormedia.mg/story/20260204edi018",
+   "中央社：杜秉澄指控徐巧芯、北檢一併調查 https://www.cna.com.tw/news/asoc/202406110041.aspx",
+   "中央社：徐巧芯提告誹謗、海軍回函 https://www.cna.com.tw/news/asoc/202406110281.aspx"
+  ]
+ },
+ {
+  "id": "egg#53",
+  "slug": "egg",
+  "quote": "只辦小官",
+  "context": "檢方認為官員金流無異常、與業者無資金往來，5 人簽結。民眾黨黃國昌、國民黨徐巧芯等批評「只辦小官」。",
+  "sources": [
+   "旺得富（中時）：簽結理由與各方反應（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20250829900191-420201",
+   "聯合報：在野批簽結 https://udn.com/news/story/6656/8970207"
+  ]
+ },
+ {
+  "id": "egg#54",
+  "slug": "egg",
+  "quote": "過期蛋銷毀",
+  "context": "有出入：5,429萬是112/9/27的累計過期數，不是最終銷毀數；監察院報告列已銷毀5,772萬顆（至113/6/27）。若寫「過期蛋銷毀」宜改5,772萬或註明5,429萬為112/9/27過期數。（本次已依原始文件更正）",
+  "sources": [
+   "監察院《專案進口雞蛋案》調查報告（113年8月7日，田秋堇、葉大華、蔡崇義）（2026/12/7 核對） https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/67568"
+  ]
+ },
+ {
+  "id": "egg#55",
+  "slug": "egg",
+  "quote": "官員圖利超思",
+  "context": "「官員圖利超思」",
+  "sources": [
+   "自由時報：徐巧芯 2023/9 告發陳吉仲（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/news/politics/breakingnews/4420573",
+   "聯合報：在野批簽結 https://udn.com/news/story/6656/8970207",
+   "中央社：超思案陳吉仲等 5 名官員簽結 https://www.cna.com.tw/news/aipl/202508290090.aspx"
+  ]
+ },
+ {
+  "id": "egg#56",
+  "slug": "egg",
+  "quote": "無獨厚超思",
+  "context": "「無獨厚超思」",
+  "sources": [
+   "中央社：超思案陳吉仲等 5 名官員簽結 https://www.cna.com.tw/news/aipl/202508290090.aspx",
+   "聯合報：超思案起訴細節 https://udn.com/news/story/7321/8968985",
+   "桃園市府轉載：監察院糾正農業部、5,429 萬顆過期蛋 https://oba.tycg.gov.tw/News_Content.aspx?n=8734&s=1361704"
+  ]
+ },
+ {
+  "id": "fee_cyj#57",
+  "slug": "fee_cyj",
+  "quote": "未查到羈押",
+  "context": "本站卡片原寫「未查到羈押」，是錯誤。實際上她 2025/2/13 搜索後先以 100 萬交保，6/3 起與辦公室主任張惠霖被羈押禁見，至 9/12 高院撤銷羈押、命 100 萬元具保，已更正。",
+  "sources": [
+   "臺灣高等法院114年度抗字第2227號刑事裁定（114/9/12）；同院114年度抗字第1397號（114/6/16）（2026/12/7 核對） https://judgment.judicial.gov.tw/FILES/TPHM/114%2c%e6%8a%97%2c2227%2c20250912%2c1.pdf",
+   "中央社報導（2026/12/7 核對） https://www.cna.com.tw/news/ait/202502130363.aspx",
+   "今周刊：陳怡君羈押禁見至 2025/9 由高院裁定交保 https://www.businesstoday.com.tw/article/category/183027/post/202601120030/"
+  ]
+ },
+ {
+  "id": "fee_cyj#58",
+  "slug": "fee_cyj",
+  "quote": "立法委員補助費用",
+  "context": "立法院三讀《立法院組織法》修正，助理工資改列「立法委員補助費用」，由立法院代立委給付，2028/2/1 起施行",
+  "sources": [
+   "中央社：2026/1/30 立法院組織法三讀，助理工資列入立委補助費用，2028/2/1 施行 https://www.cna.com.tw/news/aipl/202601300341.aspx",
+   "旺得富：三讀內容與藍綠攻防（每位助理平均加薪約 5,000 元）（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20260131900114-420501"
+  ]
+ },
+ {
+  "id": "fee_cyj#59",
+  "slug": "fee_cyj",
+  "quote": "以加薪之名行除罪化之實",
+  "context": "{dpp} 民進黨團稱是「以加薪之名行除罪化之實」；{kmt}{tpp} 藍白稱行政院也曾把助理費定義為補助費",
+  "sources": [
+   "旺得富：三讀內容與藍綠攻防（每位助理平均加薪約 5,000 元）（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20260131900114-420501"
+  ]
+ },
+ {
+  "id": "fee_cyj#60",
+  "slug": "fee_cyj",
+  "quote": "錢都是公用",
+  "context": "「錢都是公用」",
+  "sources": [
+   "聯合報：二審開庭，張惠霖改口否認收賄 https://udn.com/news/story/7321/9629793",
+   "聯合報：陳怡君一審全體被告刑度、起訴內容、搜索日期 https://udn.com/news/story/7321/9260244"
+  ]
+ },
+ {
+  "id": "fee_cyj#61",
+  "slug": "fee_cyj",
+  "quote": "認罪是為了交保",
+  "context": "「認罪是為了交保」",
+  "sources": [
+   "聯合報：二審開庭，張惠霖改口否認收賄 https://udn.com/news/story/7321/9629793",
+   "臺灣高等法院114年度抗字第2227號刑事裁定（114/9/12）；同院114年度抗字第1397號（114/6/16）（2026/12/7 核對） https://judgment.judicial.gov.tw/FILES/TPHM/114%2c%e6%8a%97%2c2227%2c20250912%2c1.pdf",
+   "今周刊：陳怡君羈押禁見至 2025/9 由高院裁定交保 https://www.businesstoday.com.tw/article/category/183027/post/202601120030/"
+  ]
+ },
+ {
+  "id": "fee_czy#62",
+  "slug": "fee_czy",
+  "quote": "立法委員補助費用",
+  "context": "立法院三讀《立法院組織法》修正，助理工資改列「立法委員補助費用」，由立法院代立委給付，2028/2/1 起施行",
+  "sources": [
+   "中央社：2026/1/30 立法院組織法三讀，助理工資列入立委補助費用，2028/2/1 施行 https://www.cna.com.tw/news/aipl/202601300341.aspx",
+   "旺得富：三讀內容與藍綠攻防（每位助理平均加薪約 5,000 元）（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20260131900114-420501"
+  ]
+ },
+ {
+  "id": "fee_czy#63",
+  "slug": "fee_czy",
+  "quote": "以加薪之名行除罪化之實",
+  "context": "{dpp} 民進黨團稱是「以加薪之名行除罪化之實」；{kmt}{tpp} 藍白稱行政院也曾把助理費定義為補助費",
+  "sources": [
+   "旺得富：三讀內容與藍綠攻防（每位助理平均加薪約 5,000 元）（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20260131900114-420501"
+  ]
+ },
+ {
+  "id": "fee_czy#64",
+  "slug": "fee_czy",
+  "quote": "選舉期間出動國家機器、司法追殺",
+  "context": "「選舉期間出動國家機器、司法追殺」",
+  "sources": [
+   "自由時報：鄭麗文赴八德稱檢調介選（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/news/politics/breakingnews/5625688",
+   "自由時報：朱珍瑤一審 8 年、詐領 17 萬 7,278 元 https://news.ltn.com.tw/news/society/paper/1774687"
+  ]
+ },
+ {
+  "id": "fee_hst#65",
+  "slug": "fee_hst",
+  "quote": "立法委員補助費用",
+  "context": "立法院三讀《立法院組織法》修正，助理工資改列「立法委員補助費用」，由立法院代立委給付，2028/2/1 起施行",
+  "sources": [
+   "中央社：2026/1/30 立法院組織法三讀，助理工資列入立委補助費用，2028/2/1 施行 https://www.cna.com.tw/news/aipl/202601300341.aspx",
+   "旺得富：三讀內容與藍綠攻防（每位助理平均加薪約 5,000 元）（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20260131900114-420501"
+  ]
+ },
+ {
+  "id": "fee_hst#66",
+  "slug": "fee_hst",
+  "quote": "以加薪之名行除罪化之實",
+  "context": "{dpp} 民進黨團稱是「以加薪之名行除罪化之實」；{kmt}{tpp} 藍白稱行政院也曾把助理費定義為補助費",
+  "sources": [
+   "旺得富：三讀內容與藍綠攻防（每位助理平均加薪約 5,000 元）（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20260131900114-420501"
+  ]
+ },
+ {
+  "id": "fee_hst#67",
+  "slug": "fee_hst",
+  "quote": "2年緩刑",
+  "context": "相符：報告「2年緩刑」未寫緩刑5年與附帶條件；僅聯合報。（本次已依查得資料更正）",
+  "sources": [
+   "聯合報：黃紹庭褫奪公權解職、各審量刑理由 https://udn.com/news/story/7321/9586756",
+   "聯合報：黃紹庭定讞、緩刑條件 https://udn.com/news/story/7321/9585764"
+  ]
+ },
+ {
+  "id": "fee_hst#68",
+  "slug": "fee_hst",
+  "quote": "藍綠助理費案判得不一樣",
+  "context": "「藍綠助理費案判得不一樣」",
+  "sources": [
+   "聯合報：黃紹庭定讞、緩刑條件 https://udn.com/news/story/7321/9585764",
+   "聯合報：林宜瑾一審 7 年、認罪並全數繳回 https://udn.com/news/story/7321/9602826",
+   "自由時報：朱珍瑤一審 8 年、詐領 17 萬 7,278 元 https://news.ltn.com.tw/news/society/paper/1774687"
+  ]
+ },
+ {
+  "id": "fee_kha#69",
+  "slug": "fee_kha",
+  "quote": "實質補助、彈性勻用",
+  "context": "一審認定浮報助理酬金與加班費、所得 11 萬 6,514 元，構成貪污。二審依立法院回函，認為助理費屬「實質補助、彈性勻用」，助理也確有工作，所以沒有貪污犯意，只成立申報不實。",
+  "sources": [
+   "台灣英文新聞（中央社）：一審認定所得 11 萬 6,514 元、高院理由 https://taiwannews.com.tw/zh/news/6265702",
+   "聯合報：高虹安二審改依偽造文書判 6 月、將復職 https://udn.com/news/story/124151/9207658",
+   "聯合報：高虹安與童仲彥案刑度差異的理由 https://udn.com/news/story/6656/9207341"
+  ]
+ },
+ {
+  "id": "fee_kha#70",
+  "slug": "fee_kha",
+  "quote": "立法委員補助費用",
+  "context": "立法院三讀《立法院組織法》修正，助理工資改列「立法委員補助費用」，由立法院代立委給付，2028/2/1 起施行",
+  "sources": [
+   "中央社：2026/1/30 立法院組織法三讀，助理工資列入立委補助費用，2028/2/1 施行 https://www.cna.com.tw/news/aipl/202601300341.aspx",
+   "旺得富：三讀內容與藍綠攻防（每位助理平均加薪約 5,000 元）（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20260131900114-420501"
+  ]
+ },
+ {
+  "id": "fee_kha#71",
+  "slug": "fee_kha",
+  "quote": "以加薪之名行除罪化之實",
+  "context": "{dpp} 民進黨團稱是「以加薪之名行除罪化之實」；{kmt}{tpp} 藍白稱行政院也曾把助理費定義為補助費",
+  "sources": [
+   "旺得富：三讀內容與藍綠攻防（每位助理平均加薪約 5,000 元）（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20260131900114-420501"
+  ]
+ },
+ {
+  "id": "fee_kha#72",
+  "slug": "fee_kha",
+  "quote": "約1年5個月",
+  "context": "相符：實際約1年4個月又23天，「約1年5個月」可接受；僅媒體轉述內政部說法。",
+  "sources": [
+   "聯合報報導（2026/12/7 核對） https://udn.com/news/story/6656/9243754"
+  ]
+ },
+ {
+  "id": "fee_kha#73",
+  "slug": "fee_kha",
+  "quote": "重返民眾黨？",
+  "context": "有出入：刑度、上訴、連任相符；但黨籍欄寫「民眾黨」不精確：事件時為民眾黨立委，2024年一審後已非民眾黨員（2025/12媒體以「重返民眾黨？」提問），2026參選登記為無黨籍。應註明「事件時民眾黨，現無黨籍」。",
+  "sources": [
+   "臺灣高等法院113年度矚上重訴字第36號新聞稿（114/12/16）（2026/12/7 核對） https://www.judicial.gov.tw/tw/cp-1888-1461199-b7e08-1.html",
+   "新頭殼：高檢署 2026/1/5 對高虹安提起上訴 https://newtalk.tw/news/view/2026-01-06/1013347"
+  ]
+ },
+ {
+  "id": "fee_kha#74",
+  "slug": "fee_kha",
+  "quote": "事件時民眾黨，現無黨籍",
+  "context": "有出入：刑度、上訴、連任相符；但黨籍欄寫「民眾黨」不精確：事件時為民眾黨立委，2024年一審後已非民眾黨員（2025/12媒體以「重返民眾黨？」提問），2026參選登記為無黨籍。應註明「事件時民眾黨，現無黨籍」。",
+  "sources": [
+   "臺灣高等法院113年度矚上重訴字第36號新聞稿（114/12/16）（2026/12/7 核對） https://www.judicial.gov.tw/tw/cp-1888-1461199-b7e08-1.html",
+   "新頭殼：高檢署 2026/1/5 對高虹安提起上訴 https://newtalk.tw/news/view/2026-01-06/1013347"
+  ]
+ },
+ {
+  "id": "fee_kha#75",
+  "slug": "fee_kha",
+  "quote": "沒有一毛錢進到口袋",
+  "context": "「沒有一毛錢進到口袋」",
+  "sources": [
+   "中央社：高虹安案時序（停審釋憲、辯論終結、宣判） https://www.cna.com.tw/news/asoc/202512160085.aspx",
+   "聯合報：高虹安二審改依偽造文書判 6 月、將復職 https://udn.com/news/story/124151/9207658"
+  ]
+ },
+ {
+  "id": "fee_kha#76",
+  "slug": "fee_kha",
+  "quote": "法官迴護、替助理費除罪",
+  "context": "「法官迴護、替助理費除罪」",
+  "sources": [
+   "鏡週刊（Yahoo）：律師黃帝穎批評二審判決（原連結失效，依 2026/12/7 審查） https://tw.news.yahoo.com/%E9%AB%98%E8%99%B9%E5%AE%89%E4%BA%8C%E5%AF%A9%E6%94%B9%E5%88%A4%E8%B2%AA%E6%B1%A1%E7%84%A1%E7%BD%AA-%E5%BE%8B%E5%B8%AB-%E7%82%BA%E9%99%B3%E7%8E%89%E7%8F%8D%E8%A9%A6%E8%BE%A6%E5%8A%A9%E7%90%86%E8%B2%BB%E9%99%A4%E7%BD%AA-033400892.html",
+   "聯合報：高虹安與童仲彥案刑度差異的理由 https://udn.com/news/story/6656/9207341"
+  ]
+ },
+ {
+  "id": "fee_ldh#77",
+  "slug": "fee_ldh",
+  "quote": "政治干預司法、司法干預初選",
+  "context": "搜索到起訴 123 天，比同黨林宜瑾案（約 13–14 個月）快很多；國民黨台南市議會黨團曾以此質疑。林岱樺則稱是「政治干預司法、司法干預初選」。兩種說法都屬當事方主張，目前沒有可核實的干預證據。",
+  "sources": [
+   "世界日報：台南市議會國民黨團比較林岱樺與林宜瑾偵辦速度（原連結失效，依 2026/12/7 審查） https://www.worldjournal.com/wj/amp/story/121218/8829633",
+   "台灣英文新聞（綜合中天、台視）：2025/2/20 搜索、承辦檢察官、交保情形 https://www.taiwannews.com.tw/zh/news/6041283"
+  ]
+ },
+ {
+  "id": "fee_ldh#78",
+  "slug": "fee_ldh",
+  "quote": "立法委員補助費用",
+  "context": "立法院三讀《立法院組織法》修正，助理工資改列「立法委員補助費用」，由立法院代立委給付，2028/2/1 起施行",
+  "sources": [
+   "中央社：2026/1/30 立法院組織法三讀，助理工資列入立委補助費用，2028/2/1 施行 https://www.cna.com.tw/news/aipl/202601300341.aspx",
+   "旺得富：三讀內容與藍綠攻防（每位助理平均加薪約 5,000 元）（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20260131900114-420501"
+  ]
+ },
+ {
+  "id": "fee_ldh#79",
+  "slug": "fee_ldh",
+  "quote": "以加薪之名行除罪化之實",
+  "context": "{dpp} 民進黨團稱是「以加薪之名行除罪化之實」；{kmt}{tpp} 藍白稱行政院也曾把助理費定義為補助費",
+  "sources": [
+   "旺得富：三讀內容與藍綠攻防（每位助理平均加薪約 5,000 元）（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20260131900114-420501"
+  ]
+ },
+ {
+  "id": "fee_ldh#80",
+  "slug": "fee_ldh",
+  "quote": "釋煌基（洪正威）",
+  "context": "相符：法名各報不一：公視/ETtoday作「釋煌智」，Yahoo該篇作「釋煌基（洪正威）」，需以起訴書確認。罪名報導多寫「公益侵占」。",
+  "sources": [
+   "公視報導（2026/12/7 核對） https://news.pts.org.tw/article/739907",
+   "tw.news.yahoo.com報導（2026/12/7 核對） https://tw.news.yahoo.com/%E6%9E%97%E5%B2%B1%E6%A8%BA%E6%B6%89%E8%B2%AA%E6%A1%88%E8%B5%B7%E8%A8%B4%E8%83%9E%E5%BC%9F%E7%AD%894%E4%BA%BA%E7%A7%BB%E5%AF%A9%E6%B3%95%E9%99%A2%E5%85%A8%E4%BA%A4%E4%BF%9D-160714730.html"
+  ]
+ },
+ {
+  "id": "fee_ldh#81",
+  "slug": "fee_ldh",
+  "quote": "公益侵占",
+  "context": "相符：法名各報不一：公視/ETtoday作「釋煌智」，Yahoo該篇作「釋煌基（洪正威）」，需以起訴書確認。罪名報導多寫「公益侵占」。",
+  "sources": [
+   "公視報導（2026/12/7 核對） https://news.pts.org.tw/article/739907",
+   "tw.news.yahoo.com報導（2026/12/7 核對） https://tw.news.yahoo.com/%E6%9E%97%E5%B2%B1%E6%A8%BA%E6%B6%89%E8%B2%AA%E6%A1%88%E8%B5%B7%E8%A8%B4%E8%83%9E%E5%BC%9F%E7%AD%894%E4%BA%BA%E7%A7%BB%E5%AF%A9%E6%B3%95%E9%99%A2%E5%85%A8%E4%BA%A4%E4%BF%9D-160714730.html"
+  ]
+ },
+ {
+  "id": "fee_ldh#82",
+  "slug": "fee_ldh",
+  "quote": "起訴書刻意漏列有利證據",
+  "context": "「起訴書刻意漏列有利證據」",
+  "sources": [
+   "TVBS：林岱縝追加起訴、廉政會暫不處分 https://news.tvbs.com.tw/politics/3017349"
+  ]
+ },
+ {
+  "id": "fee_ldh#83",
+  "slug": "fee_ldh",
+  "quote": "林岱樺 4 個月起訴、林宜瑾 10 個月沒進度",
+  "context": "「林岱樺 4 個月起訴、林宜瑾 10 個月沒進度」",
+  "sources": [
+   "世界日報：台南市議會國民黨團比較林岱樺與林宜瑾偵辦速度（原連結失效，依 2026/12/7 審查） https://www.worldjournal.com/wj/amp/story/121218/8829633",
+   "聯合報：判決理由，橫跨六屆、非一時失慮 https://udn.com/news/story/7321/9603945"
+  ]
+ },
+ {
+  "id": "fee_lyj#84",
+  "slug": "fee_lyj",
+  "quote": "立法委員補助費用",
+  "context": "立法院三讀《立法院組織法》修正，助理工資改列「立法委員補助費用」，由立法院代立委給付，2028/2/1 起施行",
+  "sources": [
+   "中央社：2026/1/30 立法院組織法三讀，助理工資列入立委補助費用，2028/2/1 施行 https://www.cna.com.tw/news/aipl/202601300341.aspx",
+   "旺得富：三讀內容與藍綠攻防（每位助理平均加薪約 5,000 元）（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20260131900114-420501"
+  ]
+ },
+ {
+  "id": "fee_lyj#85",
+  "slug": "fee_lyj",
+  "quote": "以加薪之名行除罪化之實",
+  "context": "{dpp} 民進黨團稱是「以加薪之名行除罪化之實」；{kmt}{tpp} 藍白稱行政院也曾把助理費定義為補助費",
+  "sources": [
+   "旺得富：三讀內容與藍綠攻防（每位助理平均加薪約 5,000 元）（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20260131900114-420501"
+  ]
+ },
+ {
+  "id": "fee_lyj#86",
+  "slug": "fee_lyj",
+  "quote": "超過1412萬",
+  "context": "相符：公視引的是檢方「超過1412萬」；天地傳媒、聯合報稱判決認定1412萬7388元。",
+  "sources": [
+   "天地傳媒報導（2026/12/7 核對） https://tdns.net.tw/news_view.php?new_sn=134118",
+   "聯合報：判決理由，橫跨六屆、非一時失慮 https://udn.com/news/story/7321/9603945"
+  ]
+ },
+ {
+  "id": "fee_lyj#87",
+  "slug": "fee_lyj",
+  "quote": "橫跨6屆",
+  "context": "相符：「橫跨6屆」為聯合報標題用語。",
+  "sources": [
+   "聯合報：判決理由，橫跨六屆、非一時失慮 https://udn.com/news/story/7321/9603945",
+   "公視：林宜瑾一審與廉政會表態 https://news.pts.org.tw/article/815860"
+  ]
+ },
+ {
+  "id": "fee_lyj#88",
+  "slug": "fee_lyj",
+  "quote": "黃姓女助理",
+  "context": "相符：判決書未取得；中央社、ETtoday各自報導。另中央社稱「黃姓女助理」、ETtoday稱男性，性別不一。",
+  "sources": [
+   "中央社報導（2026/12/7 核對） https://www.cna.com.tw/news/asoc/202602090253.aspx",
+   "ETtoday報導（2026/12/7 核對） https://www.ettoday.net/news/20260209/3116205.htm"
+  ]
+ },
+ {
+  "id": "fee_lyj#89",
+  "slug": "fee_lyj",
+  "quote": "助理費是民代共業，用在服務處",
+  "context": "「助理費是民代共業，用在服務處」",
+  "sources": [
+   "聯合報：林宜瑾一審 7 年、認罪並全數繳回 https://udn.com/news/story/7321/9602826",
+   "聯合報：判決理由，橫跨六屆、非一時失慮 https://udn.com/news/story/7321/9603945"
+  ]
+ },
+ {
+  "id": "fee_lyj#90",
+  "slug": "fee_lyj",
+  "quote": "同黨不同命",
+  "context": "「同黨不同命」",
+  "sources": [
+   "世界日報：台南市議會國民黨團比較林岱樺與林宜瑾偵辦速度（原連結失效，依 2026/12/7 審查） https://www.worldjournal.com/wj/amp/story/121218/8829633"
+  ]
+ },
+ {
+  "id": "fee_rlx#91",
+  "slug": "fee_rlx",
+  "quote": "起訴時已羈押 2 個月",
+  "context": "搜索日期依「起訴時已羈押 2 個月」推算為 2022/2 前後。",
+  "sources": []
+ },
+ {
+  "id": "fee_rlx#92",
+  "slug": "fee_rlx",
+  "quote": "立法委員補助費用",
+  "context": "立法院三讀《立法院組織法》修正，助理工資改列「立法委員補助費用」，由立法院代立委給付，2028/2/1 起施行",
+  "sources": [
+   "中央社：2026/1/30 立法院組織法三讀，助理工資列入立委補助費用，2028/2/1 施行 https://www.cna.com.tw/news/aipl/202601300341.aspx",
+   "旺得富：三讀內容與藍綠攻防（每位助理平均加薪約 5,000 元）（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20260131900114-420501"
+  ]
+ },
+ {
+  "id": "fee_rlx#93",
+  "slug": "fee_rlx",
+  "quote": "以加薪之名行除罪化之實",
+  "context": "{dpp} 民進黨團稱是「以加薪之名行除罪化之實」；{kmt}{tpp} 藍白稱行政院也曾把助理費定義為補助費",
+  "sources": [
+   "旺得富：三讀內容與藍綠攻防（每位助理平均加薪約 5,000 元）（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20260131900114-420501"
+  ]
+ },
+ {
+  "id": "fee_rlx#94",
+  "slug": "fee_rlx",
+  "quote": "前台中市議員（第3屆）",
+  "context": "相符：職稱宜寫「前台中市議員（第3屆）」。",
+  "sources": [
+   "聯合報報導（2026/12/7 核對） https://udn.com/news/story/7321/9631231"
+  ]
+ },
+ {
+  "id": "fee_rlx#95",
+  "slug": "fee_rlx",
+  "quote": "助理費是大水庫，議員可自行分配",
+  "context": "「助理費是大水庫，議員可自行分配」",
+  "sources": [
+   "自由時報：冉齡軒曾羈押 2 個多月、主張「大水庫」 https://news.ltn.com.tw/news/politics/breakingnews/4122613",
+   "中央社：冉齡軒 4 年確定、啟動防逃 https://www.cna.com.tw/news/asoc/202607160087.aspx",
+   "聯合報：高虹安與童仲彥案刑度差異的理由 https://udn.com/news/story/6656/9207341"
+  ]
+ },
+ {
+  "id": "fee_rlx#96",
+  "slug": "fee_rlx",
+  "quote": "彈性勻用",
+  "context": "與高虹安二審「彈性勻用」見解不同，差別在助理是否實際工作、錢用在哪。",
+  "sources": [
+   "聯合報：高虹安與童仲彥案刑度差異的理由 https://udn.com/news/story/6656/9207341"
+  ]
+ },
+ {
+  "id": "fee_tsh#97",
+  "slug": "fee_tsh",
+  "quote": "約 4 年司法程序",
+  "context": "她說 2021/3/8 遭搜索，歷經約 4 年司法程序；自由時報同一則寫成 2011 年。聯合報的 2021 年與「約 4 年司法程序」、2025 年一審的時序一致，暫以 2021 為準，待搜索或起訴原始紀錄確認。",
+  "sources": [
+   "聯合報：蔡淑惠最後總質詢、2021/3/8 遭搜索 https://udn.com/news/story/7326/9552661",
+   "自由時報：蔡淑惠最後總質詢（年份與他報不同） https://news.ltn.com.tw/news/politics/breakingnews/5464781"
+  ]
+ }
+]

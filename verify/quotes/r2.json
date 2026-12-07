@@ -1,0 +1,884 @@
+[
+ {
+  "id": "fee_tsh#98",
+  "quote": "立法委員補助費用",
+  "result": "原文有",
+  "original": "明定立法院應每年以公務預算編列立法委員補助費用",
+  "speaker": "中央社記者敘述（三讀條文）",
+  "url": "https://www.cna.com.tw/news/aipl/202601300341.aspx",
+  "note": "中央社導言逐字出現；旺得富寫「立委補助費用」"
+ },
+ {
+  "id": "fee_tsh#99",
+  "quote": "以加薪之名行除罪化之實",
+  "result": "措辭不同",
+  "original": "主張藍白推動修法是以助理加薪之名行除罪化之實",
+  "speaker": "綠營（民進黨）立委，報導轉述",
+  "url": "https://wantrich.chinatimes.com/news/20260131900114-420501",
+  "note": "原文多「助理」二字；為記者轉述綠營主張"
+ },
+ {
+  "id": "fee_tsh#100",
+  "quote": "未再參選",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://udn.com/news/story/7326/9552661",
+  "note": "全文無「未再參選」；僅有記者轉述「這將是自己在議會的最後一次總質詢」。此詞為報告推論用語"
+ },
+ {
+  "id": "fee_tsh#101",
+  "quote": "告別從政路",
+  "result": "措辭不同",
+  "original": "…最後總質詢…告別33年從政路",
+  "speaker": "聯合報標題（非蔡淑惠原話）",
+  "url": "https://udn.com/news/story/7326/9552661",
+  "note": "標題為「告別33年從政路」，屬編輯下標"
+ },
+ {
+  "id": "fee_tsh#102",
+  "quote": "錢沒有用在私人身上",
+  "result": "措辭不同",
+  "original": "她未將該款項用在私人身上，而用在婚喪喜慶及辦公場所需費用",
+  "speaker": "蔡淑惠的律師（二審辯詞）",
+  "url": "https://udn.com/news/story/7321/9530423",
+  "note": "說話者是律師、為辯方主張；ETtoday 無相關句"
+ },
+ {
+  "id": "fuku#103",
+  "quote": "無反對意見",
+  "result": "措辭不同",
+  "original": "預告期間…接到6份意見…沒有接到反對意見",
+  "speaker": "食藥署署長姜至剛",
+  "url": "https://health.tvbs.com.tw/nutrition/359164",
+  "note": "原文為「沒有接到反對意見」，6份意見與報告一致"
+ },
+ {
+  "id": "fuku#104",
+  "quote": "核食絕不准進口",
+  "result": "原文有",
+  "original": "蘇貞昌：核食絕不准進口 政府一定守護國人健康",
+  "speaker": "行政院長蘇貞昌（2021/9/23）",
+  "url": "https://www.cna.com.tw/news/aipl/202109230302.aspx",
+  "note": "為中央社標題；內文為「核食絕對不准進口」。TVBS 2022/1/18 為「絕不會進口核食」；行政院頁無此句"
+ },
+ {
+  "id": "fuku#105",
+  "quote": "每年約 7 萬件",
+  "result": "措辭不同",
+  "original": "以我國目前每年約達7萬件的檢驗量能",
+  "speaker": "行政院長蘇貞昌（2022/2/11）",
+  "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/8b6d67e0-36ff-4aa1-90cf-dd5a9bf57e46",
+  "note": "原文「每年約達7萬件」；食力另有「每年超過7萬件」（行政院）"
+ },
+ {
+  "id": "fuku#106",
+  "quote": "約 4 萬件",
+  "result": "措辭不同",
+  "original": "目前國內的檢驗量能，核安會盤點達4萬件",
+  "speaker": "公視記者敘述；核安會王雅玲稱「可以有4萬件」",
+  "url": "https://news.pts.org.tw/article/782493",
+  "note": "原文「達4萬件」，非「約4萬件」"
+ },
+ {
+  "id": "fuku#107",
+  "quote": "不合格率0",
+  "result": "原文有",
+  "original": "我國邊境從2011年起對日本食品輻射檢驗…批次，不合格率0%",
+  "speaker": "食藥署統計",
+  "url": "https://health.tvbs.com.tw/nutrition/359164",
+  "note": "TVBS 原文批次數寫成「2727萬1484」，應為27萬1484之誤植"
+ },
+ {
+  "id": "fuku#108",
+  "quote": "27 萬批全部合格",
+  "result": "措辭不同",
+  "original": "共檢查27萬批次，不合格率為零",
+  "speaker": "食藥署",
+  "url": "https://udn.com/news/story/7266/9155552",
+  "note": "各出處均無「全部合格」；「全數合格」指福島五縣2萬4304批，27萬批用「不合格率為零」"
+ },
+ {
+  "id": "fuku#109",
+  "quote": "27 萬批",
+  "result": "原文有",
+  "original": "共檢查27萬批次，不合格率為零",
+  "speaker": "食藥署",
+  "url": "https://udn.com/news/story/7266/9155552",
+  "note": "中時寫27萬1484批（姜至剛），指2011年起所有日本輸入食品"
+ },
+ {
+  "id": "fuku#110",
+  "quote": "不能貼標籤",
+  "result": "原文有",
+  "original": "不能貼標籤，說人家是核食",
+  "speaker": "行政院長蘇貞昌（2021/9/23）",
+  "url": "https://www.cna.com.tw/news/aipl/202109230302.aspx",
+  "note": "說話時間為2021/9，非2022/2開放時；2022/2/8 中央社無此句"
+ },
+ {
+  "id": "gamble81#111",
+  "quote": "28家人頭公司",
+  "result": "原文有",
+  "original": "得以利用28家人頭公司金融帳戶充作「金流通道」",
+  "speaker": "台中地檢署（中央社轉述）",
+  "url": "https://www.cna.com.tw/news/asoc/202611120069.aspx",
+  "note": "中央社內文有此詞，標題無"
+ },
+ {
+  "id": "hsu_case#112",
+  "quote": "其他偵查案件",
+  "result": "原文有",
+  "original": "（二）其他偵查案件：「他」。",
+  "speaker": "法務部《檢察案件編號計數分案報結實施要點》第三點",
+  "url": "https://mojlaw.moj.gov.tw/LawContent.aspx?lsid=FL010189&media=print",
+  "note": "中央社 2024/7/17 僅寫「檢方目前仍以『他字案』偵辦中」"
+ },
+ {
+  "id": "hsu_case#113",
+  "quote": "利用職權詐貸",
+  "result": "原文有",
+  "original": "徐巧芯被控利用職權詐貸 北檢將分案偵辦",
+  "speaker": "台灣基進的指控（中央社標題）",
+  "url": "https://www.cna.com.tw/news/asoc/202406130109.aspx",
+  "note": "屬告發方指控，非已認定事實"
+ },
+ {
+  "id": "imb#114",
+  "quote": "定讞 13 年",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://judgment.judicial.gov.tw/FILES/TPSM/114%2c%e5%8f%b0%e4%b8%8a%2c4674%2c20251230%2c1.pdf",
+  "note": "TVBS 搜尋頁無法開啟；判決書無「定讞」，13年僅見於檢方上訴意旨所引原判刑度"
+ },
+ {
+  "id": "imb#115",
+  "quote": "約 3.5 個月",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.judicial.gov.tw/tw/cp-1888-1136239-6a348-1.html",
+  "note": "北院新聞稿僅有112/5/3拘捕，無起訴日期、無「3.5個月」；屬報告自行計算（報告已更正）"
+ },
+ {
+  "id": "imb#116",
+  "quote": "沒收未確定",
+  "result": "措辭不同",
+  "original": "至於洗錢和沒收部分則發回高院更審",
+  "speaker": "太報記者敘述",
+  "url": "https://www.taisounds.com/news/content/96/233467",
+  "note": "意思相近，無「沒收未確定」字樣"
+ },
+ {
+  "id": "imb#117",
+  "quote": "尚未發還",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.taisounds.com/news/content/96/233467",
+  "note": "全文無「發還」"
+ },
+ {
+  "id": "imb#118",
+  "quote": "吸金部分確定",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://news.nextapple.com/local/20250615/D69D23B97D2D9AFB59DC4D35D2CEC4D9",
+  "note": "2025/6 報導寫「全案尚未確定」，無「吸金部分確定」"
+ },
+ {
+  "id": "imb#119",
+  "quote": "一直羈押",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://news.nextapple.com/local/20250615/D69D23B97D2D9AFB59DC4D35D2CEC4D9",
+  "note": "只有高院裁定「延長羈押2個月」"
+ },
+ {
+  "id": "imb#120",
+  "quote": "im.B 定讞 13 年",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://judgment.judicial.gov.tw/FILES/TPSM/114%2c%e5%8f%b0%e4%b8%8a%2c4674%2c20251230%2c1.pdf",
+  "note": "同 imb#114；TVBS 搜尋頁無法開啟"
+ },
+ {
+  "id": "kmt_licq#121",
+  "quote": "全案確定",
+  "result": "措辭不同",
+  "original": "均已確定在案",
+  "speaker": "最高法院114年度台抗字第83號裁定",
+  "url": "https://judgment.judicial.gov.tw/FILES/TPSM/114%2c%e5%8f%b0%e6%8a%97%2c83%2c20250122%2c1.pdf",
+  "note": "無「全案確定」；風傳媒64008 反寫「全案仍可上訴」（早期報導）"
+ },
+ {
+  "id": "kmt_licq#122",
+  "quote": "司法成選舉工具",
+  "result": "原文有",
+  "original": "李朝卿涉貪判98年 批「司法成選舉工具」",
+  "speaker": "公視標題；李朝卿原話為「司法變成選舉的工具」",
+  "url": "https://news.pts.org.tw/article/410376",
+  "note": "為標題濃縮，李朝卿直接引語用字略不同；410318 本文無"
+ },
+ {
+  "id": "kmt_linys#123",
+  "quote": "法定職權說",
+  "result": "原文有",
+  "original": "一審採法定職權說，依公務員假借職務權力恐嚇得利等罪",
+  "speaker": "公視記者敘述",
+  "url": "https://news.pts.org.tw/article/625711",
+  "note": ""
+ },
+ {
+  "id": "kmt_linys#124",
+  "quote": "實質影響力說",
+  "result": "原文有",
+  "original": "二審改採實質影響力說，以《貪污治罪條例》論處",
+  "speaker": "公視記者敘述",
+  "url": "https://news.pts.org.tw/article/625711",
+  "note": ""
+ },
+ {
+  "id": "kmt_linys#125",
+  "quote": "湮滅證據",
+  "result": "原文有",
+  "original": "且有勾串共犯及湮滅證據之虞，已於同年7月2日聲請…羈押",
+  "speaker": "最高檢特偵組新聞稿附表",
+  "url": "https://www.tps.moj.gov.tw/16314/16462/16490/16494/226172",
+  "note": "詞出現在羈押理由，非起訴罪名；與報告「起訴罪名未見」一致"
+ },
+ {
+  "id": "kmt_linys#126",
+  "quote": "沒有恐嚇也沒有貪污",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://news.pts.org.tw/article/625711",
+  "note": "兩篇公視報導皆無此句或「恐嚇」相關的林益世發言"
+ },
+ {
+  "id": "kmt_liqj#127",
+  "quote": "企業家贊助",
+  "result": "措辭不同",
+  "original": "表示「企業家捐獻」、「同額競選」、「選前一半、選後一半」等語",
+  "speaker": "司法院新聞稿（更二審判決）",
+  "url": "https://www.judicial.gov.tw/tw/cp-1888-141723-26ef3-1.html",
+  "note": "原文為「企業家捐獻」"
+ },
+ {
+  "id": "kmt_liqj#128",
+  "quote": "同額競選",
+  "result": "原文有",
+  "original": "表示「企業家捐獻」、「同額競選」…等語",
+  "speaker": "司法院新聞稿（更二審判決）",
+  "url": "https://www.judicial.gov.tw/tw/cp-1888-141723-26ef3-1.html",
+  "note": ""
+ },
+ {
+  "id": "kmt_liqj#129",
+  "quote": "政治迫害",
+  "result": "措辭不同",
+  "original": "這些配合政治收押他、起訴他、迫害他的人",
+  "speaker": "李全教（報導轉述）",
+  "url": "https://tw.news.yahoo.com/%E8%AD%B0%E9%95%B7%E8%B3%84%E9%81%B8%E5%88%A4%E5%88%91%E7%A2%BA%E5%AE%9A-%E6%9D%8E%E5%85%A8%E6%95%99%E6%8F%90%E6%97%A9%E6%9C%8D%E5%88%91-201023446.html",
+  "note": "兩出處都無「政治迫害」四字"
+ },
+ {
+  "id": "kmt_tsaizy#130",
+  "quote": "獲判無罪",
+  "result": "措辭不同",
+  "original": "三中案纏訟8年落幕！前總統馬英九獲無罪確定",
+  "speaker": "聯合報記者（2026/7/8）",
+  "url": "https://udn.com/news/story/7321/9615362",
+  "note": "原判決PDF只回傳二進位內容無法讀取，改搜替代出處；其他被告寫「一、二審也獲判無罪」。報導日期為2026/7/8，非3/9"
+ },
+ {
+  "id": "kmt_tsaizy#131",
+  "quote": "這是政治追殺",
+  "result": "原文有",
+  "original": "這很明顯是政治追殺，會用從容的腳步來面對綠色黑牢",
+  "speaker": "蔡正元",
+  "url": "https://udn.com/news/story/6656/9406392",
+  "note": "另兩篇聯合報無此句"
+ },
+ {
+  "id": "kmt_yankh#132",
+  "quote": "人頭助理",
+  "result": "原文有",
+  "original": "認為原判決針對「人頭助理」的認定仍有疑義",
+  "speaker": "記者轉述最高法院",
+  "url": "https://today.line.me/tw/v3/article/LXzJl7M",
+  "note": ""
+ },
+ {
+  "id": "kmt_yankh#133",
+  "quote": "二審 7 年 10 月",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://today.line.me/tw/v3/article/9m78V0m",
+  "note": "原文7年10月是一審貪污刑度；二審只寫「仍判8年4月」，無貪污分項"
+ },
+ {
+  "id": "kmt_yankh#134",
+  "quote": "立法委員補助費用",
+  "result": "原文有",
+  "original": "明定立法院應每年以公務預算編列立法委員補助費用",
+  "speaker": "中央社記者敘述",
+  "url": "https://www.cna.com.tw/news/aipl/202601300341.aspx",
+  "note": "同 fee_tsh#98"
+ },
+ {
+  "id": "kmt_yankh#135",
+  "quote": "使公務員登載不實罪",
+  "result": "原文有",
+  "original": "另共同犯使公務員登載不實罪，處有期徒刑6月（得易科罰金）",
+  "speaker": "台中地院新聞稿",
+  "url": "https://www.judicial.gov.tw/tw/dl-214092-ffa657df25304b5d81dce8a06715bf92.html",
+  "note": "今周刊只寫「偽造文書」"
+ },
+ {
+  "id": "kmt_yankh#136",
+  "quote": "司法羅織",
+  "result": "措辭不同",
+  "original": "只是為了定罪而去羅織各種理由",
+  "speaker": "顏寬恒辦公室",
+  "url": "https://www.nownews.com/news/6729675",
+  "note": "無「司法羅織」四字；LINE文用「先定罪、再找理由」"
+ },
+ {
+  "id": "kpcompare#137",
+  "quote": "小沈 1500",
+  "result": "原文有",
+  "original": "合議庭排除檢察官指控柯文哲硬碟中記錄的「小沈1500」",
+  "speaker": "工作簿記載，聯合報敘述",
+  "url": "https://udn.com/news/story/7315/9474074",
+  "note": "原文無空格"
+ },
+ {
+  "id": "kpcompare#138",
+  "quote": "錢換職務行為",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://news.nextapple.com/aitech/20260326/F3DB3539BDDA5CBC79DEBFAF8A520C7A",
+  "note": "兩出處皆無；壹蘋為「就違背職務行為與利益給付形成默示對價合意」（判決），屬報告自擬用語"
+ },
+ {
+  "id": "kpcompare#139",
+  "quote": "政治獻金與收賄之間",
+  "result": "無出處",
+  "original": "",
+  "speaker": "",
+  "url": "",
+  "note": "搜尋1次無相符結果；為使用者提供文章標題"
+ },
+ {
+  "id": "kpcompare#140",
+  "quote": "明說交換",
+  "result": "無出處",
+  "original": "",
+  "speaker": "",
+  "url": "",
+  "note": "搜尋1次無相符結果；屬報告自擬用語"
+ },
+ {
+  "id": "kpcompare#141",
+  "quote": "對應的職務行為",
+  "result": "無出處",
+  "original": "",
+  "speaker": "",
+  "url": "",
+  "note": "搜尋1次無相符結果；屬報告自擬欄位名"
+ },
+ {
+  "id": "kpcompare#142",
+  "quote": "收受者知情的證據",
+  "result": "無出處",
+  "original": "",
+  "speaker": "",
+  "url": "",
+  "note": "搜尋1次無相符結果；屬報告自擬欄位名"
+ },
+ {
+  "id": "kpcompare#143",
+  "quote": "目前結果",
+  "result": "無出處",
+  "original": "",
+  "speaker": "",
+  "url": "",
+  "note": "未搜尋（通用詞，搜尋無意義）；屬報告自擬欄位名"
+ },
+ {
+  "id": "kpcompare#144",
+  "quote": "210 萬",
+  "result": "原文有",
+  "original": "沈慶京透過7個人頭，將210萬元分7筆捐入民眾黨政治獻金帳戶",
+  "speaker": "太報轉述判決",
+  "url": "https://today.line.me/tw/v3/article/7NJRReJ",
+  "note": "中央社202610190214：李文宗就4人薪資「約210萬元」背信部分認罪（律師），兩筆均有出處"
+ },
+ {
+  "id": "kpcompare#145",
+  "quote": "小沈1500",
+  "result": "原文有",
+  "original": "工作簿檔案除「2022/11/1小沈1500沈慶京」外之各編號內容",
+  "speaker": "臺北地院新聞稿",
+  "url": "https://www.judicial.gov.tw/tw/cp-1888-1516567-f62f6-1.html",
+  "note": "中央社202604300159無此詞，只有「威京小沈已給過」"
+ },
+ {
+  "id": "kpcompare#146",
+  "quote": "政治獻金就不是賄款",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://news.pts.org.tw/article/769437",
+  "note": "三出處都無；壹蘋頁底另則摘要有沈慶京主張「給柯210萬元是政治獻金」"
+ },
+ {
+  "id": "kpcompare#147",
+  "quote": "小沈 1500 就是收賄",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.taisounds.com/news/content/71/248901",
+  "note": "三出處都無；太報標題為「合議庭信了『小沈1500』真收錢」"
+ },
+ {
+  "id": "kpcompare#148",
+  "quote": "小沈已給過",
+  "result": "原文有",
+  "original": "即使柯向黃珊珊說「小沈已給過」",
+  "speaker": "柯文哲傳給黃珊珊的訊息（北檢與法院均引用）",
+  "url": "https://udn.com/news/story/7315/9474074",
+  "note": "北檢引作「威京小沈已給過」"
+ },
+ {
+  "id": "kpcompare#149",
+  "quote": "陳超明收賄",
+  "result": "措辭不同",
+  "original": "一審認定陳超明、梁文一涉貪污治罪條例不違背職務收賄罪",
+  "speaker": "聯合報敘述一審判決",
+  "url": "https://udn.com/news/story/7321/9821911",
+  "note": "無「陳超明收賄」字串；二審已判無罪"
+ },
+ {
+  "id": "kpcompare#150",
+  "quote": "司法追殺、政治迫害",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://taronews.tw/2026/10/19/1210337/",
+  "note": "三出處都無「司法追殺」「政治迫害」"
+ },
+ {
+  "id": "kpcompare#151",
+  "quote": "鄭文燦收的是政治獻金",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.taisounds.com/news/content/71/251495",
+  "note": "三出處都無；Yahoo 標題為檢方「控『放官邸的500萬』非政治獻金」"
+ },
+ {
+  "id": "laf#152",
+  "quote": "回扣給了誰",
+  "result": "措辭不同",
+  "original": "who received the alleged kickbacks",
+  "speaker": "法國前外長 Roland Dumas（Taipei Times）",
+  "url": "https://www.taipeitimes.com/News/taiwan/archives/2008/10/03/2003424891",
+  "note": "英文原文；檢方稱調查未能找出受益人；拒交文件的是法國前財長援引國家機密"
+ },
+ {
+  "id": "laf#153",
+  "quote": "判20年",
+  "result": "措辭不同",
+  "original": "jailed for 20 years (Lafayette & minesweeper)",
+  "speaker": "中央社英文稿（郭力恆）",
+  "url": "https://www.globalsecurity.org/wmd/library/news/taiwan/2025/taiwan-250710-cna06.htm",
+  "note": "無「判20年」；三立寫「服刑滿20年」「坐牢20年」，且指獵雷艦案"
+ },
+ {
+  "id": "laf#154",
+  "quote": "汪先生與尹案毫無瓜葛",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://udn.com/news/story/6656/9661616",
+  "note": "兩出處都無「瓜葛」「尹案」此句"
+ },
+ {
+  "id": "laf#155",
+  "quote": "不是不敢辦，是特調組辦不出來",
+  "result": "措辭不同",
+  "original": "不是阿扁不敢辦，而是最高檢的特調組辦不出來",
+  "speaker": "陳水扁（臉書，2026/7/30報導）",
+  "url": "https://udn.com/news/story/6656/9661616",
+  "note": "Taipei Times、高檢署稿無此句"
+ },
+ {
+  "id": "oil#156",
+  "quote": "第二層不必全面下架",
+  "result": "措辭不同",
+  "original": "第二層產品評估安全性不予全面下架",
+  "speaker": "衛福部/食藥署新聞稿（2026/7/3）",
+  "url": "https://mohw.gov.tw/cp-7401-87084-1.html",
+  "note": "無「不必」；LINE 食力文無此句"
+ },
+ {
+  "id": "oil#157",
+  "quote": "豆子爛爛的",
+  "result": "原文有",
+  "original": "早在今年4月即有…「調起來黏黏的」、「豆子爛爛的」…等對話",
+  "speaker": "中聯員工群組對話（聯合報引鏡週刊）",
+  "url": "https://udn.com/news/story/7314/9669449",
+  "note": "對話由鏡週刊取得，地檢署不對外說明"
+ },
+ {
+  "id": "oil#158",
+  "quote": "調起來黏黏的",
+  "result": "原文有",
+  "original": "早在今年4月即有…「調起來黏黏的」、「豆子爛爛的」…等對話",
+  "speaker": "中聯員工群組對話（聯合報引鏡週刊）",
+  "url": "https://udn.com/news/story/7314/9669449",
+  "note": ""
+ },
+ {
+  "id": "oil#159",
+  "quote": "不予全面下架",
+  "result": "原文有",
+  "original": "第二層產品評估安全性不予全面下架",
+  "speaker": "衛福部/食藥署新聞稿（2026/7/3）",
+  "url": "https://mohw.gov.tw/cp-7401-87084-1.html",
+  "note": ""
+ },
+ {
+  "id": "oil#160",
+  "quote": "6月29日",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://udn.com/news/story/7314/9613118",
+  "note": "兩出處都無台中市府時序；聯合報僅姜至剛「6月25日送驗、29日檢出8.1ppb」"
+ },
+ {
+  "id": "oil#161",
+  "quote": "6月10日",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://udn.com/news/story/7314/9613118",
+  "note": "兩出處都無「6月10日」"
+ },
+ {
+  "id": "oil#162",
+  "quote": "食藥署說明大豆沙拉油超標油品回收處置情形",
+  "result": "原文有",
+  "original": "食藥署說明大豆沙拉油超標油品回收處置情形",
+  "speaker": "衛福部/食藥署（2026/7/3）",
+  "url": "https://mohw.gov.tw/cp-16-87084-1.html",
+  "note": "新聞稿標題"
+ },
+ {
+  "id": "oil#163",
+  "quote": "第一時間處置",
+  "result": "措辭不同",
+  "original": "第一時間已確認業者啟動下架回收機制",
+  "speaker": "食藥署新聞稿（2026/7/1）",
+  "url": "https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t634379",
+  "note": "自由時報（卓榮泰報告）無法開啟；衛福部7/3稿寫「立即啟動應變機制」"
+ },
+ {
+  "id": "oil#164",
+  "quote": "有科學依據",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://mohw.gov.tw/cp-7401-87084-1.html",
+  "note": "三出處都無「科學」一詞；LINE文為部長要求全數預防性下架"
+ },
+ {
+  "id": "oil#165",
+  "quote": "未參與決策",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.cna.com.tw/news/ahel/202608050334.aspx",
+  "note": "反而有石崇良「事實上，中聯並未離席，只是沒有任何發言紀錄」"
+ },
+ {
+  "id": "oil#166",
+  "quote": "全面下架回收",
+  "result": "措辭不同",
+  "original": "食藥署擴大要求中聯公司應於7月10日中午12時前完成4至6月生產油品及其產品下架",
+  "speaker": "食藥署新聞稿標題（2026/7/9）",
+  "url": "https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t634464",
+  "note": "三出處都無「全面下架回收」；7/9稿用「預防性下架」「強制下架」"
+ },
+ {
+  "id": "oil#167",
+  "quote": "沒有延遲通報",
+  "result": "原文有",
+  "original": "強調沒有延遲通報、隱匿",
+  "speaker": "中聯江一隆、陳建龍（被告）",
+  "url": "https://www.setn.com/news/1918761",
+  "note": "三立另寫全數被告「主張沒有延遲通報」"
+ },
+ {
+  "id": "oil#168",
+  "quote": "憑經驗加白土",
+  "result": "措辭不同",
+  "original": "針對廠商所謂「憑28年經驗增加白土吸附」的說法提出挑戰",
+  "speaker": "蘇南維轉述中聯說法",
+  "url": "https://www.cna.com.tw/news/ahel/202608060259.aspx",
+  "note": "原為「憑28年經驗增加白土吸附」；蘇稱中聯「沒有建立調整製程參數的科學依據」"
+ },
+ {
+  "id": "pol_ai10#169",
+  "quote": "預計執行",
+  "result": "原文有",
+  "original": "方案預計分年編列…今年目前預計執行約311億元",
+  "speaker": "時報記者轉述國發會主委葉俊顯",
+  "url": "https://wantrich.chinatimes.com/news/20260430900255-420101",
+  "note": ""
+ },
+ {
+  "id": "pol_ai10#170",
+  "quote": "總預算卡關影響 AI 建設",
+  "result": "措辭不同",
+  "original": "總預算卡關警報！AI新十大建設百億預算受阻",
+  "speaker": "鉅亨網標題",
+  "url": "https://news.cnyes.com/news/id/6287512",
+  "note": "聯合報9690426無「卡關」"
+ },
+ {
+  "id": "pol_ai_law#171",
+  "quote": "AI 新十大建設",
+  "result": "原文有",
+  "original": "「AI 新十大建設」已編列 311 億元預算",
+  "speaker": "國發會副主委高仙桂",
+  "url": "https://news.cnyes.com/news/id/6287512",
+  "note": "原無出處；此為報告互引標題，搜尋1次後以已開啟的鉅亨網頁核對詞彙"
+ },
+ {
+  "id": "pol_ai_law#172",
+  "quote": "協商後定為",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.cna.com.tw/news/aipl/202512230036.aspx",
+  "note": "原文為「藍白仍聯手表決通過修正動議」，與報告自己的「有出入」說明一致"
+ },
+ {
+  "id": "pol_ai_law#173",
+  "quote": "院版原未訂",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.cna.com.tw/news/aipl/202512230036.aspx",
+  "note": "僅有民進黨團「基本法從未有設置主管機關的立法例」"
+ },
+ {
+  "id": "pol_ai_law#174",
+  "quote": "義務多寫給政府",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.president.gov.tw/File/Doc/80165b6d-cb49-4b49-952f-56e1e6abe51b",
+  "note": "法條原文不含評述；屬報告評語"
+ },
+ {
+  "id": "pol_ai_law#175",
+  "quote": "為 AI 發展劃出法律紅線",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.president.gov.tw/File/Doc/80165b6d-cb49-4b49-952f-56e1e6abe51b",
+  "note": "iThome 無法開啟；總統府法條全文無此句"
+ },
+ {
+  "id": "pol_av#176",
+  "quote": "全球首部指引",
+  "result": "措辭不同",
+  "original": "交通部發布全球首部「自駕公車安全指引」 拚2029年商轉",
+  "speaker": "ETtoday標題",
+  "url": "https://www.ettoday.net/news/20250314/2925400.htm",
+  "note": "原無出處，搜尋1次找到"
+ },
+ {
+  "id": "pol_av#177",
+  "quote": "法規不是阻礙",
+  "result": "措辭不同",
+  "original": "強調法規絕對不會是縣市政府出沙盒的阻礙",
+  "speaker": "交通部公運監理司長胡廸琦",
+  "url": "https://udn.com/news/story/7266/9581898",
+  "note": "原無出處；用他筆已開啟網頁"
+ },
+ {
+  "id": "pol_av#178",
+  "quote": "中央延宕",
+  "result": "措辭不同",
+  "original": "審計部2023年點出中央缺乏整體推動方案，交通部卻延宕至今",
+  "speaker": "新北市議員候選人邸聖德",
+  "url": "https://udn.com/news/story/6656/9898044",
+  "note": "原無出處；用他筆已開啟網頁"
+ },
+ {
+  "id": "pol_av#179",
+  "quote": "台灣自駕巴士技術已達 L4",
+  "result": "措辭不同",
+  "original": "雖然台灣自駕巴士技術已發展至L4（完全自駕不需人介入）",
+  "speaker": "聯合報記者敘述",
+  "url": "https://udn.com/news/story/6656/9593544",
+  "note": "TVBS 為業者稱「從L3 Plus邁向L4限定場域」"
+ },
+ {
+  "id": "pol_av#180",
+  "quote": "無人公車等計畫近 12 億",
+  "result": "措辭不同",
+  "original": "北市推無人公車等計畫斥資近12億 蔣萬安將赴議會專案報告",
+  "speaker": "聯合報標題",
+  "url": "https://udn.com/news/story/7323/9644173",
+  "note": "標題多「斥資」"
+ },
+ {
+  "id": "pol_av#181",
+  "quote": "輔助駕駛",
+  "result": "原文有",
+  "original": "目前國內僅開放自駕L2等級（輔助駕駛）上路",
+  "speaker": "聯合報記者敘述",
+  "url": "https://udn.com/news/story/6656/9593544",
+  "note": "原無出處；用他筆已開啟網頁"
+ },
+ {
+  "id": "pol_av#182",
+  "quote": "沒有落地商業化",
+  "result": "措辭不同",
+  "original": "盤點全台經歷20個自駕沙盒實驗，最終沒有一處落地商業化",
+  "speaker": "NOWnews記者敘述",
+  "url": "https://www.nownews.com/news/6888987",
+  "note": ""
+ },
+ {
+  "id": "pol_av#183",
+  "quote": "申請出沙盒 0 件",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.nownews.com/news/6888987",
+  "note": "聯合報9581898有胡廸琦「尚未有業者申請出沙盒需求」"
+ },
+ {
+  "id": "pol_av#184",
+  "quote": "4大流程",
+  "result": "原文有",
+  "original": "釐清開放特斯拉FSD送審4大流程",
+  "speaker": "NOWnews記者敘述",
+  "url": "https://www.nownews.com/news/6888964",
+  "note": "文中未列出4大流程內容"
+ },
+ {
+  "id": "pol_av#185",
+  "quote": "第 2 關前",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.nownews.com/news/6888964",
+  "note": "無「第2關」；屬報告推算"
+ },
+ {
+  "id": "pol_av#186",
+  "quote": "法規絕對不會是出沙盒的阻礙",
+  "result": "措辭不同",
+  "original": "強調法規絕對不會是縣市政府出沙盒的阻礙",
+  "speaker": "交通部公運監理司長胡廸琦",
+  "url": "https://udn.com/news/story/7266/9581898",
+  "note": "原文多「縣市政府」"
+ },
+ {
+  "id": "pol_av#187",
+  "quote": "技術與交通環境還沒達到出沙盒條件",
+  "result": "措辭不同",
+  "original": "目前現有的技術及交通環境尚未能達到出沙盒的條件",
+  "speaker": "交通部胡廸琦（間接引述）",
+  "url": "https://udn.com/news/story/7266/9581898",
+  "note": ""
+ },
+ {
+  "id": "pol_av#188",
+  "quote": "全球首部自駕公車安全指引",
+  "result": "原文有",
+  "original": "交通部發布全球首部「自駕公車安全指引」",
+  "speaker": "ETtoday標題",
+  "url": "https://www.ettoday.net/news/20250314/2925400.htm",
+  "note": "內文為「全世界首個訂定完整安全指引」"
+ },
+ {
+  "id": "pol_av#189",
+  "quote": "卡在中央缺乏商轉法源",
+  "result": "原文有",
+  "original": "…市議會也編列預算，卻卡在中央缺乏商轉法源",
+  "speaker": "台北市議員曾獻瑩",
+  "url": "https://udn.com/news/story/6656/9898044",
+  "note": ""
+ },
+ {
+  "id": "pol_av#190",
+  "quote": "交通部延宕至今",
+  "result": "說話者不符",
+  "original": "審計部2023年點出中央缺乏整體推動方案，交通部卻延宕至今",
+  "speaker": "邸聖德",
+  "url": "https://udn.com/news/story/6656/9898044",
+  "note": "「延宕至今」是邸聖德的評語，審計部2023只指出缺乏整體推動方案"
+ },
+ {
+  "id": "pol_av#191",
+  "quote": "開 FSD 比人類安全 7 倍",
+  "result": "措辭不同",
+  "original": "顯示開啟FSD功能，比人類駕駛安全7倍",
+  "speaker": "記者敘述（引特斯拉安全報告）",
+  "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%81%A3%E7%89%B9%E6%96%AF%E6%8B%89fsd%E5%8A%9F%E8%83%BD%E6%8B%9A%E9%96%8B%E6%94%BE-%E5%89%96%E6%9E%903%E5%9B%B0%E5%A2%83-000516846.html",
+  "note": ""
+ },
+ {
+  "id": "pol_av#192",
+  "quote": "台灣自駕巴士已達 L4",
+  "result": "措辭不同",
+  "original": "雖然台灣自駕巴士技術已發展至L4",
+  "speaker": "聯合報記者敘述",
+  "url": "https://udn.com/news/story/6656/9593544",
+  "note": "同 pol_av#179"
+ },
+ {
+  "id": "pol_budget#193",
+  "quote": "電價與台電財務",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://news.pts.org.tw/article/734837",
+  "note": "此為報告互引的另一份報告標題，兩則公視報導皆無"
+ },
+ {
+  "id": "pol_budget#194",
+  "quote": "4,700億",
+  "result": "原文有",
+  "original": "若要普發2萬元，所需經費高達4700億元",
+  "speaker": "行政院發言人李慧芝",
+  "url": "https://money.udn.com/money/story/7307/9917838",
+  "note": "主計總處表無此數"
+ },
+ {
+  "id": "pol_budget#195",
+  "quote": "92% 民意都盼發",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://udn.com/news/story/7238/9919589",
+  "note": "聯合報無92%；Yahoo 為網路投票「93%」（非抽樣）"
+ }
+]

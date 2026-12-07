@@ -1,0 +1,1066 @@
+[
+ {
+  "id": "kpcompare.P266",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "中央社：前立委蘇震清涉李恒隆為奪SOGO經營權行賄案，一審10年，二審8/21駁回仍10年，可上訴",
+  "fix": "",
+  "url": "https://www.cna.com.tw/news/asoc/202608210038.aspx"
+ },
+ {
+  "id": "kpcompare.P267",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "部落格轉錄最高法院新聞稿：辜仲諒捐贈案扁珍無罪確定（99/11/11）；101台上6482元大案扁上訴駁回、收賄認定維持",
+  "fix": "",
+  "url": "https://blog.udn.com/ying6100/4589601 ; https://zh.wikisource.org/wiki/%E6%9C%80%E9%AB%98%E6%B3%95%E9%99%A2101%E5%B9%B4%E5%BA%A6%E5%8F%B0%E4%B8%8A%E5%AD%97%E7%AC%AC6482%E8%99%9F%E5%88%91%E4%BA%8B%E5%88%A4%E6%B1%BA"
+ },
+ {
+  "id": "kpcompare.P268",
+  "result": "說過頭",
+  "missing": "「收賄500萬」是檢方起訴內容，句中未標明",
+  "source_says": "太報：檢方以貪污罪起訴，指收賄500萬；桃園地院審理中；鄭否認",
+  "fix": "鄭文燦（前桃園市長）：被檢方起訴華亞科案收賄 500 萬；一審審理中；否認犯罪",
+  "url": "https://www.taisounds.com/news/content/71/251495"
+ },
+ {
+  "id": "kpcompare.C269",
+  "result": "部分支撐",
+  "missing": "「法院看三件事」的判準出處沒寫；「政治獻金本身合法」出處也沒有論述",
+  "source_says": "壹蘋：北院認定2/20會面達成期約賄賂默示合意，210萬為前金；中央社：高院稱無證據證明陳超明有收賄合意",
+  "fix": "刪去三項判準，或標明為作者整理；保留：京華城案一審認定210萬有對價，SOGO案陳超明二審認定證據不足、改判無罪",
+  "url": "https://news.nextapple.com/aitech/20260326/F3DB3539BDDA5CBC79DEBFAF8A520C7A ; https://www.cna.com.tw/news/asoc/202608210179.aspx"
+ },
+ {
+  "id": "kpcompare.C270",
+  "result": "部分支撐",
+  "missing": "「柯否認犯罪」「二審審理中」所引出處沒寫",
+  "source_says": "判決：收賄13年，四罪應執行17年、褫奪公權6年；中天：1500萬缺補強證據，不另為無罪諭知",
+  "fix": "把「柯否認、二審審理中」補上出處（如芋傳媒稱高院分三部分審理）",
+  "url": "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TPDM%2C113%2C%E9%87%91%E8%A8%B4%2C51%2C20260326%2C16 ; https://ctinews.com/news/items/gGaMPQbMWK ; https://news.pts.org.tw/article/769437"
+ },
+ {
+  "id": "kpcompare.C271",
+  "result": "完全支撐",
+  "missing": "「查無政治指令」是作者檢索結論，句中已限定",
+  "source_says": "鏡週刊：大選前一週民進黨批評此案；中央社：監察院1/24公布糾正北市府容積獎勵",
+  "fix": "",
+  "url": "https://www.mirrormedia.mg/story/20240202inv010 ; https://www.cna.com.tw/news/aipl/202401240183.aspx"
+ },
+ {
+  "id": "kpcompare.R272",
+  "result": "部分支撐",
+  "missing": "「與會面、行政轉向時序密接」是作者整理，判決報導只列時序，沒寫法院以此論證；「分拆」一詞未見",
+  "source_says": "壹蘋：7名員工各30萬共210萬，3/24–26匯入，法院視為收賄前金；LINE文時序是評論者整理",
+  "fix": "北院認定 210 萬由 7 名人頭匯入，是收賄前金（法院同時列出 2/20 會面至 3 月市府作為的時序）；二審仍可改判",
+  "url": "https://news.nextapple.com/aitech/20260326/F3DB3539BDDA5CBC79DEBFAF8A520C7A ; https://today.line.me/tw/v3/article/7NJRReJ"
+ },
+ {
+  "id": "kpcompare.R273",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "中天北院新聞稿：工作簿是柯製作，但缺交付補強證據，不另為無罪諭知；聯合：北檢上訴（太報寫「判無罪」，用語不精確）",
+  "fix": "",
+  "url": "https://ctinews.com/news/items/gGaMPQbMWK ; https://udn.com/news/story/7315/9474074"
+ },
+ {
+  "id": "kpcompare.R274",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "中央社：高院稱無法確認陳知悉梁文一與李恒隆相約，無收賄合意；聯合：高檢署就陳、徐等5人上訴三審",
+  "fix": "",
+  "url": "https://www.cna.com.tw/news/asoc/202608210179.aspx ; https://udn.com/news/story/7321/9821911"
+ },
+ {
+  "id": "kpcompare.R275",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "鏡週刊：大選前一週民進黨批評；中央社：監院1/24公布糾正（芋傳媒一文沒有相關內容）",
+  "fix": "",
+  "url": "https://www.mirrormedia.mg/story/20240202inv010 ; https://www.cna.com.tw/news/aipl/202401240183.aspx"
+ },
+ {
+  "id": "kpcompare.R276",
+  "result": "部分支撐",
+  "missing": "「曾稱是政治獻金」在出處指的是另一筆600萬，不是起訴的500萬；壹蘋只寫服藥致記憶混淆",
+  "source_says": "太報：廖稱600萬是選舉獻金，2018/8退1100萬含600萬；Yahoo：檢方稱近一年後才返還",
+  "fix": "證人廖力廷稱另一筆 600 萬是政治獻金，並說偵查時服藥致記憶混淆；檢方指 500 萬近一年後才返還；2018/8 退款 1,100 萬含 600 萬獻金",
+  "url": "https://www.taisounds.com/news/content/71/251495 ; https://news.nextapple.com/politics/20260512/5EC758585F81A55454414FC6BFC969B3 ; https://tw.news.yahoo.com/%E9%84%AD%E6%96%87%E7%87%A6%E5%B0%B7%E5%B0%AC%E4%BA%86-%E6%AA%A2%E6%96%B9%E6%8F%904%E9%BB%9E%E6%8E%A7-%E6%94%BE%E5%AE%98%E9%82%B8%E7%9A%84500%E8%90%AC-%E9%9D%9E%E6%94%BF%E6%B2%BB%E7%8D%BB%E9%87%91-030404591.html"
+ },
+ {
+  "id": "laf.P277",
+  "result": "部分支撐",
+  "missing": "「15年定讞」無法核：公視266936本文缺失，只剩標題；Taipei Times只寫一審15年；GlobalSecurity寫服20年刑",
+  "source_says": "GlobalSecurity（中央社）：2025/7/10報導郭力恆癌逝，73歲",
+  "fix": "郭力恆（海軍上校）：一審判 15 年（定讞刑期待補可讀出處）；2025 年病逝",
+  "url": "https://news.pts.org.tw/article/266936 ; https://www.globalsecurity.org/wmd/library/news/taiwan/2025/taiwan-250710-cna06.htm"
+ },
+ {
+  "id": "laf.P278",
+  "result": "完全支撐",
+  "missing": "「未到案」是從通緝與病逝推得",
+  "source_says": "公視：汪傳浦93年潛逃，2009年通緝，2015年病逝英國；新頭殼：2005年北檢「即將」起訴汪家",
+  "fix": "",
+  "url": "https://news.pts.org.tw/article/454294 ; https://newtalk.tw/news/view/2010-05-04/5121"
+ },
+ {
+  "id": "laf.P279",
+  "result": "無法開啟",
+  "missing": "世界日報打不開；1993年遇害未核到",
+  "source_says": "搜尋結果標題：「郭力恆癌逝 尹清楓之死成懸案」；GlobalSecurity稱尹為海軍上校、命案未破",
+  "fix": "",
+  "url": "https://www.worldjournal.com/wj/story/121222/8865563"
+ },
+ {
+  "id": "laf.C280",
+  "result": "部分支撐",
+  "missing": "「服刑20年」、6將官無罪「確定」、仲裁「已收款」所引出處都沒寫；公視266936本文缺失",
+  "source_says": "公視300229僅標題：2015/10/28出獄、6個月勞役抵2億；TT：一審15年，6名前海軍官員獲判無罪，巴黎仲裁命泰雷茲賠償",
+  "fix": "郭力恆收賄案 2015 年易服勞役後出獄；6 名前海軍官員一審無罪；國際仲裁判泰雷茲須賠償台灣（定讞刑期、無罪確定與收款需補出處）。另 P277 寫 15 年、此句寫服刑 20 年，前後不一",
+  "url": "https://news.pts.org.tw/article/300229 ; https://taipeitimes.com/News/taiwan/archives/2010/08/28/2003481498"
+ },
+ {
+  "id": "laf.C281",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "公視：汪2015年病逝英國、遭通緝；聯合：尹案仍無法破案；今周刊：幻象案追訴時效完成，不起訴汪家遺族5人",
+  "fix": "",
+  "url": "https://news.pts.org.tw/article/454294 ; https://udn.com/news/story/6656/9661616 ; https://www.businesstoday.com.tw/article/category/183027/post/202401090020/"
+ },
+ {
+  "id": "laf.C282",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "北檢：2017/7/21北院裁定沒收約9.0014億美元；公視：實際匯入58.26億；中央社：瑞士3月底解凍6.7億美元，返還汪家",
+  "fix": "",
+  "url": "https://www.tpc.moj.gov.tw/292885/293089/293092/343142 ; https://news.pts.org.tw/article/805833 ; https://www.cna.com.tw/news/aopl/202604270288.aspx"
+ },
+ {
+  "id": "laf.C283",
+  "result": "部分支撐",
+  "missing": "出處是2008年報導，無法支撐「至今」沒有判決認定",
+  "source_says": "TT 2008：三名法國前財長援引國家機密，反對交出文件；檢方稱查不出受益人",
+  "fix": "截至 2008 年法國檢方仍查不出回扣受益人；法國前財長曾以國防機密拒交文件（「至今」需補新出處）",
+  "url": "https://www.taipeitimes.com/News/taiwan/archives/2008/10/03/2003424891"
+ },
+ {
+  "id": "laf.R284",
+  "result": "部分支撐",
+  "missing": "「無判決認定任何人涉案」所引出處沒寫",
+  "source_says": "聯合：尹案仍無法破案；公視300229只剩標題",
+  "fix": "尹案未破（「無判決認定涉案」需補出處）",
+  "url": "https://udn.com/news/story/6656/9661616 ; https://news.pts.org.tw/article/300229"
+ },
+ {
+  "id": "laf.R285",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "高檢署：89/8/1成立特調小組，90/7/5起訴；TT：6名前海軍官員無罪；聯合：扁說特調組辦不出來，尹案未破",
+  "fix": "",
+  "url": "https://www.tps.moj.gov.tw/16314/16462/16490/16494/225870 ; https://taipeitimes.com/News/taiwan/archives/2010/08/28/2003481498 ; https://udn.com/news/story/6656/9661616"
+ },
+ {
+  "id": "laf.R286",
+  "result": "部分支撐",
+  "missing": "將官無罪「確定」沒寫：高檢署只建議不上訴為宜，TT是一審無罪",
+  "source_says": "taiwantt：扁2005年指5名退役海軍軍官收回扣，刑事誹謗告訴北院、高院都認定不成立，已確定",
+  "fix": "將官刑事部分一審無罪，高檢署建議不上訴；陳被訴誹謗也不成立",
+  "url": "https://taiwantt.org.tw/taipeitimes/2010/01/20100114-05.htm ; https://www.tps.moj.gov.tw/16314/16462/16490/16494/225870"
+ },
+ {
+  "id": "oil.P287",
+  "result": "部分支撐",
+  "missing": "「兩次」交保、「未羈押」出處沒寫明",
+  "source_says": "鏡報：蔡加保300萬，累計2300萬；中央社：被控放寬標準，5月知異常、6/30才通報；三立：否認",
+  "fix": "蔡清松（中聯董事長）：被控放寬進料標準、未通報；否認；加保後累計交保 2,300 萬；審理中",
+  "url": "https://www.mirrormedia.mg/external/mirrordaily_77534 ; https://www.cna.com.tw/news/asoc/202608180151.aspx ; https://www.setn.com/news/1918761"
+ },
+ {
+  "id": "oil.P288",
+  "result": "部分支撐",
+  "missing": "「被控短報產量」：中央社寫的是中聯短報，沒列為余的個人罪嫌，且非本句所引",
+  "source_says": "三立：只認業務登載不實；遠見：7/17改裁羈押禁見；中央社：10/8以400萬交保、電子腳環8個月",
+  "fix": "余凌冲（中聯總經理）：被控參與放寬進料標準；只認一項偽造文書；7/17 起羈押禁見；10/8 交保、科技監控；審理中",
+  "url": "https://www.setn.com/news/1918761 ; https://www.gvm.com.tw/article/131760 ; https://www.cna.com.tw/news/asoc/202610080078.aspx"
+ },
+ {
+  "id": "oil.P289",
+  "result": "部分支撐",
+  "missing": "「10/8交保」不在所引出處（另見中央社1008）",
+  "source_says": "遠見：陳姓廠長先以100萬交保，7/23加保未押；中央社：8/18續押；三立：否認，稱羈押2個多月",
+  "fix": "補引中央社 202610080078 支撐 10/8 交保",
+  "url": "https://www.gvm.com.tw/article/131760 ; https://www.cna.com.tw/news/asoc/202608180311.aspx ; https://www.setn.com/news/1918761"
+ },
+ {
+  "id": "oil.P290",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "中央社：知悉後未停售、未回收通報；三立：否認；鏡報：加保300萬（累計1300萬）",
+  "fix": "",
+  "url": "https://www.cna.com.tw/news/asoc/202608180151.aspx ; https://www.setn.com/news/1918761 ; https://www.mirrormedia.mg/external/mirrordaily_77534"
+ },
+ {
+  "id": "oil.P291",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "中央社：同類指控；三立：否認，稱中聯說合格；鏡報：加保300萬（累計900萬）",
+  "fix": "",
+  "url": "https://www.cna.com.tw/news/asoc/202608180151.aspx ; https://www.setn.com/news/1918761 ; https://www.mirrormedia.mg/external/mirrordaily_77534"
+ },
+ {
+  "id": "oil.P292",
+  "result": "部分支撐",
+  "missing": "「10/8交保」不在所引出處",
+  "source_says": "中央社：沈怡君、蔡國樑羈押禁見；鏡報：劉偉龍加保300萬；三立：否認",
+  "fix": "補引中央社 202610080078 支撐前後任總經理 10/8 交保",
+  "url": "https://www.cna.com.tw/news/asoc/202608180151.aspx ; https://www.mirrormedia.mg/external/mirrordaily_77534"
+ },
+ {
+  "id": "oil.P293",
+  "result": "完全支撐",
+  "missing": "原自由時報連結打不開，改核行政院專案報告原文",
+  "source_says": "政院7/14立院報告：列6/30–7/13時序，稱中聯「惡意隱匿且虛報數量」",
+  "fix": "",
+  "url": "https://www.ey.gov.tw/File/1C997A76D74C07D1/34e91761-d87f-460c-b5e1-dbad863b051a?A=C"
+ },
+ {
+  "id": "oil.P294",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "中央社：被問是否由他拍板20%，石崇良答「是」",
+  "fix": "",
+  "url": "https://www.cna.com.tw/news/ahel/202608050120.aspx"
+ },
+ {
+  "id": "oil.P295",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "聯合：陳時中提到全面下架恐沒東西吃，陳菁徽據此質詢",
+  "fix": "",
+  "url": "https://udn.com/news/story/7266/9660306"
+ },
+ {
+  "id": "oil.P296",
+  "result": "部分支撐",
+  "missing": "姜至剛「主持」與「做成結論」出處沒寫",
+  "source_says": "中央社：只寫「主席」，沒點名；許輔提出第二層自主確認的建議；姜稱中聯代表全程在場",
+  "fix": "姜至剛（食藥署長）：說明 7/4 專家會議過程（主持人身分需補出處）",
+  "url": "https://www.cna.com.tw/news/ahel/202608050334.aspx"
+ },
+ {
+  "id": "oil.P297",
+  "result": "完全支撐",
+  "missing": "原鏡報網址因權限被擋，改核中央社",
+  "source_says": "中央社：台中市府8/3依食安法裁處中聯、福懋各300萬（未即時通報）；聯合標題稱盧秀燕宣布重罰",
+  "fix": "",
+  "url": "https://cna.com.tw/news/aloc/202608030301.aspx"
+ },
+ {
+  "id": "oil.P298",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "聯合：黃國昌批起訴15人全是業者，對官員瀆職隻字未提",
+  "fix": "",
+  "url": "https://udn.com/news/story/6656/9699363"
+ },
+ {
+  "id": "oil.P299",
+  "result": "部分支撐",
+  "missing": "「國民黨」黨籍出處沒寫",
+  "source_says": "聯合：陳菁徽質詢中聯列席專家會議、20%門檻怎麼訂",
+  "fix": "補黨籍出處，或改為「立委」",
+  "url": "https://udn.com/news/story/7266/9660306"
+ },
+ {
+  "id": "oil.C300",
+  "result": "部分支撐",
+  "missing": "「熱損粒標準是公司內規、不是政府法規」出處沒寫；食藥署稿寫中聯「自主檢驗」檢出，南僑最早發現見政院報告",
+  "source_says": "食藥署：8.1 vs 限量2.0 μg/kg；中央社：0.5%放寬到5%，7批8478公噸；政院報告：南僑5/13自主檢驗發現",
+  "fix": "刪「公司內規」或補出處；寫「南僑 5/13 自主檢驗最早發現（政院報告），中聯 6/30 才通報」",
+  "url": "https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t634379 ; https://www.cna.com.tw/news/asoc/202608180151.aspx ; https://www.ey.gov.tw/File/1C997A76D74C07D1/34e91761-d87f-460c-b5e1-dbad863b051a?A=C"
+ },
+ {
+  "id": "oil.C301",
+  "result": "部分支撐",
+  "missing": "7/9全面下架、4年抽驗275件不在所引出處；「都沒攔下」是推論",
+  "source_says": "食藥署7/1：通報隔天公布15品項；衛福部7/3：三道把關、第二層不予全面下架；食力：7/7取消20%門檻",
+  "fix": "補引食藥署 7/9 稿與聯合 9651633（275 件）",
+  "url": "https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t634379 ; https://mohw.gov.tw/cp-7401-87084-1.html ; https://today.line.me/tw/v3/article/MLVlxyQ"
+ },
+ {
+  "id": "oil.C302",
+  "result": "部分支撐",
+  "missing": "求刑最重7年（匯流網址被擋，中央社沒寫年數）、10/8交保、在野批評，都不在可讀出處",
+  "source_says": "中央社：起訴15人4公司，聲請沒收8.87億；三立：10/7準備程序，余只認業務登載不實，其餘否認",
+  "fix": "求刑年數補可讀出處；10/8 交保補引中央社 1008；在野批評補引聯合 9699363",
+  "url": "https://www.cna.com.tw/news/asoc/202608180151.aspx ; https://www.setn.com/news/1918761"
+ },
+ {
+  "id": "oil.R303",
+  "result": "部分支撐",
+  "missing": "7/7取消門檻、石崇良承認拍板20%不在所引出處",
+  "source_says": "政院報告：6/30通報、7/1查核停產、7/9全面下架；衛福部7/3：第二層不予全面下架",
+  "fix": "補引食力（7/7取消門檻）與中央社 202608050120（石崇良拍板）",
+  "url": "https://www.ey.gov.tw/File/1C997A76D74C07D1/34e91761-d87f-460c-b5e1-dbad863b051a?A=C ; https://mohw.gov.tw/cp-7401-87084-1.html"
+ },
+ {
+  "id": "oil.R304",
+  "result": "部分支撐",
+  "missing": "「7人中4人支持20%」出處沒有；另一篇只說7名專家、其他專家有不同意見",
+  "source_says": "衛福部7/3：不全面下架；食力：7/7取消門檻；食藥署：7/9起4–6月產品全面下架",
+  "fix": "4 天後取消門檻，6 天後全面下架；專家會議 7 名專家中有人支持以 20% 為準，也有專家持不同意見",
+  "url": "https://mohw.gov.tw/cp-7401-87084-1.html ; https://today.line.me/tw/v3/article/MLVlxyQ ; https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t634464"
+ },
+ {
+  "id": "oil.R305",
+  "result": "部分支撐",
+  "missing": "「中聯危害分析沒列苯駢芘」「台糖驗出拒收、法律沒要求通報」所引出處沒寫（食力6851187140、中央社0803可佐）",
+  "source_says": "聯合：2022–2025抽驗275件全合格；政院報告：南僑5/13自主檢驗發現",
+  "fix": "補引食力（危害分析未列苯駢芘）與中央社 202608030301（台糖檢出拒收）",
+  "url": "https://udn.com/news/story/124940/9651633 ; https://www.ey.gov.tw/File/1C997A76D74C07D1/34e91761-d87f-460c-b5e1-dbad863b051a?A=C"
+ },
+ {
+  "id": "oil.R306",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "中央社：中聯代表沒離席，石稱後段應要求離席較理想；與會專家稱中聯中間段才應需要入席",
+  "fix": "",
+  "url": "https://www.cna.com.tw/news/ahel/202608050334.aspx ; https://www.cna.com.tw/news/ahel/202608060259.aspx"
+ },
+ {
+  "id": "oil.R307",
+  "result": "說過頭",
+  "missing": "17.422公噸只是18品項中已統計的6項，拿來對比1,300公噸會誇大落差；所引食藥署7/9稿另有累計數",
+  "source_says": "衛福部7/3：6品項17.422公噸；食藥署7/9：累計52.422公噸；政院報告：7/13累計回收1,641.4公噸",
+  "fix": "7/3 已統計 6 品項回收 17.422 公噸，7/9 累計 52.422 公噸，政院報告稱 7/13 累計 1,641.4 公噸；同批出貨約 1,300 公噸；最終回收量未見官方總結",
+  "url": "https://mohw.gov.tw/cp-7401-87084-1.html ; https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t634464 ; https://www.ey.gov.tw/File/1C997A76D74C07D1/34e91761-d87f-460c-b5e1-dbad863b051a?A=C"
+ },
+ {
+  "id": "oil.R308",
+  "result": "部分支撐",
+  "missing": "4月群組對話出自鏡週刊報導，北檢說不是檢方提供；「起算點不同」是作者分析",
+  "source_says": "中央社：檢方指5月已知異常、6/30才通報；三立：全體被告主張沒有延遲；聯合：引鏡週刊4月群組對話",
+  "fix": "檢方指 5 月已知異常、6/30 才通報；媒體報導 4 月員工群組已反映異常（北檢稱非其提供）；是否延遲由法院認定",
+  "url": "https://www.cna.com.tw/news/asoc/202608180151.aspx ; https://www.setn.com/news/1918761 ; https://udn.com/news/story/7314/9669449"
+ },
+ {
+  "id": "oil.R309",
+  "result": "部分支撐",
+  "missing": "「含申報不實300萬」：政院頁面已移除；鏡報被擋；中央社0803寫的是未通報300萬；沒收3.73億、8.87億不在所引出處",
+  "source_says": "食力：中聯1.652億為史上最高（已吸收台中市原擬300萬）；泰山600萬，福壽、福懋、南僑各300萬",
+  "fix": "中聯罰鍰 1.652 億，另遭台中市以未通報罰 300 萬（中央社 0803）；與檢方聲請沒收比較請補引中央社 0151",
+  "url": "https://today.line.me/tw/v3/article/MLVlxyQ ; https://cna.com.tw/news/aloc/202608030301.aspx"
+ },
+ {
+  "id": "oil.R310",
+  "result": "部分支撐",
+  "missing": "「立院審議未見完成」：商周網址被擋，無法核",
+  "source_says": "三立：國民黨版罰鍰上限由2億提高到10億；食力：食藥署7/27第三方調查指問題在原料、製程、危害分析",
+  "fix": "補可讀出處支撐審議進度",
+  "url": "https://www.setn.com/news/1877153 ; https://www.foodnext.net/issue/paper/6851187140"
+ },
+ {
+  "id": "oil.R311",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "聯合：黃國昌只指出檢方未起訴官員、質疑動機，沒列具體事證；中央社：起訴對象是業者",
+  "fix": "",
+  "url": "https://udn.com/news/story/6656/9699363 ; https://www.cna.com.tw/news/asoc/202608180151.aspx"
+ },
+ {
+  "id": "pol_ai10.P312",
+  "result": "部分支撐",
+  "missing": "報導沒寫葉俊顯說明「預算受阻」，只說按年度編列",
+  "source_says": "工商：葉俊顯說方案按年度編列預算；報導提到立院尚未審完約110億",
+  "fix": "葉俊顯（國發會主委）：說明方案按年度編列預算",
+  "url": "https://www.ctee.com.tw/news/20260430700980-430102"
+ },
+ {
+  "id": "pol_ai10.C313",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "聯合：8/14立院表決2026總預算，新興計畫須預算通過才能推動；工商：1/28核定，立院尚未審完約110億",
+  "fix": "",
+  "url": "https://udn.com/news/story/124984/9690426 ; https://www.ctee.com.tw/news/20260430700980-430102"
+ },
+ {
+  "id": "pol_ai10.C314",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "工商：國發會、經濟部、數發部、國科會等部會",
+  "fix": "",
+  "url": "https://www.ctee.com.tw/news/20260430700980-430102"
+ },
+ {
+  "id": "pol_ai10.C315",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "經濟日報：主權AI及算力120億、機器人24億、量子20億、矽光子8億、全民智慧生活圈104億",
+  "fix": "",
+  "url": "https://money.udn.com/money/story/7307/9766743"
+ },
+ {
+  "id": "pol_ai10.R316",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "鉅亨：102億AI新興計畫因總預算未過受阻，沒量化影響；聯合：新興計畫須預算通過才能推動",
+  "fix": "",
+  "url": "https://news.cnyes.com/news/id/6287512 ; https://udn.com/news/story/124984/9690426"
+ },
+ {
+  "id": "pol_ai_law.P317",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "今周刊：三讀版國科會為中央主管機關，負責戰略委員會幕僚",
+  "fix": "",
+  "url": "https://www.businesstoday.com.tw/article/category/183027/post/202512260026/"
+ },
+ {
+  "id": "pol_ai_law.P318",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "經濟日報：數發部推動AI風險分類框架、訂管理規範",
+  "fix": "",
+  "url": "https://money.udn.com/money/story/7307/9224787"
+ },
+ {
+  "id": "pol_ai_law.C319",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "總統府：115/1/14公布，第20條自公布日施行，第18條限二年內檢討法規；經濟日報：數發部推動風險分類框架",
+  "fix": "",
+  "url": "https://www.president.gov.tw/File/Doc/80165b6d-cb49-4b49-952f-56e1e6abe51b ; https://money.udn.com/money/story/7307/9224787"
+ },
+ {
+  "id": "pol_ai_law.C320",
+  "result": "部分支撐",
+  "missing": "「協商無共識」沒寫明",
+  "source_says": "今周刊：國科會2024起草，2025改由數發部推動，政院8/28通過；中央社：藍白聯手表決修正動議，定國科會為主管機關",
+  "fix": "……立法院多次協商後，藍白表決通過修正動議，把主管機關定為國科會",
+  "url": "https://www.businesstoday.com.tw/article/category/183027/post/202512260026/ ; https://www.cna.com.tw/news/aipl/202512230036.aspx"
+ },
+ {
+  "id": "pol_ai_law.C321",
+  "result": "部分支撐",
+  "missing": "風險分類框架「v1.0於2026/7/7發布」出處沒寫",
+  "source_says": "法規資料庫：第2、5、6、16條內容與句子相符；總統府全文：第4條七項原則",
+  "fix": "刪 v1.0 發布日，或補數發部公告出處",
+  "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0160093 ; https://www.president.gov.tw/File/Doc/80165b6d-cb49-4b49-952f-56e1e6abe51b"
+ },
+ {
+  "id": "pol_ai_law.R322",
+  "result": "完全支撐",
+  "missing": "iThome打不開，改以全文核對",
+  "source_says": "法規資料庫／總統府全文：1–20條沒有罰則，多以「政府應」為主詞",
+  "fix": "",
+  "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0160093 ; https://www.president.gov.tw/File/Doc/80165b6d-cb49-4b49-952f-56e1e6abe51b"
+ },
+ {
+  "id": "pol_av.P323",
+  "result": "無法開啟",
+  "missing": "Battway被擋；改查NOWNEWS 11/4，未記載陳世凱在立院發言",
+  "source_says": "NOWNEWS 11/4：交通部專委趙晉緯稱「考卷都出好了」，特斯拉準備測試計畫",
+  "fix": "",
+  "url": "https://www.battway.com.tw/website/info_technology_detailed/507/tesla-fsd-taiwan-review-status-1109 ; https://www.nownews.com/news/6888964"
+ },
+ {
+  "id": "pol_av.P324",
+  "result": "完全支撐",
+  "missing": "「常任文官」出處沒寫（屬職稱推定）",
+  "source_says": "聯合：胡廸琦強調法規絕不會是縣市政府出沙盒的阻礙",
+  "fix": "",
+  "url": "https://udn.com/news/story/7266/9581898"
+ },
+ {
+  "id": "pol_av.P325",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "聯合：黃健豪草擬自駕車發展基本法，子法日出條款2028；沒提到付委",
+  "fix": "",
+  "url": "https://udn.com/news/story/6656/9593544"
+ },
+ {
+  "id": "pol_av.P326",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "聯合：賴士葆將提AI自動駕駛公共運輸條例草案，下週推動連署",
+  "fix": "",
+  "url": "https://udn.com/news/story/6656/9898787"
+ },
+ {
+  "id": "pol_av.P327",
+  "result": "部分支撐",
+  "missing": "「公布審查進度」：Techritual被擋，無法核",
+  "source_says": "U-CAR：葛如鈞與交通部、車安中心共同舉辦FSD審驗流程討論會",
+  "fix": "葛如鈞（立委）：與交通部共同舉辦 FSD 審驗討論會（審查進度需補可讀出處）",
+  "url": "https://news.u-car.com.tw/news/article/88898"
+ },
+ {
+  "id": "pol_av.P328",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "聯合專訪：2026年動物園試行，2027上半年北士科沙盒，2027下半年公車專用道，都是規劃",
+  "fix": "",
+  "url": "https://udn.com/news/story/6656/9579959"
+ },
+ {
+  "id": "pol_av.P329",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "聯合：鍾佳濱稱無人載具條例定義完整，要求納入創新實證機制、擴大適用",
+  "fix": "",
+  "url": "https://udn.com/news/story/6656/9715685"
+ },
+ {
+  "id": "pol_av.P330",
+  "result": "說過頭",
+  "missing": "出處沒有沈伯洋批北市「沒先規劃變電所」",
+  "source_says": "公視：沈伯洋說「當時我們不但幫忙提出變電所……還提了旁邊的公車總站」",
+  "fix": "沈伯洋（台北市長參選人）：稱其團隊曾提出變電所與公車總站配套建議",
+  "url": "https://news.pts.org.tw/article/814192"
+ },
+ {
+  "id": "pol_av.C331",
+  "result": "部分支撐",
+  "missing": "「交通部可發試驗車牌」：iThome打不開（聯合9581898可佐）；「L3以上、肇責、保險沒有專法」出處沒直接說",
+  "source_says": "數位時代：實驗原則1年，展延總計不得超過4年；聯合：國內只開放L2，L3–L5限定場域，肇責保險擬交子法",
+  "fix": "……L3 以上只能在限定場域測試；草擬中的專法擬將肇責、保險交由子法訂定",
+  "url": "https://www.bnext.com.tw/article/55233/taiwan-autonomous-autonomous-cars-experiment- ; https://udn.com/news/story/6656/9593544"
+ },
+ {
+  "id": "pol_av.C332",
+  "result": "完全支撐",
+  "missing": "「兩種說法都有部分事實」是作者評語",
+  "source_says": "聯合：交通部稱技術與環境未達出沙盒條件、19案沒有業者申請；北市議員曾獻瑩稱卡在中央缺乏商轉法源",
+  "fix": "",
+  "url": "https://udn.com/news/story/7266/9581898 ; https://udn.com/news/story/6656/9898044"
+ },
+ {
+  "id": "pol_av.C333",
+  "result": "部分支撐",
+  "missing": "「2026/11底過技術審查、待核定」：Techritual被擋，無法核",
+  "source_says": "U-CAR：交通部認定FSD屬L2免修法，依2025新技術審驗作業規定",
+  "fix": "前半句保留；審查進度需補可讀出處",
+  "url": "https://news.u-car.com.tw/news/article/88898"
+ },
+ {
+  "id": "pol_av.R334",
+  "result": "部分支撐",
+  "missing": "「L3以上、肇責與保險沒有專法」出處沒直接說（公視2024只稱交通部研議自駕處罰條例草案）",
+  "source_says": "聯合：實驗掛試測車牌，出沙盒換正式車牌；業者要求肇責歸屬明確",
+  "fix": "……；交通部 2024 年稱研議自駕處罰條例草案，公車業者要求先釐清肇責",
+  "url": "https://udn.com/news/story/7266/9581898 ; https://udn.com/news/story/6656/9593544 ; https://news.pts.org.tw/article/695871"
+ },
+ {
+  "id": "pol_av.R335",
+  "result": "完全支撐",
+  "missing": "「機車混流」出處講的是FSD審查，不是沙盒",
+  "source_says": "聯合：19案沒有業者申請出沙盒；NOWNEWS：機車多、大小車混流須道路測試確認",
+  "fix": "",
+  "url": "https://udn.com/news/story/7266/9581898 ; https://tw.news.yahoo.com/%E5%8F%B0%E7%81%A3%E7%89%B9%E6%96%AF%E6%8B%89fsd%E5%8A%9F%E8%83%BD%E6%8B%9A%E9%96%8B%E6%94%BE-%E5%89%96%E6%9E%903%E5%9B%B0%E5%A2%83-000516846.html"
+ },
+ {
+  "id": "pol_av.R336",
+  "result": "部分支撐",
+  "missing": "「指引無法律拘束力」出處沒提",
+  "source_says": "ETtoday：2025/3/14公布，交通部自稱全世界首個完整安全指引；核准22案沙盒",
+  "fix": "未找到獨立比較（指引法律效力需補出處）",
+  "url": "https://www.ettoday.net/news/20250314/2925400.htm"
+ },
+ {
+  "id": "pol_av.R337",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "聯合：曾獻瑩稱缺商轉法源；黃健豪草擬專法；交通部稱19案沒有業者申請出沙盒（2026/6）",
+  "fix": "",
+  "url": "https://udn.com/news/story/6656/9898044 ; https://udn.com/news/story/6656/9593544 ; https://udn.com/news/story/7266/9581898"
+ },
+ {
+  "id": "pol_av.R338",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "聯合：邸聖德引「審計部2023年點出……交通部卻延宕至今」；ETtoday：交通部2025/3/14發布指引",
+  "fix": "",
+  "url": "https://udn.com/news/story/6656/9898044 ; https://www.ettoday.net/news/20250314/2925400.htm"
+ },
+ {
+  "id": "pol_av.R339",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "U-CAR：Tesla稱FSD是須駕駛主動監督的L2，駕駛人是責任主體",
+  "fix": "",
+  "url": "https://news.u-car.com.tw/news/article/88926 ; https://news.u-car.com.tw/news/article/88898"
+ },
+ {
+  "id": "pol_av.R340",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "NOWNEWS：7倍出自特斯拉安全報告（全球600萬駕駛），沒有台灣資料；審查重點須經道路測試",
+  "fix": "",
+  "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%81%A3%E7%89%B9%E6%96%AF%E6%8B%89fsd%E5%8A%9F%E8%83%BD%E6%8B%9A%E9%96%8B%E6%94%BE-%E5%89%96%E6%9E%903%E5%9B%B0%E5%A2%83-000516846.html"
+ },
+ {
+  "id": "pol_av.R341",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "TVBS：台中自駕巴士從L3+邁向L4，L4限定場域；聯合：國內只開放L2",
+  "fix": "",
+  "url": "https://news.tvbs.com.tw/tech/4024944 ; https://udn.com/news/story/6656/9593544"
+ },
+ {
+  "id": "pol_budget.P342",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "Yahoo：卓5日在臉書說第11次不副署針對普發2萬條例",
+  "fix": "",
+  "url": "https://tw.news.yahoo.com/%E6%99%AE%E7%99%BC2%E8%90%AC%E5%8D%93%E6%A6%AE%E6%B3%B0%E4%B8%8D%E5%89%AF%E7%BD%B2-%E6%9C%80%E6%96%B0%E7%B6%B2%E8%B7%AF%E6%8A%95%E7%A5%A8%E7%B5%90%E6%9E%9C%E8%B6%85%E9%A9%9A%E4%BA%BA-115125526.html"
+ },
+ {
+  "id": "pol_budget.P343",
+  "result": "部分支撐",
+  "missing": "「多次」召集協商：本文只提到4/15一次",
+  "source_says": "聯合：韓國瑜4/15召集朝野協商，達成4/21報告後付委的共識",
+  "fix": "韓國瑜（立法院長）：召集朝野協商（4/15）",
+  "url": "https://udn.com/news/story/6656/9449587"
+ },
+ {
+  "id": "pol_budget.P344",
+  "result": "部分支撐",
+  "missing": "「主導刪減」出處沒寫",
+  "source_says": "公視：國民黨團總召傅崐萁稱刪台電撥補1000億是反對錯誤能源政策；114年度共刪2075億",
+  "fix": "傅崐萁（國民黨團總召）：為刪除台電撥補辯護",
+  "url": "https://news.pts.org.tw/article/734837"
+ },
+ {
+  "id": "pol_budget.P345",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "信傳媒：民眾黨團提114年度減列2061億餘、凍結974億餘",
+  "fix": "",
+  "url": "https://today.line.me/tw/v3/article/9mWwQqr"
+ },
+ {
+  "id": "pol_budget.C346",
+  "result": "部分支撐",
+  "missing": "「1/5前三讀才能年前發1萬」公視821628沒有（該文是8/10協商報導）；東森被擋，所引出處無法核不副署",
+  "source_says": "Yahoo：116年度總預算10/27付委",
+  "fix": "補可讀出處支撐 1/5 期限；不副署補引 Yahoo（第 11 次不副署）",
+  "url": "https://tw.news.yahoo.com/116%E5%B9%B4%E5%BA%A6%E7%B8%BD%E9%A0%90%E7%AE%97%E6%88%90%E5%8A%9F%E4%BB%98%E5%A7%94-%E9%9F%93%E5%9C%8B%E7%91%9C%E8%A3%81%E7%A4%BA%E5%8D%B3%E6%97%A5%E8%B5%B7%E5%88%86%E9%80%81%E5%90%84%E5%A7%94%E5%93%A1%E6%9C%83%E5%AF%A9%E6%9F%A5-123229177.html ; https://news.pts.org.tw/article/821628"
+ },
+ {
+  "id": "pol_budget.C347",
+  "result": "部分支撐",
+  "missing": "115年度通案刪減比例：新聞稿網被擋，無法核（句中已自註）",
+  "source_says": "公視：114年度撥補台電1000億全刪，數發部刪35.82億",
+  "fix": "維持自註；115 年度部分補官方出處",
+  "url": "https://news.pts.org.tw/article/734795"
+ },
+ {
+  "id": "pol_budget.C348",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "旺得富：未編軍人待遇、警消所得替代率，國民黨稱違反憲法精神；中央社：政院稱公平性與違憲疑慮，已聲請釋憲",
+  "fix": "",
+  "url": "https://wantrich.chinatimes.com/news/20250822900219-420501 ; https://www.cna.com.tw/news/aloc/202510160294.aspx"
+ },
+ {
+  "id": "pol_budget.C349",
+  "result": "部分支撐",
+  "missing": "「到8月前」不在所引出處；2992億含預備金170億，不全是新興與增加項目",
+  "source_says": "世界日報：刪480億、1.689%；公視：未審不得動支2992億（新興1017、增加1805、預備金170）",
+  "fix": "……延宕使 2,992 億（含新興、增加項目與預備金）在總預算通過前不能動支",
+  "url": "https://www.worldjournal.com/wj/story/121218/9693183 ; https://news.pts.org.tw/article/787349"
+ },
+ {
+  "id": "pol_budget.R350",
+  "result": "部分支撐",
+  "missing": "聯合9919589頁面沒有許宇甄或「92%」，說法出處無法核",
+  "source_says": "Yahoo：八卦放大鏡YouTube網路投票，3.1萬人參與，93%支持，非抽樣",
+  "fix": "補可讀出處支撐「92%」說法本身",
+  "url": "https://tw.news.yahoo.com/%E6%99%AE%E7%99%BC2%E8%90%AC%E5%8D%93%E6%A6%AE%E6%B3%B0%E4%B8%8D%E5%89%AF%E7%BD%B2-%E6%9C%80%E6%96%B0%E7%B6%B2%E8%B7%AF%E6%8A%95%E7%A5%A8%E7%B5%90%E6%9E%9C%E8%B6%85%E9%A9%9A%E4%BA%BA-115125526.html ; https://udn.com/news/story/7238/9919589"
+ },
+ {
+  "id": "pol_budget.R351",
+  "result": "部分支撐",
+  "missing": "「沒有大法官判決」所引出處都沒涉及；中央社沒提憲法第70條",
+  "source_says": "聯合：政院稱條例要求增支約4714億，涉違憲法第70條；中央社：需4700億、歲計賸餘857億",
+  "fix": "行政院主張條例違反憲法第 70 條（不得增加支出）；是否成立未見大法官解釋（需補出處）",
+  "url": "https://udn.com/news/story/6656/9892001 ; https://www.cna.com.tw/news/aipl/202612040034.aspx"
+ },
+ {
+  "id": "pol_budget.R352",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "新頭殼：鄭麗文稱因賴不尊重立院；中央社：民眾黨10/7提復議、政院暫緩編列；聯合：卡關到4/21付委",
+  "fix": "",
+  "url": "https://newtalk.tw/news/view/2026-01-05/1013287 ; https://www.cna.com.tw/news/aloc/202510160294.aspx ; https://udn.com/news/story/6656/9449587"
+ },
+ {
+  "id": "pol_budget.R353",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "新頭殼：吳崢稱藍白政治操作；旺得富／中央社：政院沒編已三讀的軍人待遇、警消所得替代率",
+  "fix": "",
+  "url": "https://newtalk.tw/news/view/2026-01-05/1013287 ; https://wantrich.chinatimes.com/news/20250822900219-420501 ; https://www.cna.com.tw/news/aloc/202510160294.aspx"
+ },
+ {
+  "id": "pol_defense.P354",
+  "result": "部分支撐",
+  "missing": "出處只寫「行政院版1.25兆」，沒寫賴清德提出",
+  "source_says": "公視：行政院版1.25兆遭刪約4700億；院版在立院10度被擋",
+  "fix": "賴清德（總統）：政府（行政院）提出 1.25 兆特別預算",
+  "url": "https://news.pts.org.tw/article/807508"
+ },
+ {
+  "id": "pol_defense.P355",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "經濟日報：傅稱國民黨團全力支持台美軍購，讓血汗錢用在刀口",
+  "fix": "",
+  "url": "https://money.udn.com/money/story/7307/9490716"
+ },
+ {
+  "id": "pol_defense.P356",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "中央社：顧立雄說明特別預算理由；延遲軍購3項，已成立專案辦公室",
+  "fix": "",
+  "url": "https://www.cna.com.tw/news/aipl/202612010235.aspx"
+ },
+ {
+  "id": "pol_defense.P357",
+  "result": "部分支撐",
+  "missing": "「266案」：大紀元被擋，無法核（句中已自註）",
+  "source_says": "聯合：媒體報導馬文君提案超過7成",
+  "fix": "維持自註",
+  "url": "https://udn.com/news/story/6656/9917373"
+ },
+ {
+  "id": "pol_defense.C358",
+  "result": "部分支撐",
+  "missing": "「2027國防預算審查中」所引大紀元被擋（聯合9917373可佐）；2949億、88億只見相關議題欄",
+  "source_says": "公視：第一批已有發價書上限3000億，第二批4800億待美方同意；首批2949億，今年度88億5/29三讀",
+  "fix": "改引聯合 9917373 支撐審查中",
+  "url": "https://news.pts.org.tw/article/807444"
+ },
+ {
+  "id": "pol_defense.C359",
+  "result": "部分支撐",
+  "missing": "「賴清德提出」出處沒寫",
+  "source_says": "公視：藍白黨團共同提出7800億再修正動議，59比51通過；院版1.25兆",
+  "fix": "行政院送 1.25 兆版本；國民黨與民眾黨黨團共同提出 7,800 億再修正動議並通過",
+  "url": "https://news.pts.org.tw/article/807508 ; https://news.pts.org.tw/article/807444"
+ },
+ {
+  "id": "pol_defense.C360",
+  "result": "完全支撐",
+  "missing": "「國內」二字出處沒寫；自由時報沒另開，施行期以經濟日報核對",
+  "source_says": "經濟日報：限列對美軍購、不得流用、一年一期、經立院同意，施行到2033/12/31；公視：刪約4700億，排除商購與委製",
+  "fix": "",
+  "url": "https://money.udn.com/money/story/7307/9490716 ; https://news.pts.org.tw/article/807508"
+ },
+ {
+  "id": "pol_defense.C361",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "公視：9495億占GDP 3.32%，仿北約，含退除役給付1064億與海巡295億；中時：預算中心以最新GDP估降為2.92%",
+  "fix": "",
+  "url": "https://news.pts.org.tw/article/766796 ; https://tfc-taiwan.org.tw/taiwan-defense-budget-gdp3-meaning-and-challenges/ ; https://www.chinatimes.com/newspapers/20260524000341-260121"
+ },
+ {
+  "id": "pol_defense.R362",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "公視：北約口徑3.32%；中時：預算中心估2.92%（分母變大）",
+  "fix": "",
+  "url": "https://news.pts.org.tw/article/766796 ; https://www.chinatimes.com/newspapers/20260524000341-260121"
+ },
+ {
+  "id": "pol_defense.R363",
+  "result": "部分支撐",
+  "missing": "「年度國防總預算9,495億」不在所引出處",
+  "source_says": "公視：特別條例比院版1.25兆刪約4700億",
+  "fix": "補引公視 766796 支撐 9,495 億",
+  "url": "https://news.pts.org.tw/article/807508"
+ },
+ {
+  "id": "pol_defense.R364",
+  "result": "完全支撐",
+  "missing": "1.8%來源網站已成待售網域，沒有內容可核",
+  "source_says": "公視3.32%；中時2.92%",
+  "fix": "",
+  "url": "https://news.pts.org.tw/article/766796 ; https://www.chinatimes.com/newspapers/20260524000341-260121"
+ },
+ {
+  "id": "pol_moda.P365",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "中央社：黃彥男說砍經費像向詐騙集團投降，影響資安",
+  "fix": "",
+  "url": "https://www.cna.com.tw/news/aipl/202501210298.aspx"
+ },
+ {
+  "id": "pol_moda.P366",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "聯合：林宜敬說管理上「也的確認為有疏失」",
+  "fix": "",
+  "url": "https://udn.com/news/story/6656/9595408"
+ },
+ {
+  "id": "pol_moda.C367",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "自由：上線兩個多月下載92,392次，最具體用途是超商取貨身分驗證；預算中心：下載量成長有限、場景待擴充",
+  "fix": "",
+  "url": "https://ec.ltn.com.tw/article/breakingnews/5358456 ; https://www.ly.gov.tw/Pages/List.aspx?nodeid=56820"
+ },
+ {
+  "id": "pol_moda.C368",
+  "result": "部分支撐",
+  "missing": "「數位國際司」出處沒寫",
+  "source_says": "公視：數發部推動，主系統由中華電信得標",
+  "fix": "推動者：數發部，主系統由中華電信得標",
+  "url": "https://news.pts.org.tw/article/719049"
+ },
+ {
+  "id": "pol_moda.C369",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "中央社：86.59億刪35.82億；Yahoo：數發部稱皮夾預算遭凍結50%；主計總處：數發部主管凍結26件、10.6億",
+  "fix": "",
+  "url": "https://www.cna.com.tw/news/aipl/202501210298.aspx ; https://www.ey.gov.tw/File/19AEFD681A6C543C?A=C"
+ },
+ {
+  "id": "pol_moda.C370",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "聯合：資安院人員透過內部漏洞違規存取機敏資料；部長認有疏失；院長林盈達請辭",
+  "fix": "",
+  "url": "https://udn.com/news/story/6656/9595408"
+ },
+ {
+  "id": "pol_moda.R371",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "中央社：刪35.82億；黃稱影響盤點中，沒量化",
+  "fix": "",
+  "url": "https://www.cna.com.tw/news/aipl/202501210298.aspx"
+ },
+ {
+  "id": "pol_moda.R372",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "懶人包網站：「原編列33億→1元」；中央社：實刪35.82億",
+  "fix": "",
+  "url": "https://neww.tw/budget-delete/ ; https://www.cna.com.tw/news/aipl/202501210298.aspx"
+ },
+ {
+  "id": "pol_nsl.P373",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "政院：總統114/3/13主持國安高層會議，提出17項因應策略",
+  "fix": "",
+  "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/d5ee8b0f-6b1a-4e28-8fe3-6f14b3d09d4e"
+ },
+ {
+  "id": "pol_nsl.P374",
+  "result": "無法開啟",
+  "missing": "TVBS英文版被封鎖；替代的公視733310沒有梁文傑說法",
+  "source_says": "公視：國安局統計共諜起訴人數上升（不涉梁文傑）",
+  "fix": "",
+  "url": "https://news.tvbs.com.tw/english/3093621"
+ },
+ {
+  "id": "pol_nsl.P375",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "聯合：高金素梅批「太擴權」；中央社：高檢署11/6依國安法、貪污收賄罪嫌起訴，求刑14年（檢方指控）",
+  "fix": "",
+  "url": "https://udn.com/news/story/6656/9474636 ; https://www.cna.com.tw/news/asoc/202611060052.aspx"
+ },
+ {
+  "id": "pol_nsl.P376",
+  "result": "完全支撐",
+  "missing": "自由時報打不開，改核Yahoo（國安五法卡關文）",
+  "source_says": "Yahoo：翁曉玲在軍刑法初審認為刑度過高，主張降到5年以下、可易科罰金",
+  "fix": "",
+  "url": "https://tw.news.yahoo.com/%E5%9C%8B%E5%AE%89%E4%BA%94%E6%B3%95%E5%8D%A1%E9%97%9C%E8%BF%911%E5%B9%B4-%E5%85%B1%E8%AB%9C%E6%A1%88%E6%8E%80%E4%BF%AE%E6%B3%95%E5%A3%93%E5%8A%9B-040600987.html"
+ },
+ {
+  "id": "pol_nsl.C377",
+  "result": "完全支撐",
+  "missing": "「截至今日未查到三讀」是作者檢索結果",
+  "source_says": "聯合：4/30內政委員會初審，鼓吹戰爭條文無共識、保留協商；11/24民進黨王定宇等16人提國安雙法",
+  "fix": "",
+  "url": "https://udn.com/news/story/6656/9474636 ; https://udn.com/news/story/6656/9898601"
+ },
+ {
+  "id": "pol_nsl.C378",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "政院12/18：總統3/13提出17項策略，據此修法；政院12/26：兩岸條例由陸委會、社維法由內政部擬具",
+  "fix": "",
+  "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/d5ee8b0f-6b1a-4e28-8fe3-6f14b3d09d4e ; https://www.ey.gov.tw/Page/9277F759E41CCD91//a2b2b045-c4cd-4113-bdc0-d7c2af63d391"
+ },
+ {
+  "id": "pol_nsl.C379",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "政院：10職等以下須機關許可、立委及涉密人員須聯審會許可、民選公職揭露；聯合：組織罪、中間人、罰100萬、停止解析、對敵效忠1–7年",
+  "fix": "",
+  "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//a2b2b045-c4cd-4113-bdc0-d7c2af63d391 ; https://udn.com/news/story/6656/9211570"
+ },
+ {
+  "id": "pol_nsl.C380",
+  "result": "完全支撐",
+  "missing": "「學者有不同評價」只見一位批評的學者",
+  "source_says": "聯合：王鴻薇、廖先翔、高金素梅批擴權、寒蟬效應；中時：柳金財副教授批針對性、寒蟬效應",
+  "fix": "",
+  "url": "https://udn.com/news/story/6656/9474636 ; https://www.chinatimes.com/opinion/20260104002470-262110"
+ },
+ {
+  "id": "pol_nsl.R381",
+  "result": "部分支撐",
+  "missing": "TVBS被封鎖；「修法是否有效需施行後評估」是作者判斷",
+  "source_says": "替代公視：國安局統計共諜起訴2021年16人、2022年10人、2023年48人、2024年64人",
+  "fix": "改引公視 733310 支撐起訴人數上升",
+  "url": "https://news.pts.org.tw/article/733310"
+ },
+ {
+  "id": "pol_nsl.R382",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "聯合：第4條罰10–100萬，第4-1條內政部可停止解析平台",
+  "fix": "",
+  "url": "https://udn.com/news/story/6656/9474636 ; https://udn.com/news/story/6656/9211570"
+ },
+ {
+  "id": "pol_nuclear.P383",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "工商：黃士修是公投代表，稱「接下來就是以核養綠的時代」",
+  "fix": "",
+  "url": "https://www.ctee.com.tw/news/20261129700079-439901"
+ },
+ {
+  "id": "pol_nuclear.P384",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "Yahoo：龔明鑫在立院證實20%目標延到2029",
+  "fix": "",
+  "url": "https://tw.news.yahoo.com/%E7%B6%93%E6%BF%9F%E9%83%A8%E9%95%B7%E8%AD%89%E5%AF%A6%E5%86%8D%E7%94%9F%E8%83%BD%E6%BA%90%E7%9B%AE%E6%A8%99%E5%BB%B6%E5%BE%8C-2029%E6%8B%9A%E5%8D%A0%E6%AF%9420-060000335.html"
+ },
+ {
+  "id": "pol_nuclear.P385",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "工商：卓榮泰鬆口願遵守公投約束",
+  "fix": "",
+  "url": "https://www.ctee.com.tw/news/20261205700831-430503"
+ },
+ {
+  "id": "pol_nuclear.C386",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "TVBS：11/28第22案通過；工商：卓願遵守，核三執行再運轉安檢，核二準備提計畫；世界日報：核三計畫進入最後行政程序",
+  "fix": "",
+  "url": "https://news.tvbs.com.tw/politics/4058647 ; https://www.ctee.com.tw/news/20261205700831-430503 ; https://www.worldjournal.com/wj/story/121221/9731662"
+ },
+ {
+  "id": "pol_nuclear.C387",
+  "result": "部分支撐",
+  "missing": "立院59比51（天下打不開）、核管法2025三讀（公民行動被擋）無法核；「三原則」聯合寫的是經濟部長龔明鑫，沒提賴清德",
+  "source_says": "聯合：公投主文、國民黨團提案；龔明鑫稱秉持核安無虞、核廢有解、社會共識三原則",
+  "fix": "公投由國民黨團提出；經濟部表示重啟秉持核安無虞、核廢有解、社會共識三原則（票數與核管法需補可讀出處）",
+  "url": "https://udn.com/news/story/6656/9907969"
+ },
+ {
+  "id": "pol_nuclear.C388",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "中央社2025/9：原訂2025年20%，延到2026/11不變；環資：2026/2/5證實跳票，理由含環評三法；Yahoo：2029達成",
+  "fix": "",
+  "url": "https://e-info.org.tw/node/243007 ; https://www.cna.com.tw/news/afe/202509260253.aspx ; https://tw.news.yahoo.com/%E7%B6%93%E6%BF%9F%E9%83%A8%E9%95%B7%E8%AD%89%E5%AF%A6%E5%86%8D%E7%94%9F%E8%83%BD%E6%BA%90%E7%9B%AE%E6%A8%99%E5%BB%B6%E5%BE%8C-2029%E6%8B%9A%E5%8D%A0%E6%AF%9420-060000335.html"
+ },
+ {
+  "id": "pol_nuclear.C389",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "工商：依台電延役20年估省約1兆800億；聯合：「據估算」年省816億，未具名；環資：廢核平台主張重啟不可行",
+  "fix": "",
+  "url": "https://www.ctee.com.tw/news/20261205700831-430503 ; https://udn.com/news/story/7238/9909654 ; https://e-info.org.tw/node/242602"
+ },
+ {
+  "id": "pol_nuclear.R390",
+  "result": "與出處矛盾",
+  "missing": "能源署2022稿打不開",
+  "source_says": "Yahoo：2025年再生能源占比13.3%，2029年才達20%（句中寫13.1%）",
+  "fix": "2025 年實際 13.3%，目標延到 2029",
+  "url": "https://tw.news.yahoo.com/%E7%B6%93%E6%BF%9F%E9%83%A8%E9%95%B7%E8%AD%89%E5%AF%A6%E5%86%8D%E7%94%9F%E8%83%BD%E6%BA%90%E7%9B%AE%E6%A8%99%E5%BB%B6%E5%BE%8C-2029%E6%8B%9A%E5%8D%A0%E6%AF%9420-060000335.html ; https://www.cna.com.tw/news/afe/202509260253.aspx"
+ },
+ {
+  "id": "pol_nuclear.R391",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "環資：2025年中已延一次到2026底，2025/11環評三法修法後再延；中央社：前次延期理由是疫情",
+  "fix": "",
+  "url": "https://e-info.org.tw/node/243007 ; https://www.cna.com.tw/news/afe/202509260253.aspx"
+ },
+ {
+  "id": "pol_nuclear.R392",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "工商：依台電延役20年估兩廠省約1兆800億，未扣重啟費；尚在安檢、送件階段",
+  "fix": "",
+  "url": "https://www.ctee.com.tw/news/20261205700831-430503"
+ },
+ {
+  "id": "pol_power.P393",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "工商：賴建信說明電價會暫不調漲、先支持撥補711億，燃料成本漲主因是中東戰事",
+  "fix": "",
+  "url": "https://www.ctee.com.tw/news/20260918701709-430503"
+ },
+ {
+  "id": "pol_power.P394",
+  "result": "部分支撐",
+  "missing": "民視打不開；替代聯合稿寫國民黨團「有條件放行」，沒提傅崐萁",
+  "source_says": "聯合：11/20追加預算三讀，國民黨團主決議要求2028年1月底前油電凍漲",
+  "fix": "傅崐萁所屬國民黨團：有條件支持撥補（要求凍漲至 2028/1）",
+  "url": "https://udn.com/news/story/6656/9891693"
+ },
+ {
+  "id": "pol_power.C395",
+  "result": "完全支撐",
+  "missing": "民視打不開，改核聯合",
+  "source_says": "聯合：11/20三讀追加預算含撥補台電711億；經濟日報：經濟部表態支持12月民生電價凍漲",
+  "fix": "",
+  "url": "https://udn.com/news/story/6656/9891693 ; https://money.udn.com/money/story/7307/9909393"
+ },
+ {
+  "id": "pol_power.C396",
+  "result": "完全支撐",
+  "missing": "民視打不開，改核聯合",
+  "source_says": "工商：經濟部、電價會支持撥補711億，台電提漲12.83%；聯合：國民黨團有條件放行，要求凍漲到2028/1",
+  "fix": "",
+  "url": "https://www.ctee.com.tw/news/20260918701709-430503 ; https://www.cna.com.tw/news/afe/202609180272.aspx ; https://udn.com/news/story/6656/9891693"
+ },
+ {
+  "id": "pol_power.C397",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "中央社：中東戰事推升燃料，台電3–8月吸收約711億；經濟日報：天然氣漲價增本約1700億",
+  "fix": "",
+  "url": "https://www.cna.com.tw/news/afe/202609180272.aspx ; https://money.udn.com/money/story/7307/9909393"
+ },
+ {
+  "id": "pol_power.R398",
+  "result": "部分支撐",
+  "missing": "「由稅收承擔」出處沒寫；經濟日報說711億沒全補，其餘由台電財務吸收",
+  "source_says": "經濟日報：天然氣增本1700億，711億撥補未補足，前9月累虧3668億",
+  "fix": "凍漲屬實；成本部分由政府撥補 711 億支應，其餘由台電吸收",
+  "url": "https://money.udn.com/money/story/7307/9909393"
+ }
+]

@@ -1,0 +1,1066 @@
+[
+ {
+  "id": "ace.P0",
+  "result": "部分支撐",
+  "missing": "「一審中」出處未寫",
+  "source_says": "2024/4/26北檢起訴潘奕彰等32人，潘為王牌交易所創辦人；未提審理進度",
+  "fix": "潘奕彰（交易所創辦人）：被告（2024/4 起訴）",
+  "url": "https://www.cna.com.tw/news/asoc/202404260055.aspx"
+ },
+ {
+  "id": "ace.P1",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "律師王晨桓被起訴；保金由400萬增至800萬；除藏匿人犯外其餘認罪",
+  "fix": "",
+  "url": "https://www.bnext.com.tw/article/87790/ace-emporary-manager-was-rejected-by-court"
+ },
+ {
+  "id": "ace.C2",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "檢方指幣種缺乏實際應用前景，於王牌、ProEx交易所上架並操縱幣價",
+  "fix": "",
+  "url": "https://www.cna.com.tw/news/asoc/202404260055.aspx"
+ },
+ {
+  "id": "ace.C3",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "起訴書指王晨桓以軍師角色修改白皮書、洩漏偵查秘密，求處12年以上；除藏匿人犯外認罪",
+  "fix": "",
+  "url": "https://www.cna.com.tw/news/asoc/202404260055.aspx ; https://www.bnext.com.tw/article/87790/ace-emporary-manager-was-rejected-by-court"
+ },
+ {
+  "id": "ace.C4",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "金管會裁罰152萬，缺失含客戶審查不嚴、交易監控、紀錄保存、個資存放",
+  "fix": "",
+  "url": "https://www.bnext.com.tw/article/88141/taiwan-fsc-vasp-first-penalty"
+ },
+ {
+  "id": "ai_voice.P5",
+  "result": "部分支撐",
+  "missing": "現況「羈押中」只有到2026/9/3的依據",
+  "source_says": "9/3接押庭裁定黃建豪續押禁見3個月；之後狀態未寫",
+  "fix": "黃建豪（主嫌）：被告；2026/9 起訴後裁定續押3個月",
+  "url": "https://www.ettoday.net/news/20260903/3230532.htm"
+ },
+ {
+  "id": "ai_voice.P6",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "許湘綺為黃建豪妻，獲准200萬交保、限制出境8個月",
+  "fix": "",
+  "url": "https://www.ettoday.net/news/20260903/3230532.htm"
+ },
+ {
+  "id": "ai_voice.C7",
+  "result": "部分支撐",
+  "missing": "「一審審理中」出處未寫",
+  "source_says": "9/2起訴57人；黃續押、許200萬交保；未提一審審理",
+  "fix": "目前狀態：2026/9/2 起訴，起訴後黃建豪續押、許湘綺 200 萬交保。",
+  "url": "https://www.ettoday.net/news/20260903/3230532.htm"
+ },
+ {
+  "id": "ai_voice.C8",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "以AI變聲偽裝公關小姐，慫恿購買牛樟芝等商品、索討款項",
+  "fix": "",
+  "url": "https://news.pts.org.tw/article/825232"
+ },
+ {
+  "id": "ai_voice.C9",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "公視起訴報導寫2022年起；聯合報5/14聲押報導寫2019年起",
+  "fix": "",
+  "url": "https://news.pts.org.tw/article/825232 ; https://udn.com/news/story/124490/9501461"
+ },
+ {
+  "id": "ai_voice.C10",
+  "result": "部分支撐",
+  "missing": "原連結無法開啟；「由警方」偵辦出處未寫",
+  "source_says": "原自由時報連結打不開；ETtoday稱成員涉性侵部分「另案偵辦中」，未說由警方",
+  "fix": "另案：詐團內部性虐懲罰涉性侵部分，報導稱另案偵辦中。",
+  "url": "https://www.ettoday.net/news/20260902/3230350.htm"
+ },
+ {
+  "id": "art.P11",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "2/13賴清德說明ART成果，籲立法院全力支持、盡快通過",
+  "fix": "",
+  "url": "https://news.ltn.com.tw/news/politics/breakingnews/5342410"
+ },
+ {
+  "id": "art.P12",
+  "result": "部分支撐",
+  "missing": "「盼完整通過」出處未寫",
+  "source_says": "卓榮泰在立院稱會「每顆拿出來檢查」；未提盼完整通過",
+  "fix": "卓榮泰（行政院長）：稱馬鈴薯「每一顆拿出來檢查」",
+  "url": "https://wantrich.chinatimes.com/news/20260424900042-420301"
+ },
+ {
+  "id": "art.P13",
+  "result": "部分支撐",
+  "missing": "「率團談判」出處未寫",
+  "source_says": "鄭麗君2/24記者會稱待與美方確認後送國會；未寫她率團談判",
+  "fix": "鄭麗君（行政院副院長）：稱待與美方確認後送國會",
+  "url": "https://www.cna.com.tw/news/aipl/202602240042.aspx"
+ },
+ {
+  "id": "art.P14",
+  "result": "部分支撐",
+  "missing": "李慧芝解釋「逐顆」說法出處未寫",
+  "source_says": "李慧芝稱30天是報院期限；世界日報未提李慧芝，逐顆定調歸「行政院」",
+  "fix": "李慧芝（行政院發言人）：解釋 30 天是報院期限",
+  "url": "https://money.udn.com/money/story/7307/9361099 ; https://www.worldjournal.com/wj/story/121220/9799868"
+ },
+ {
+  "id": "art.P15",
+  "result": "部分支撐",
+  "missing": "發言者石崇良、「新標準未預告」出處未寫",
+  "source_says": "衛福部新聞稿列美牛開放絞肉與心肝腎、萊劑對齊國際；未具名石崇良",
+  "fix": "衛福部：說明美牛開放品項與萊劑對齊國際標準",
+  "url": "https://mohw.gov.tw/cp-7396-85455-1.html"
+ },
+ {
+  "id": "art.P16",
+  "result": "部分支撐",
+  "missing": "陳駿季具名、「已實施」出處未寫",
+  "source_says": "農業部2/6發布檢疫條件；頁面未提陳駿季，未寫已實施",
+  "fix": "農業部：2026/2/6 發布美國加工用馬鈴薯檢疫條件",
+  "url": "https://mohw.gov.tw/cp-16-86211-1.html"
+ },
+ {
+  "id": "art.P17",
+  "result": "完全支撐",
+  "missing": "原關鍵評論網連結無法開啟，改以中時報導核對",
+  "source_says": "原連結打不開；中時4/24報導：農業部次長胡忠一稱加工用馬鈴薯抽檢60%",
+  "fix": "",
+  "url": "https://wantrich.chinatimes.com/news/20260424900042-420301"
+ },
+ {
+  "id": "art.P18",
+  "result": "部分支撐",
+  "missing": "引號內原話不精確",
+  "source_says": "柯文哲稱「要有東西進來立法院，讓在野黨審查」，摘要作「要有東西審」",
+  "fix": "柯文哲（民眾黨創黨主席）：「要有東西審」，籲盡快送立院",
+  "url": "https://www.cna.com.tw/news/aipl/202602130102.aspx"
+ },
+ {
+  "id": "art.P19",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "民眾黨主席黃國昌批民進黨政府「食安態度大轉彎」",
+  "fix": "",
+  "url": "https://udn.com/news/story/123025/9328522"
+ },
+ {
+  "id": "art.P20",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "國民黨團書記長林沛祥2/13要求政院說明產業衝擊評估",
+  "fix": "",
+  "url": "https://today.line.me/tw/v3/article/aG8mpBW"
+ },
+ {
+  "id": "art.P21",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "前副院長施俊吉稱讓關稅一減再減的是美國最高法院與國際貿易法庭",
+  "fix": "",
+  "url": "https://udn.com/news/story/6656/9490796"
+ },
+ {
+  "id": "art.C22",
+  "result": "部分支撐",
+  "missing": "美牛絞肉與心肝腎、萊劑對齊Codex不在本句出處；848億總數協定未寫（三項加總）；「binding」在註腳24(b)出現一次（指他國FTA）；關鍵評論網連結打不開",
+  "source_says": "政院：2/13簽署、15%不疊加、232最優惠；USTR 6.2 will purchase、附件3 facilitate 444/252/152億美元",
+  "fix": "把美牛與萊劑一段改引衛福部新聞稿；寫「三項合計 848 億美元（協定未列總數）」；「拘束力」改為「第6.2條與附件三未使用 binding 字樣」",
+  "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/57ccb4e9-e592-4755-9b6f-3aaf9b49294c ; https://ustr.gov/sites/default/files/files/Press/Releases/2026/AIT-TECRO%20ART%20sanitized.pdf"
+ },
+ {
+  "id": "art.C23",
+  "result": "部分支撐",
+  "missing": "台灣英文新聞打不開；「儘速→待美方通知→4/10未送審」不在本句出處；「15%談判基礎已改變」是推論",
+  "source_says": "聯合報：最高法院2月判IEEPA違法，122條10%關稅遭國際貿易法庭判不合法；中時：10%升15%",
+  "fix": "刪去送審進度或改引 R27 的出處；「談判基礎已改變」改為「施俊吉等評論認為關稅下降來自美國法院」",
+  "url": "https://udn.com/news/story/6656/9490796 ; https://wantrich.chinatimes.com/news/20260223900043-420201"
+ },
+ {
+  "id": "art.C24",
+  "result": "與出處矛盾",
+  "missing": "出處寫9月28日驗出，不是「10月」",
+  "source_says": "世界日報：9/28邊境首度驗出339.58公噸龍葵鹼超標，外觀未發芽；聯合報：抽驗2%–10%、現階段2%",
+  "fix": "…9/28 首批 339 公噸外觀沒發芽，經抽驗驗出龍葵鹼超標。",
+  "url": "https://www.worldjournal.com/wj/story/121220/9799868 ; https://udn.com/news/story/7266/9458551"
+ },
+ {
+  "id": "art.R25",
+  "result": "部分支撐",
+  "missing": "2/20日期、IEEPA、國際貿易法庭判失效不在本句出處；台灣英文新聞打不開",
+  "source_says": "中時：最高法院判對等關稅違法，122條10%於2/21升15%；未寫IEEPA、2/20與國際貿易法庭",
+  "fix": "補引聯合報 9490796（國際貿易法庭判122條關稅不合法）與中央社 202602240042（2/20 判 IEEPA 無效）",
+  "url": "https://wantrich.chinatimes.com/news/20260223900043-420201"
+ },
+ {
+  "id": "art.R26",
+  "result": "完全支撐",
+  "missing": "原關鍵評論網、台灣英文新聞連結無法開啟，改以替代報導核對",
+  "source_says": "原兩連結打不開；自由時報：白宮稱15%關稅與232條措施無關；中央社：鄭麗君稱232優惠不變",
+  "fix": "",
+  "url": "https://ec.ltn.com.tw/article/breakingnews/5349196 ; https://www.cna.com.tw/news/aipl/202602240114.aspx"
+ },
+ {
+  "id": "art.R27",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "賴2/13籲盡快通過；3/5李慧芝稱待美方通知後送國會；4/10民眾黨團稱ART、MOU未送審",
+  "fix": "",
+  "url": "https://news.ltn.com.tw/news/politics/breakingnews/5342410 ; https://www.cna.com.tw/news/aipl/202603050147.aspx ; https://money.udn.com/money/story/5612/9433411"
+ },
+ {
+  "id": "art.R28",
+  "result": "說過頭",
+  "missing": "出處沒有ART報院日期，無法算出4/10「已超過前例間隔」；按簽署起算，帛琉約2–3個月、ART至4/10約2個月，並未明顯超過",
+  "source_says": "條文：30天內報請政院再核轉立院；帛琉案8/30簽、9/22報院、11月送立院",
+  "fix": "…政院舉的帛琉前例，報院後約 2 個月送立院；截至 4/10 仍未送審，之後狀態未查到。",
+  "url": "https://money.udn.com/money/story/7307/9361099 ; https://www.cna.com.tw/news/aipl/202602130234.aspx"
+ },
+ {
+  "id": "art.R29",
+  "result": "部分支撐",
+  "missing": "「2025年查驗批約占報驗4%」三份出處都沒有；中時連結的內容與此無關",
+  "source_says": "聯合報：一般抽批2%–10%、現階段2%；世界日報：339公噸外觀未發芽，抽驗驗出",
+  "fix": "刪去 4% 一句，或補上可查證的出處",
+  "url": "https://udn.com/news/story/7266/9458551 ; https://www.worldjournal.com/wj/story/121220/9799868"
+ },
+ {
+  "id": "art.R30",
+  "result": "部分支撐",
+  "missing": "出處沒寫原本規定是整批退運；寫的是送指定區域挑除且不進加工程序，不是「送加工廠」",
+  "source_says": "衛福部：龍葵鹼標準完全沒有改變；發芽時可整櫃退運、銷燬或封籤送指定區域逐顆挑除",
+  "fix": "含量標準沒變；新規定發芽時除退運、銷燬外，可封籤送指定區域逐顆挑除。",
+  "url": "https://mohw.gov.tw/cp-16-86211-1.html"
+ },
+ {
+  "id": "art.R31",
+  "result": "部分支撐",
+  "missing": "「新品項尚未進口、無邊境資料」出處未寫",
+  "source_says": "衛福部2/13新聞稿列禁止進口的敏感部位；未談進口狀況或邊境資料",
+  "fix": "敏感部位禁止進口寫在衛福部新聞稿；實際進口與邊境資料尚無公開出處。",
+  "url": "https://mohw.gov.tw/cp-7396-85455-1.html"
+ },
+ {
+  "id": "art.R32",
+  "result": "部分支撐",
+  "missing": "報告未明寫以IEEPA關稅試算（是依時序推論）；台灣英文新聞打不開",
+  "source_says": "政院3/3報告：15%不疊加加豁免後平均12.33%，未寫基礎；央行：判決後加權平均由15.3%降",
+  "fix": "12.33% 依 2/13 協定的 15% 對等關稅試算（該關稅之後被判違法）；央行估判決後美國加權平均關稅下降。",
+  "url": "https://www.ey.gov.tw/File/50FEFF3BD6265209 ; https://www.cbc.gov.tw/dl-225079-88e2eba2e01c47ad9f4240cd5dc32cd5.html"
+ },
+ {
+  "id": "cambodia.P33",
+  "result": "部分支撐",
+  "missing": "未明寫「柬埔寨端成員」（由行為推得）",
+  "source_says": "中檢起訴蔡男等5人，均聲押獲准；蔡男在柬埔寨搶手機、罩頭套",
+  "fix": "蔡男：被告；在押（報導稱他在柬埔寨參與控制被害人）",
+  "url": "https://udn.com/news/story/7321/9881057"
+ },
+ {
+  "id": "cambodia.P34",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "王○○為當鋪業者，被害人經當鋪業者媒介接觸該工作",
+  "fix": "",
+  "url": "https://www.ey.gov.tw/File/CA24493B990F6447"
+ },
+ {
+  "id": "cambodia.C35",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "中檢起訴5人，均在押，仍有共犯在逃",
+  "fix": "",
+  "url": "https://lifenews.com.tw/616420"
+ },
+ {
+  "id": "cambodia.C36",
+  "result": "與出處矛盾",
+  "missing": "出處寫被害人自行交付財物後獲釋，不是家人付贖金",
+  "source_says": "刑事局：精品代購名義，囚禁逼當鍵盤手；被害人自行交付現金、汽車珠寶約220萬後獲釋",
+  "fix": "…遭囚禁逼做詐騙，交付財物約 220 萬元後獲釋（起訴報導另稱家屬匯出泰達幣）。",
+  "url": "https://www.ey.gov.tw/File/CA24493B990F6447"
+ },
+ {
+  "id": "cambodia.C37",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "刑事局：約220萬、6人到案；民生報：起訴5人、財損逾239萬",
+  "fix": "",
+  "url": "https://www.ey.gov.tw/File/CA24493B990F6447 ; https://lifenews.com.tw/616420 ; https://news.pts.org.tw/article/836105"
+ },
+ {
+  "id": "chen_imb.P38",
+  "result": "完全支撐",
+  "missing": "台灣英文新聞無法開啟，16 年改以聯合報核對",
+  "source_says": "北檢稱im.B部分以他字案列被告仍偵辦；原台灣英文新聞打不開，聯合報：一審16年",
+  "fix": "",
+  "url": "https://udn.com/news/story/7321/9442079 ; https://udn.com/news/story/7321/9442077"
+ },
+ {
+  "id": "chen_imb.P39",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "2023/5徐巧芯、議員張斯綱等赴北檢告發",
+  "fix": "",
+  "url": "https://udn.com/news/story/7321/9442079"
+ },
+ {
+  "id": "chen_imb.C40",
+  "result": "部分支撐",
+  "missing": "出處未寫「物流業者」",
+  "source_says": "一審16年，案由為收受商港協會、租車業者款項及詐領助理費，不法所得800餘萬",
+  "fix": "…他另因收受商港協會、租車業者賄賂及詐領助理費等案，一審判 16 年。",
+  "url": "https://udn.com/news/story/7321/9442079 ; https://udn.com/news/story/7321/9442077"
+ },
+ {
+  "id": "chen_imb.C41",
+  "result": "部分支撐",
+  "missing": "告發人的黨籍「國民黨」出處未寫",
+  "source_says": "2023/5徐巧芯、張斯綱告發政治獻金登載不實、疑似貪汙；筆記本記有與曾耀鋒金錢往來",
+  "fix": "2023/5 徐巧芯、張斯綱告發…",
+  "url": "https://udn.com/news/story/7321/9442079"
+ },
+ {
+  "id": "chen_imb.C42",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "民進黨廉政會認陳歐珀未涉不法，2025年3月簽結",
+  "fix": "",
+  "url": "https://newtalk.tw/news/view/2025-06-04/974441"
+ },
+ {
+  "id": "chen_imb.C43",
+  "result": "完全支撐",
+  "missing": "「超過3年未見偵結公告」是作者查詢結果，不在此出處",
+  "source_says": "實施要點第11條：自檢察官開始偵查之日起逾二年未偵結，檢察長應瞭解原因",
+  "fix": "",
+  "url": "https://mojlaw.moj.gov.tw/LawContent.aspx?LSID=FL054792"
+ },
+ {
+  "id": "chen_imb.R44",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "陳曾一度撇清；筆記本記有與曾耀鋒金錢往來；北檢稱仍偵辦",
+  "fix": "",
+  "url": "https://udn.com/news/story/7321/9442079"
+ },
+ {
+  "id": "dpp_chensb.P45",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "四案定讞合併執行20年；2015年保外就醫至今",
+  "fix": "",
+  "url": "https://news.nextapple.com/lifestyle/20240507/94E1600F780B107C0B96F76BE6A3F7D1 ; https://udn.com/news/story/6656/9243615"
+ },
+ {
+  "id": "dpp_chensb.P46",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "CTWANT頁面寫吳淑珍刑期17年6月",
+  "fix": "",
+  "url": "https://www.ctwant.com/search/%E9%99%B3%E6%95%8F%E8%96%B0/"
+ },
+ {
+  "id": "dpp_chensb.C47",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "2026/1/4報導：仍為受刑人，保外就醫近11年",
+  "fix": "",
+  "url": "https://udn.com/news/story/6656/9243615"
+ },
+ {
+  "id": "dpp_chensb.C48",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "2010/11/11定讞龍潭11年、陳敏薰8年；元大10年；第4案壹蘋列海角洗錢、CTWANT列偽證",
+  "fix": "",
+  "url": "https://www.epochtimes.com/b5/10/11/11/n3081889.htm ; https://news.nextapple.com/lifestyle/20240507/94E1600F780B107C0B96F76BE6A3F7D1 ; https://www.ctwant.com/search/%E9%99%B3%E6%95%8F%E8%96%B0/"
+ },
+ {
+  "id": "dpp_chensb.C49",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "會計法2022/6修正，高院更二審免訴確定；最高法院2026/5/28因時效消滅洗錢免訴確定",
+  "fix": "",
+  "url": "https://www.thenewslens.com/article/161533 ; https://tw.news.yahoo.com/%E9%99%B3%E6%95%8F%E8%96%B0%E8%B2%B7%E5%AE%98%E6%A1%88%E5%BB%B6%E7%87%9216%E5%B9%B4-%E9%99%B3%E6%B0%B4%E6%89%81%E6%B4%97%E9%8C%A2%E7%BD%AA-%E8%BF%BD%E8%A8%B4%E6%AC%8A%E5%B7%B2%E6%B6%88%E6%BB%85-%E5%85%8D%E8%A8%B4%E7%A2%BA%E5%AE%9A-130836096.html"
+ },
+ {
+  "id": "dpp_chensb.C50",
+  "result": "完全支撐",
+  "missing": "喊停原因主要出自陳水扁轉述",
+  "source_says": "中監2017附加五不條件；2026/1/4節目首播前喊卡，扁稱被告知不准播出",
+  "fix": "",
+  "url": "https://udn.com/news/story/6656/9243615"
+ },
+ {
+  "id": "dpp_chensb.R51",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "展延43次；列出主持廣播、受日媒專訪等，中監僅回覆評估處理",
+  "fix": "",
+  "url": "https://udn.com/news/story/6656/9243615"
+ },
+ {
+  "id": "dpp_chenzz.P52",
+  "result": "完全支撐",
+  "missing": "台灣英文新聞無法開啟，改以自由時報核對",
+  "source_says": "洗錢1年定讞；原台灣英文新聞打不開，自由時報：2024/2/6假釋出監",
+  "fix": "",
+  "url": "https://www.cna.com.tw/news/asoc/202304260311.aspx ; https://news.ltn.com.tw/news/society/breakingnews/4574322"
+ },
+ {
+  "id": "dpp_chenzz.P53",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "黃睿靚10月、併科罰金100萬、緩刑4年、向公庫支付100萬",
+  "fix": "",
+  "url": "https://www.judicial.gov.tw/tw/cp-1888-853666-7389d-1.html"
+ },
+ {
+  "id": "dpp_chenzz.C54",
+  "result": "完全支撐",
+  "missing": "台灣英文新聞無法開啟，改以自由時報核對",
+  "source_says": "原連結打不開；自由時報：高院2/6裁准假釋，當晚出獄",
+  "fix": "",
+  "url": "https://news.ltn.com.tw/news/society/breakingnews/4574322"
+ },
+ {
+  "id": "dpp_chenzz.C55",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "吳淑珍指示陳致中等匯入海外帳戶，掩飾龍潭、南港展覽館案所得",
+  "fix": "",
+  "url": "https://www.cna.com.tw/news/asoc/202304260311.aspx"
+ },
+ {
+  "id": "dpp_chenzz.C56",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "依地方制度法第79條解職；未褫奪公權、非賄選，不遞補",
+  "fix": "",
+  "url": "https://www.cna.com.tw/news/asoc/202304260311.aspx ; https://news.pts.org.tw/article/634141"
+ },
+ {
+  "id": "dpp_chenzz.C57",
+  "result": "部分支撐",
+  "missing": "「由高院裁定應執行」出處未寫",
+  "source_says": "原連結打不開；自由時報：洗錢、偽證等罪判1年2月確定，偽證3月已執行",
+  "fix": "合併執行：洗錢與偽證等罪合計 1 年 2 月。",
+  "url": "https://news.ltn.com.tw/news/society/breakingnews/4574322"
+ },
+ {
+  "id": "dpp_chenzz.R58",
+  "result": "完全支撐",
+  "missing": "郭正亮節目上誤稱黃睿靚「無罪」",
+  "source_says": "郭正亮稱邏輯怪；判決以黃睿靚難以拒絕婆婆要求為由宣告緩刑",
+  "fix": "",
+  "url": "https://news.tvbs.com.tw/politics/2107483 ; https://news.tvbs.com.tw/politics/2113861"
+ },
+ {
+  "id": "dpp_gaozp.P59",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "4年6月定讞，依圖利論罪；2019/1/10入獄、2021/2假釋",
+  "fix": "",
+  "url": "https://news.pts.org.tw/article/417563 ; https://www.cna.com.tw/news/asoc/202307150032.aspx"
+ },
+ {
+  "id": "dpp_gaozp.P60",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "前國會助理姚糧鈿收業者200萬，其中50萬以政治獻金交高志鵬",
+  "fix": "",
+  "url": "https://www.mirrormedia.mg/story/amp/20181226inv009"
+ },
+ {
+  "id": "dpp_gaozp.C61",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "2019/1/10入監，2021/2/5服刑過半假釋；再審抗告駁回確定",
+  "fix": "",
+  "url": "https://www.cna.com.tw/news/firstnews/202102050249.aspx ; https://www.cna.com.tw/news/asoc/202307150032.aspx"
+ },
+ {
+  "id": "dpp_gaozp.C62",
+  "result": "與出處矛盾",
+  "missing": "年份：出處是2006年，不是2007年",
+  "source_says": "鏡週刊：犯行在2006年（2007年是特偵組偵辦）；公視寫「12年前」關說、收50萬",
+  "fix": "判決認定：2006 年立委任內為業者向國有財產局關說…",
+  "url": "https://www.mirrormedia.mg/story/amp/20181226inv009 ; https://news.pts.org.tw/article/417563"
+ },
+ {
+  "id": "dpp_gaozp.C63",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "許智傑稱實質影響力說未統一；最高法院稱屬圖利罪、與職務上行為無關",
+  "fix": "",
+  "url": "https://news.pts.org.tw/article/417563"
+ },
+ {
+  "id": "dpp_gaozp.C64",
+  "result": "部分支撐",
+  "missing": "「調查官持拘票到住處發監」無法核對（自由時報連結失效，搜尋未找到替代）",
+  "source_says": "公視：二度聲請延緩；風傳媒：新北檢將依法拘提；自由時報連結打不開",
+  "fix": "…新北檢表示將依法拘提，之後發監執行。",
+  "url": "https://news.pts.org.tw/article/419081 ; https://www.storm.mg/article/810031"
+ },
+ {
+  "id": "dpp_gaozp.R65",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "鄭寶清稱他過去多次判無罪後改判有罪定讞；依圖利論罪",
+  "fix": "",
+  "url": "https://news.pts.org.tw/article/417563"
+ },
+ {
+  "id": "dpp_gaozp.R66",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "最高法院稱迴避主張與再審認定事實錯誤無涉",
+  "fix": "",
+  "url": "https://www.cna.com.tw/news/asoc/202307150032.aspx"
+ },
+ {
+  "id": "dpp_hsufn.P67",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "前北市議員許富男收賄6年定讞；北檢通知報到發監",
+  "fix": "",
+  "url": "https://www.cna.com.tw/news/asoc/202512100273.aspx ; https://news.ltn.com.tw/news/society/breakingnews/5294215"
+ },
+ {
+  "id": "dpp_hsufn.P68",
+  "result": "部分支撐",
+  "missing": "姓名「蔡聰興」與「養工處約聘技工」出處未寫",
+  "source_says": "NOWnews未提蔡聰興；中央社只寫透過「蔡姓助理」收款",
+  "fix": "蔡姓助理：居中收款；未查到",
+  "url": "https://www.nownews.com/news/6527949 ; https://www.cna.com.tw/news/asoc/202512100273.aspx"
+ },
+ {
+  "id": "dpp_hsufn.C69",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "最高法院2025/12/10駁回定讞；北檢通知報到發監執行",
+  "fix": "",
+  "url": "https://www.cna.com.tw/news/asoc/202512100273.aspx ; https://news.ltn.com.tw/news/society/breakingnews/5294215"
+ },
+ {
+  "id": "dpp_hsufn.C70",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "要求投標附再生瀝青許可證以減少競爭，每噸收權利金100元",
+  "fix": "",
+  "url": "https://www.cna.com.tw/news/asoc/202512100273.aspx"
+ },
+ {
+  "id": "dpp_hsufn.C71",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "一審收賄、藉勢勒索判18年；更二審改認收賄，逾8年依速審法減為6年",
+  "fix": "",
+  "url": "https://www.nownews.com/news/6527949"
+ },
+ {
+  "id": "dpp_hsufn.R72",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "2006年北檢起訴，2025年定讞，歷經近20年",
+  "fix": "",
+  "url": "https://www.nownews.com/news/6763629 ; https://www.cna.com.tw/news/asoc/202512100273.aspx"
+ },
+ {
+  "id": "dpp_linzl.P73",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "5/7收賄10年定讞；5/8到雲林地檢報到執行",
+  "fix": "",
+  "url": "https://udn.com/news/story/7321/9488249 ; https://news.ltn.com.tw/news/society/breakingnews/5430301"
+ },
+ {
+  "id": "dpp_linzl.P74",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "黃姓土地開發業者替林收賄款並安排假合約假發票",
+  "fix": "",
+  "url": "https://udn.com/news/story/7321/9488249"
+ },
+ {
+  "id": "dpp_linzl.C75",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "最高法院5/7駁回定讞；5/8下午到雲林地檢報到",
+  "fix": "",
+  "url": "https://news.ltn.com.tw/news/society/breakingnews/5430301"
+ },
+ {
+  "id": "dpp_linzl.C76",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "透過黃女收400萬，業者取得建照開工；350萬經假合約假發票轉漁民；商會法4月",
+  "fix": "",
+  "url": "https://udn.com/news/story/7321/9488249 ; https://www.cna.com.tw/news/asoc/202305310057.aspx"
+ },
+ {
+  "id": "dpp_linzl.C77",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "2016民進黨徵召參選口湖鄉長補選；因索賄退黨",
+  "fix": "",
+  "url": "https://www.cna.com.tw/news/asoc/201609040238.aspx ; https://udn.com/news/story/7321/9488249"
+ },
+ {
+  "id": "dpp_linzl.C78",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "2024/1/5遞補就職；一審10年上訴中未確定，縣府稱符合規定",
+  "fix": "",
+  "url": "https://news.pts.org.tw/article/674863"
+ },
+ {
+  "id": "dpp_linzl.R79",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "林稱400萬是土地開發仲介佣金；一二審判有罪，最高法院駁回上訴",
+  "fix": "",
+  "url": "https://udn.com/news/story/7321/9488249"
+ },
+ {
+  "id": "dpp_qiull.P80",
+  "result": "部分支撐",
+  "missing": "「續任議長」本出處未寫（國民黨團發言人另篇稱祝福她繼續領導議會）",
+  "source_says": "最高法院駁回，邱莉莉等9人無罪確定；未寫是否續任議長",
+  "fix": "邱莉莉（台南市議長）：無罪確定",
+  "url": "https://udn.com/news/story/7321/9689603"
+ },
+ {
+  "id": "dpp_qiull.P81",
+  "result": "部分支撐",
+  "missing": "「續任」出處未寫",
+  "source_says": "林志展為副議長，無罪確定；未寫續任",
+  "fix": "林志展（台南市副議長）：無罪確定",
+  "url": "https://udn.com/news/story/7321/9689603"
+ },
+ {
+  "id": "dpp_qiull.P82",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "郭再欽本案無罪確定；另案非法清理廢棄物一審應執行8年6月",
+  "fix": "",
+  "url": "https://udn.com/news/story/7321/9689603 ; https://udn.com/news/story/7321/9595996"
+ },
+ {
+  "id": "dpp_qiull.C83",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "2026/8/13最高法院駁回檢方上訴，無罪確定",
+  "fix": "",
+  "url": "https://udn.com/news/story/7321/9689603"
+ },
+ {
+  "id": "dpp_qiull.C84",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "檢方起訴指擔心民進黨議員跑票，郭再欽總操盤，以賄選、恐嚇固票",
+  "fix": "",
+  "url": "https://udn.com/news/story/7321/9690376"
+ },
+ {
+  "id": "dpp_qiull.C85",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "高分院：檢方未提新事證；方一峰車上事件未刻意營造緊張畏懼情境",
+  "fix": "",
+  "url": "https://udn.com/news/story/7321/9329518"
+ },
+ {
+  "id": "dpp_qiull.R86",
+  "result": "部分支撐",
+  "missing": "引號內措辭與原話不同（原話為「民間期待」）",
+  "source_says": "國民黨團發言人蔡育輝稱判決「與民間期待有嚴重落差」；法院認舉證不足",
+  "fix": "說法「判決與民間期待有嚴重落差」→ 查核：屬評論；法院以檢方舉證不足判無罪。",
+  "url": "https://udn.com/news/story/6656/9691268 ; https://udn.com/news/story/7321/9329518"
+ },
+ {
+  "id": "dpp_wunr.P87",
+  "result": "完全支撐",
+  "missing": "台灣英文新聞無法開啟，改以世界日報核對",
+  "source_says": "原台灣英文新聞打不開；世界日報：背信9月定讞；鏡週刊：民事強制執行中",
+  "fix": "",
+  "url": "https://www.worldjournal.com/wj/story/121218/9562688 ; https://www.mirrormedia.mg/story/20260806-167inv-115633"
+ },
+ {
+  "id": "dpp_wunr.P88",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "前立委洪奇昌2003年引見春龍公司負責人",
+  "fix": "",
+  "url": "https://udn.com/news/story/6656/9543493"
+ },
+ {
+  "id": "dpp_wunr.C89",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "2014/5入獄、2015/1花蓮外役監出獄；法院命台糖查報財產",
+  "fix": "",
+  "url": "https://udn.com/news/story/6656/9544469 ; https://www.mirrormedia.mg/story/20260806-167inv-115633"
+ },
+ {
+  "id": "dpp_wunr.C90",
+  "result": "部分支撐",
+  "missing": "「改變只租不售」出處未寫；台灣英文新聞打不開",
+  "source_says": "聯合報：洪奇昌引見春龍負責人，吳任內賣地給春龍；未提「只租不售」",
+  "fix": "判決認定：任台糖董事長時，在洪奇昌引見下，將土地賣給春龍公司。",
+  "url": "https://udn.com/news/story/6656/9543493"
+ },
+ {
+  "id": "dpp_wunr.C91",
+  "result": "部分支撐",
+  "missing": "「中央社轉載寫圖利9月」無法核對（台灣英文新聞連結失效；世界日報亦寫背信）",
+  "source_says": "聯合報：背信9月；2012一審背信3年10月；中央社轉載稿打不開",
+  "fix": "刪去中央社圖利一說，或補上可開啟的出處",
+  "url": "https://udn.com/news/story/6656/9544469 ; https://udn.com/news/story/6656/9543493"
+ },
+ {
+  "id": "dpp_wunr.C92",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "6/11准予管收；台糖6/22撤回，當日釋放",
+  "fix": "",
+  "url": "https://www.mirrormedia.mg/story/20260806-167inv-115633"
+ },
+ {
+  "id": "dpp_wunr.R93",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "2013賴清德等稱冤獄；2014再審吳仍判背信1年6月減為9月",
+  "fix": "",
+  "url": "https://newtalk.tw/news/view/2026-06-03/1039053"
+ },
+ {
+  "id": "dpp_wunr.R94",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "台中地院稱管收與釋放都依債權人台糖聲請，沒有雙標",
+  "fix": "",
+  "url": "https://www.mirrormedia.mg/story/20260806-167inv-115633"
+ },
+ {
+  "id": "dpp_xuzm.P95",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "2005/10/6三審駁回，貪污12年、褫奪公權6年定讞",
+  "fix": "",
+  "url": "https://news.tvbs.com.tw/entry/424369"
+ },
+ {
+  "id": "dpp_xuzm.P96",
+  "result": "無法開啟",
+  "missing": "妻子身分、一審15年都無法核對",
+  "source_says": "自由時報連結打不開，搜尋未找到同事件報導",
+  "fix": "",
+  "url": "https://news.ltn.com.tw/news/politics/paper/37534"
+ },
+ {
+  "id": "dpp_xuzm.C97",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "10/6定讞；ETtoday：褫奪公權而解職；TVBS：10/7入監",
+  "fix": "",
+  "url": "https://news.tvbs.com.tw/entry/424369 ; https://www.ettoday.net/news/20240726/2781461.htm ; https://news.tvbs.com.tw/local/424273"
+ },
+ {
+  "id": "dpp_xuzm.C98",
+  "result": "無法開啟",
+  "missing": "395萬與1994年無法以原出處核對；TVBS寫約390萬",
+  "source_says": "自由時報打不開；TVBS另寫任大寮鄉長興建游泳池收約390萬回扣",
+  "fix": "",
+  "url": "https://news.ltn.com.tw/news/politics/paper/37534 ; https://news.tvbs.com.tw/entry/424369"
+ },
+ {
+  "id": "dpp_xuzm.C99",
+  "result": "無法開啟",
+  "missing": "560萬、一審15年都無法核對",
+  "source_says": "自由時報連結打不開，搜尋未找到同事件報導",
+  "fix": "",
+  "url": "https://news.ltn.com.tw/news/politics/paper/37534"
+ },
+ {
+  "id": "du_liu.P100",
+  "result": "完全支撐",
+  "missing": "世界日報未寫日期（依文章編號推為2026年初）",
+  "source_says": "杜一審15年；高院2025/12/5裁准100萬交保，12/8無人辦保先還押；世界日報稱已交保",
+  "fix": "",
+  "url": "https://udn.com/news/story/7321/9046033 ; https://today.line.me/tw/v3/article/oq9NVoq ; https://www.worldjournal.com/wj/story/121218/9311068"
+ },
+ {
+  "id": "du_liu.P101",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "劉一審10年；12/8辦80萬交保；劉呼籲杜賠償談和解",
+  "fix": "",
+  "url": "https://udn.com/news/story/7321/9046033 ; https://www.nownews.com/news/6762517 ; https://www.worldjournal.com/wj/story/121218/9311068"
+ },
+ {
+  "id": "du_liu.C102",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "一審15年、10年；高院裁定100萬、80萬交保，上訴審理中",
+  "fix": "",
+  "url": "https://udn.com/news/story/7321/9046033 ; https://www.nownews.com/news/6762517"
+ },
+ {
+  "id": "du_liu.C103",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "起訴洗錢2753萬5661元；一審認定2,289萬",
+  "fix": "",
+  "url": "https://www.cna.com.tw/news/asoc/202407170063.aspx ; https://udn.com/news/story/7321/9046033"
+ },
+ {
+  "id": "du_liu.C104",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "劉與陳姓被害人當庭和解12.5萬；2026/2高院協調共同賠償",
+  "fix": "",
+  "url": "https://udn.com/news/story/7321/8982706 ; https://www.mirrormedia.mg/story/20260207inv003"
+ },
+ {
+  "id": "du_liu.C105",
+  "result": "部分支撐",
+  "missing": "中央社寫指控在延押庭提出，非「庭外」；出處只寫北檢一併調查，未寫「沒有證據支持」；徐「否認」一詞出處未寫，只寫提告",
+  "source_says": "中央社：杜在延押庭指控潛艦聲紋、回饋、內線交易，北檢一併調查；徐提告誹謗",
+  "fix": "杜秉澄在延押庭及庭外受訪指控徐巧芯涉潛艦聲紋、回扣、股票等，北檢稱一併調查，未見公開結果；徐巧芯提告誹謗。",
+  "url": "https://www.cna.com.tw/news/asoc/202406110041.aspx ; https://www.cna.com.tw/news/asoc/202406110281.aspx ; https://www.mirrormedia.mg/story/20260204edi018"
+ },
+ {
+  "id": "du_liu.R106",
+  "result": "部分支撐",
+  "missing": "海軍回函內容是徐巧芯轉述",
+  "source_says": "徐巧芯引述海軍回函稱她從未索取潛艦聲紋；頁面未附回函原文",
+  "fix": "…徐巧芯出示並引述海軍回函，稱她從未索取聲紋資料。",
+  "url": "https://www.cna.com.tw/news/asoc/202406110281.aspx"
+ },
+ {
+  "id": "egg.P107",
+  "result": "部分支撐",
+  "missing": "「一審中」不在本句出處；6/30是科技監控終止日，限制出境為推算",
+  "source_says": "公視：起訴吳諭非等3人；聯合報：科技監控至2026/6/30、限制出境11/1起延8個月",
+  "fix": "吳諭非（業者）：被告；科技監控至 2026/6/30，限制出境延長 8 個月",
+  "url": "https://news.pts.org.tw/article/767905 ; https://udn.com/news/story/7321/9085220"
+ },
+ {
+  "id": "egg.P108",
+  "result": "部分支撐",
+  "missing": "「被告發」本出處未寫",
+  "source_says": "北檢稱陳吉仲等5名官員查無不法犯罪實據，均予簽結",
+  "fix": "陳吉仲（前農業部長）：簽結",
+  "url": "https://www.cna.com.tw/news/aipl/202508290090.aspx"
+ },
+ {
+  "id": "egg.P109",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "林聰賢為畜產會董事長，遭民眾告發圖利瀆職，簽結",
+  "fix": "",
+  "url": "https://wantrich.chinatimes.com/news/20250829900191-420201"
+ },
+ {
+  "id": "egg.C110",
+  "result": "完全支撐",
+  "missing": "原連結轉址至 news.nextapple.com",
+  "source_says": "2025/9/30首次開庭，吳諭非、秦語喬、吳俊達均否認",
+  "fix": "",
+  "url": "https://news.nextapple.com/local/20251022/B0D4F5CE2F278DFD30C89646A18DB8CE"
+ },
+ {
+  "id": "egg.C111",
+  "result": "完全支撐",
+  "missing": "聯合報 8968985 打不開",
+  "source_says": "起訴指虛構CRESTONE等供應方、虛增日本巴西蛋價詐領；吳俊達未實際驗收",
+  "fix": "",
+  "url": "https://udn.com/news/story/124225/8970197"
+ },
+ {
+  "id": "egg.C112",
+  "result": "部分支撐",
+  "missing": "「只辦小官」不是黃國昌、徐巧芯原話（張啓楷、林沛祥說「抓小放大」）",
+  "source_says": "中時：金流無異常、與業者無資金往來，簽結；黃國昌批黨證無敵，徐巧芯批大案小辦",
+  "fix": "…民眾黨、國民黨立委批評「抓小放大」「大案小辦」。",
+  "url": "https://wantrich.chinatimes.com/news/20250829900191-420201 ; https://udn.com/news/story/6656/8970207"
+ },
+ {
+  "id": "egg.C113",
+  "result": "部分支撐",
+  "missing": "5,772萬包含耗損與過期，不只是過期蛋；報告另寫5,580萬",
+  "source_says": "監院報告提案糾正；112/9/27累計過期5,429萬餘顆；至113/6/27「耗損及過期」已銷毀5,772萬",
+  "fix": "…耗損及過期蛋至 2024/6 已銷毀 5,772 萬顆（2023/9/27 累計過期 5,429 萬餘顆）…",
+  "url": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/67568 ; https://oba.tycg.gov.tw/News_Content.aspx?n=8734&s=1361704"
+ },
+ {
+  "id": "egg.R114",
+  "result": "完全支撐",
+  "missing": "自由時報 4420573 打不開",
+  "source_says": "北檢稱5名官員查無不法犯罪實據，均予簽結",
+  "fix": "",
+  "url": "https://www.cna.com.tw/news/aipl/202508290090.aspx"
+ },
+ {
+  "id": "egg.R115",
+  "result": "部分支撐",
+  "missing": "「9 家廠商簽約」三份出處都沒寫（聯合報 8968985 打不開）",
+  "source_says": "監院：畜產會未實際驗收、過期蛋5,429萬顆銷毀；中央社未提9家廠商",
+  "fix": "刪去 9 家，或補上可查證的出處",
+  "url": "https://oba.tycg.gov.tw/News_Content.aspx?n=8734&s=1361704 ; https://www.cna.com.tw/news/aipl/202508290090.aspx"
+ },
+ {
+  "id": "fee_cyj.P116",
+  "result": "完全支撐",
+  "missing": "關鍵評論網 263487 打不開",
+  "source_says": "一審7年10月；民進黨停權2年6月；以無黨籍參選落選",
+  "fix": "",
+  "url": "https://www.setn.com/klist/62335 ; https://www.nownews.com/news/6896549"
+ },
+ {
+  "id": "fee_cyj.P117",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "張惠霖一審5年10月，二審改口否認收賄",
+  "fix": "",
+  "url": "https://udn.com/news/story/7321/9629793"
+ },
+ {
+  "id": "fee_cyj.P118",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "品嘉建設董事長胡偉良行賄1年、總經理高明義6月",
+  "fix": "",
+  "url": "https://udn.com/news/story/7321/9260244"
+ },
+ {
+  "id": "fee_cyj.C119",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "士林地院1/12判7年10月；士檢2/9以量刑過輕上訴；高院7/15開庭",
+  "fix": "",
+  "url": "https://www.setn.com/klist/62335 ; https://udn.com/news/story/7321/9629793"
+ },
+ {
+  "id": "fee_cyj.C120",
+  "result": "完全支撐",
+  "missing": "搜索日是2/12，交保是2/13",
+  "source_says": "2/13以100萬交保；6/3起羈押禁見；9/12高院撤銷，陳100萬、張50萬停押",
+  "fix": "",
+  "url": "https://www.cna.com.tw/news/ait/202502130363.aspx ; https://judgment.judicial.gov.tw/FILES/TPHM/114%2c%e6%8a%97%2c2227%2c20250912%2c1.pdf"
+ },
+ {
+  "id": "fee_cyj.C121",
+  "result": "說過頭",
+  "missing": "她並未承認「詐領」，只承認當人頭並稱錢是公用",
+  "source_says": "二審她坦承擔任人頭、涉及助理費部分，但稱錢沒進私人口袋、都是公用；否認收賄",
+  "fix": "認罪範圍：她坦承擔任人頭助理費，但稱錢都用於公務、否認收受建商賄款；…",
+  "url": "https://udn.com/news/story/7321/9629793"
+ },
+ {
+  "id": "fee_cyj.C122",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "停權2年6月；9/3脫黨登記參選；11/28開票落選",
+  "fix": "",
+  "url": "https://www.setn.com/klist/62335 ; https://www.storm.mg/keyword/%E8%84%AB%E9%BB%A8%E5%8F%83%E9%81%B8 ; https://www.nownews.com/news/6896549"
+ },
+ {
+  "id": "fee_cyj.R123",
+  "result": "說過頭",
+  "missing": "把起訴書指控寫成一審認定",
+  "source_says": "聯合報只寫起訴書指控張惠霖以款項繳租金、買賣股票；未寫一審認定",
+  "fix": "…查核：起訴書指款項被用於繳房租、買賣股票；一審判決有罪，用途認定待判決書核對。",
+  "url": "https://udn.com/news/story/7321/9260244 ; https://udn.com/news/story/7321/9629793"
+ },
+ {
+  "id": "fee_cyj.R124",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "原審114/6/3羈押禁見；高院114/9/12撤銷，命具保停押",
+  "fix": "",
+  "url": "https://judgment.judicial.gov.tw/FILES/TPHM/114%2c%e6%8a%97%2c2227%2c20250912%2c1.pdf ; https://udn.com/news/story/7321/9629793"
+ },
+ {
+  "id": "fee_czy.P125",
+  "result": "完全支撐",
+  "missing": "自由時報 1774687 無法開啟，改以三立核對",
+  "source_says": "原自由時報打不開；三立：一審8年；數位時代：朱珍瑤當選",
+  "fix": "",
+  "url": "https://www.setn.com/klist/16473 ; https://www.bnext.com.tw/article/93256/2026-taoyuan-taichung-city-councilor-election-results"
+ },
+ {
+  "id": "fee_czy.P126",
+  "result": "與出處矛盾",
+  "missing": "出處不是各4年6月",
+  "source_says": "原自由時報打不開；三立：母親、妹妹分別判4年至4年半不等",
+  "fix": "朱母、朱妹（親屬）：共犯；分別判 4 年至 4 年 6 月",
+  "url": "https://www.setn.com/klist/16473"
+ },
+ {
+  "id": "fee_czy.C127",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "桃園地院一審8年、褫奪公權5年，可上訴；朱以15,870票當選",
+  "fix": "",
+  "url": "https://www.setn.com/klist/16473 ; https://www.bnext.com.tw/article/93256/2026-taoyuan-taichung-city-councilor-election-results"
+ },
+ {
+  "id": "fee_czy.C128",
+  "result": "部分支撐",
+  "missing": "「薪資轉給母親與妹妹」「半年間」替代出處未寫（原自由時報打不開）",
+  "source_says": "三立：以李姓阿姨掛名人頭虛報助理費，逾17萬（17萬7,278元）；2018年起",
+  "fix": "案情：法院認定她以李姓阿姨當人頭助理，詐領 17 萬餘元，母親與妹妹同案判刑。",
+  "url": "https://www.setn.com/klist/16473"
+ },
+ {
+  "id": "fee_czy.C129",
+  "result": "部分支撐",
+  "missing": "203萬只寫「逾200萬」；罪名法定刑7年以上出處未寫",
+  "source_says": "孫韻璇二審8年、金額「逾200萬」；黃紹庭自白繳回1455萬，2年緩刑",
+  "fix": "…刑度與孫韻璇（逾 200 萬、8 年）相同…法定刑請引條文出處。",
+  "url": "https://udn.com/news/story/7321/9660952 ; https://udn.com/news/story/7321/9585764"
+ },
+ {
+  "id": "fee_czy.C130",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "鄭麗文11/1在八德稱民進黨選舉期間動用國家機器、司法檢調；國民黨團11/24稱辦藍辦綠速度不同",
+  "fix": "",
+  "url": "https://news.ltn.com.tw/news/politics/breakingnews/5625688 ; https://udn.com/news/story/6656/9898372"
+ },
+ {
+  "id": "fee_czy.R131",
+  "result": "部分支撐",
+  "missing": "行為結束年份2019出處未寫（自由時報1774687打不開）",
+  "source_says": "自由時報：鄭麗文稱「司法追殺」，朱一審8年可上訴；三立：犯行2018年起",
+  "fix": "…查核：朱珍瑤案行為自 2018 年起，一審由法院判決；查無可核實的政治指令紀錄。",
+  "url": "https://news.ltn.com.tw/news/politics/breakingnews/5625688 ; https://www.setn.com/klist/16473"
+ },
+ {
+  "id": "fee_hst.P132",
+  "result": "完全支撐",
+  "missing": "",
+  "source_says": "利用職務詐取財物判2年、緩刑5年確定；褫奪公權解除議員職務",
+  "fix": "",
+  "url": "https://udn.com/news/story/7321/9585764 ; https://udn.com/news/story/7321/9586756"
+ }
+]

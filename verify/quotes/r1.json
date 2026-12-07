@@ -1,0 +1,884 @@
+[
+ {
+  "id": "ace#0",
+  "quote": "資產代幣化",
+  "result": "原文有",
+  "original": "進行「資產代幣化」",
+  "speaker": "新北市刑大（記者敘述偵辦結果）",
+  "url": "https://www.setn.com/klist/588046",
+  "note": "2025/7/21 摘要與標題均有"
+ },
+ {
+  "id": "ace#1",
+  "quote": "是否重複未查到",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.cna.com.tw/news/asoc/202409040171.aspx",
+  "note": "是報告自身的更正用語，非引語；北檢PDF：32人起訴含潘○彰；中央社：追加起訴潘奕彰等133人，未說明兩波重複"
+ },
+ {
+  "id": "ace#2",
+  "quote": "至少潘奕彰重複，165為人次",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.cna.com.tw/news/asoc/202409040171.aspx",
+  "note": "是報告自身的更正用語，非引語；北檢PDF：32人起訴含潘○彰；中央社：追加起訴潘奕彰等133人，未說明兩波重複"
+ },
+ {
+  "id": "ace#3",
+  "quote": "金檢後首例裁罰",
+  "result": "措辭不同",
+  "original": "創金檢虛擬貨幣業者裁罰首例",
+  "speaker": "中央社記者敘述",
+  "url": "https://www.cna.com.tw/news/afe/202407180392.aspx",
+  "note": "標題「虛幣業者金檢裁罰首例」；無「金檢後首例裁罰」字串"
+ },
+ {
+  "id": "art#4",
+  "quote": "逐顆檢查",
+  "result": "措辭不同",
+  "original": "進口馬鈴薯邊境將採「逐顆檢驗」",
+  "speaker": "卓榮泰（院長）",
+  "url": "https://www.worldjournal.com/wj/story/121220/9799868",
+  "note": "中時：院長說「每顆拿出來檢查」；「逐批逐櫃逐顆檢查」為發言人李慧芝說法、張嘉郡轉述"
+ },
+ {
+  "id": "art#5",
+  "quote": "四大不變",
+  "result": "原文有",
+  "original": "校園採購國產不變、食安管理機制不變等「四大不變」",
+  "speaker": "衛生福利部",
+  "url": "https://mohw.gov.tw/cp-7396-85455-1.html",
+  "note": "四項內容與報告一致"
+ },
+ {
+  "id": "art#6",
+  "quote": "萊牛萊豬",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://news.ltn.com.tw/news/politics/breakingnews/5342410",
+  "note": "context是指向另一份報告的名稱，非引語；原文只談萊克多巴胺MRL"
+ },
+ {
+  "id": "art#7",
+  "quote": "對等貿易協定",
+  "result": "原文有",
+  "original": "臺美簽署「對等貿易協定」確立對等關稅15%且不疊加",
+  "speaker": "行政院",
+  "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/472c4eba-b7c3-4a7d-8b39-e482e5a1548d",
+  "note": "新聞稿標題，115/2/13"
+ },
+ {
+  "id": "art#8",
+  "quote": "4/10 仍未送",
+  "result": "原文找不到",
+  "original": "行政院將依《條約締結法》…儘速將對等貿易協定函請立法院審議",
+  "speaker": "行政院",
+  "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/472c4eba-b7c3-4a7d-8b39-e482e5a1548d",
+  "note": "行政院2/13新聞稿無此語；context所稱聯合報2026/4/1未附網址，無法核對"
+ },
+ {
+  "id": "art#9",
+  "quote": "尚未送、待美方確認",
+  "result": "原文找不到",
+  "original": "行政院將依《條約締結法》…儘速將對等貿易協定函請立法院審議",
+  "speaker": "行政院",
+  "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/472c4eba-b7c3-4a7d-8b39-e482e5a1548d",
+  "note": "行政院2/13新聞稿無此語；context所稱聯合報2026/4/1未附網址，無法核對"
+ },
+ {
+  "id": "art#10",
+  "quote": "現階段 2%",
+  "result": "措辭不同",
+  "original": "現階段維持最低百分之二抽驗比率",
+  "speaker": "食藥署長姜至剛",
+  "url": "https://udn.com/news/story/7266/9458551",
+  "note": "另述法定抽驗比率百分之二至十"
+ },
+ {
+  "id": "art#11",
+  "quote": "待美方確認後送國會",
+  "result": "原文找不到",
+  "original": "行政院將依《條約締結法》…儘速將對等貿易協定函請立法院審議",
+  "speaker": "行政院",
+  "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/472c4eba-b7c3-4a7d-8b39-e482e5a1548d",
+  "note": "行政院2/13新聞稿無此語；context所稱聯合報2026/4/1未附網址，無法核對"
+ },
+ {
+  "id": "art#12",
+  "quote": "15% 不疊加",
+  "result": "原文有",
+  "original": "到目前談判完成後的「15%不疊加」",
+  "speaker": "行政院（卓榮泰；鄭麗君作「15%且不疊加」）",
+  "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/57ccb4e9-e592-4755-9b6f-3aaf9b49294c",
+  "note": "台灣英文新聞無法開啟；中時頁無此語"
+ },
+ {
+  "id": "art#13",
+  "quote": "報請行政院核轉立法院審議",
+  "result": "原文有",
+  "original": "經貿辦應於30天內將ART報請行政院核轉立法院審議",
+  "speaker": "記者敘述（依條約締結法第8條）",
+  "url": "https://www.cna.com.tw/news/aipl/202602130234.aspx",
+  "note": "經濟日報同；帛琉前例為李慧芝說明"
+ },
+ {
+  "id": "art#14",
+  "quote": "標準不變",
+  "result": "原文有",
+  "original": "美國產加工用馬鈴薯輸入食安標準不變",
+  "speaker": "行政院（發言人李慧芝），刊於衛福部網站",
+  "url": "https://mohw.gov.tw/cp-16-86211-1.html",
+  "note": "標題用語"
+ },
+ {
+  "id": "art#15",
+  "quote": "發芽怎麼處理",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://mohw.gov.tw/cp-16-86211-1.html",
+  "note": "報告自己的概括語；原文談發芽時整櫃退運/銷燬或封籤後逐顆挑揀"
+ },
+ {
+  "id": "art#16",
+  "quote": "要有東西才能審",
+  "result": "措辭不同",
+  "original": "重點不是在野是否要審查，而是要有東西審",
+  "speaker": "柯文哲",
+  "url": "https://www.cna.com.tw/news/aipl/202602130102.aspx",
+  "note": "內文另作「要有東西進來立法院，讓在野黨審查」"
+ },
+ {
+  "id": "cambodia#17",
+  "quote": "精品代購",
+  "result": "原文有",
+  "original": "透過當鋪業者媒介「柬埔寨精品代購」",
+  "speaker": "刑事警察局",
+  "url": "https://www.ey.gov.tw/File/CA24493B990F6447",
+  "note": "標題「高薪海外精品代購是陷阱！」；囚禁、贖金約220萬均有"
+ },
+ {
+  "id": "cambodia#18",
+  "quote": "9年以上",
+  "result": "原文有",
+  "original": "求處7年6月至9年以上有期徒刑",
+  "speaker": "台中地檢署",
+  "url": "https://udn.com/news/story/7321/9881057",
+  "note": ""
+ },
+ {
+  "id": "chen_imb#19",
+  "quote": "逾 2 年應瞭解原因",
+  "result": "措辭不同",
+  "original": "自檢察官開始偵查之日起已逾二年未能偵查終結者，檢察總長、檢察長應瞭解其原因",
+  "speaker": "法務部（檢察機關妥速辦理刑事案件實施要點第11點）",
+  "url": "https://mojlaw.moj.gov.tw/LawContent.aspx?LSID=FL054792",
+  "note": "起算點為檢察官開始偵查之日，與報告一致"
+ },
+ {
+  "id": "chen_imb#20",
+  "quote": "褫奪公權 6 年",
+  "result": "原文有",
+  "original": "陳歐珀應執行有期徒刑16年，褫奪公權6年",
+  "speaker": "臺北地院",
+  "url": "https://www.judicial.gov.tw/tw/cp-1888-1526086-5a4c0-1.html",
+  "note": ""
+ },
+ {
+  "id": "chen_imb#21",
+  "quote": "約 174 天（媒體報導，173 或 174 天）",
+  "result": "措辭不同",
+  "original": "自檢方6月初偵辦一路被羈押至今174天",
+  "speaker": "記者敘述",
+  "url": "https://news.nextapple.com/local/20251124/205869B69DF0BF037B01482D00BC2CEB",
+  "note": "引語是報告建議寫法；正文174天，側欄另篇作173天"
+ },
+ {
+  "id": "chen_imb#22",
+  "quote": "與 im.B 無關",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://udn.com/news/story/7321/9442079",
+  "note": "只有記者敘述「一度撇清與詐團關聯」「強調從未收受詐團利益」"
+ },
+ {
+  "id": "dpp_chensb#23",
+  "quote": "實質影響力說",
+  "result": "原文有",
+  "original": "法院主張「實質影響力」說",
+  "speaker": "記者敘述（指法院見解）",
+  "url": "https://www.storm.mg/article/126544",
+  "note": "連結實際可開啟"
+ },
+ {
+  "id": "dpp_chensb#24",
+  "quote": "合併執行20年",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.tps.moj.gov.tw/16314/16462/16490/16494/226475",
+  "note": "新聞稿只列罰金2.5億與不法所得，無刑期年數"
+ },
+ {
+  "id": "dpp_chensb#25",
+  "quote": "遭判刑20年定讞",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.tps.moj.gov.tw/16314/16462/16490/16494/226475",
+  "note": "所附檢方新聞稿無此語；聯合報 udn.com/news/story/6656/9243615 導言有「遭判刑20年定讞」"
+ },
+ {
+  "id": "dpp_chensb#26",
+  "quote": "健康狀況不佳需保外",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://udn.com/news/story/6656/9243615",
+  "note": "僅有記者背景敘述保外就醫者多罹重症"
+ },
+ {
+  "id": "dpp_chenzz#27",
+  "quote": "陳致中條款",
+  "result": "原文有",
+  "original": "外界評為「陳致中條款」",
+  "speaker": "外界（記者敘述）",
+  "url": "https://news.tvbs.com.tw/politics/2113861",
+  "note": ""
+ },
+ {
+  "id": "dpp_chenzz#28",
+  "quote": "2008查扣",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.judicial.gov.tw/tw/cp-1888-853666-7389d-1.html",
+  "note": "只有扣案美金299萬餘元沒收，無查扣日期"
+ },
+ {
+  "id": "dpp_chenzz#29",
+  "quote": "判決邏輯有點怪",
+  "result": "措辭不同",
+  "original": "陳致中的判決有點怪…所以這個邏輯有點怪",
+  "speaker": "郭正亮",
+  "url": "https://news.tvbs.com.tw/politics/2113861",
+  "note": "另一篇2107483無此語"
+ },
+ {
+  "id": "dpp_gaozp#30",
+  "quote": "實質影響力說",
+  "result": "原文有",
+  "original": "到底是實質影響力說？還是法定職權說？",
+  "speaker": "許智傑（民進黨立委）",
+  "url": "https://news.pts.org.tw/article/417563",
+  "note": "最高法院林恆吉：並無實質影響力的問題"
+ },
+ {
+  "id": "dpp_gaozp#31",
+  "quote": "政治獻金名義",
+  "result": "原文找不到",
+  "original": "收受政治獻金50萬元",
+  "speaker": "記者敘述",
+  "url": "https://news.pts.org.tw/article/417563",
+  "note": "無「政治獻金名義」"
+ },
+ {
+  "id": "dpp_gaozp#32",
+  "quote": "去年1月",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.cna.com.tw/news/asoc/202307150032.aspx",
+  "note": "中央社作108年1月10日入獄；context所稱鏡週刊未附網址"
+ },
+ {
+  "id": "dpp_gaozp#33",
+  "quote": "高志鵬二度聲請延至1/15入監",
+  "result": "措辭不同",
+  "original": "高8日二度聲請暫緩執行…表明下周二（15日）才要報到",
+  "speaker": "記者敘述",
+  "url": "https://www.storm.mg/article/810031",
+  "note": "context稱是公視用語，但出處為風傳媒；連結實際可開啟"
+ },
+ {
+  "id": "dpp_gaozp#34",
+  "quote": "前幾次判無罪又改判有罪",
+  "result": "措辭不同",
+  "original": "知道以前好幾次判無罪，現在又改判有罪又定讞",
+  "speaker": "鄭寶清（民進黨立委）",
+  "url": "https://news.pts.org.tw/article/417563",
+  "note": ""
+ },
+ {
+  "id": "dpp_gaozp#35",
+  "quote": "審判長與我有嫌隙",
+  "result": "措辭不同",
+  "original": "邵與他有嫌隙而有判決偏頗之虞",
+  "speaker": "高志鵬（記者轉述）",
+  "url": "https://www.cna.com.tw/news/asoc/202307150032.aspx",
+  "note": "非直接引語"
+ },
+ {
+  "id": "dpp_hsufn#36",
+  "quote": "再生瀝青許可證",
+  "result": "原文有",
+  "original": "參與投標者需檢附「再生瀝青許可證」",
+  "speaker": "記者敘述（判決認定）",
+  "url": "https://www.cna.com.tw/news/asoc/202512100273.aspx",
+  "note": "NOWnews 6527949同"
+ },
+ {
+  "id": "dpp_hsufn#37",
+  "quote": "不違背職務",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.nownews.com/news/6763629",
+  "note": "所附NOWnews無；但中央社202512100273有「依不違背職務收賄罪，判刑6年」，報告「媒體未明寫」不正確"
+ },
+ {
+  "id": "dpp_hsufn#38",
+  "quote": "一審18年",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.nownews.com/news/6763629",
+  "note": "所附頁無；NOWnews 6527949有「一審台北地院…重判18年刑」"
+ },
+ {
+  "id": "dpp_hsufn#39",
+  "quote": "通知發監",
+  "result": "原文找不到",
+  "original": "已通知檢方啟動防逃機制",
+  "speaker": "記者敘述",
+  "url": "https://www.nownews.com/news/6763629",
+  "note": "中央社亦無「通知發監」"
+ },
+ {
+  "id": "dpp_hsufn#40",
+  "quote": "纏訟近 20 年",
+  "result": "措辭不同",
+  "original": "歷經近20年的漫長審理",
+  "speaker": "記者敘述",
+  "url": "https://www.nownews.com/news/6763629",
+  "note": "中央社作「自一審繫屬日起已逾8年」"
+ },
+ {
+  "id": "dpp_linzl#41",
+  "quote": "前縣議員",
+  "result": "原文找不到",
+  "original": "無黨籍雲林縣議員林哲凌",
+  "speaker": "記者敘述",
+  "url": "https://newtalk.tw/news/view/2026-05-08/1034094",
+  "note": "原文稱現任縣議員"
+ },
+ {
+  "id": "dpp_linzl#42",
+  "quote": "是土地開發佣金",
+  "result": "措辭不同",
+  "original": "400萬元是土地開發仲介佣金或分潤，並不是賄款",
+  "speaker": "林哲凌（辯詞）",
+  "url": "https://udn.com/news/story/7321/9488249",
+  "note": "法院未採信"
+ },
+ {
+  "id": "dpp_qiull#43",
+  "quote": "判決與民間觀感有落差",
+  "result": "措辭不同",
+  "original": "和民間的期待落差太大",
+  "speaker": "台南市議會國民黨團發言人蔡育輝",
+  "url": "https://udn.com/news/story/6656/9691268",
+  "note": "另作「與民間期待有嚴重落差」；9329518無"
+ },
+ {
+  "id": "dpp_wunr#44",
+  "quote": "只租不售",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://udn.com/news/story/6656/9543493",
+  "note": "聯合報只寫販賣台糖土地給春龍；台灣英文新聞無法開啟"
+ },
+ {
+  "id": "dpp_wunr#45",
+  "quote": "圖利春龍公司",
+  "result": "措辭不同",
+  "original": "賤賣土地給春龍公司，被依背信罪判刑九月確定",
+  "speaker": "記者敘述",
+  "url": "https://udn.com/news/story/6656/9544469",
+  "note": "無「圖利」二字"
+ },
+ {
+  "id": "dpp_wunr#46",
+  "quote": "月還 5 萬",
+  "result": "原文有",
+  "original": "月還5萬連利息都不夠根本是特權",
+  "speaker": "國民黨團（洪孟楷等）",
+  "url": "https://udn.com/news/story/6656/9905362",
+  "note": "9903576：民眾黨洪毓祥稱吳乃仁聲稱每月還款5萬；自由時報無法開啟"
+ },
+ {
+  "id": "dpp_wunr#47",
+  "quote": "4人共同負擔",
+  "result": "原文找不到",
+  "original": "台糖對吳乃仁等人的債權是一點七億元",
+  "speaker": "記者敘述",
+  "url": "https://udn.com/news/story/6656/9601500",
+  "note": ""
+ },
+ {
+  "id": "dpp_wunr#48",
+  "quote": "約5,000萬",
+  "result": "原文找不到",
+  "original": "台糖僅受償三九七六萬多元",
+  "speaker": "台中地院",
+  "url": "https://udn.com/news/story/6656/9601500",
+  "note": "吳本人執行七五○萬多元"
+ },
+ {
+  "id": "dpp_wunr#49",
+  "quote": "6/11至6/22",
+  "result": "原文有",
+  "original": "六月十一日裁定管收…六月廿二日釋放吳乃仁，吳在看守所待十二天",
+  "speaker": "記者敘述",
+  "url": "https://udn.com/news/story/6656/9601500",
+  "note": "數字寫法不同不計"
+ },
+ {
+  "id": "dpp_wunr#50",
+  "quote": "判決是冤獄",
+  "result": "措辭不同",
+  "original": "怒斥判決根本就是冤獄",
+  "speaker": "賴清德等人（2013/3/24記者會）",
+  "url": "https://newtalk.tw/news/view/2026-06-03/1039053",
+  "note": "台灣英文新聞無法開啟"
+ },
+ {
+  "id": "dpp_wunr#51",
+  "quote": "司法雙標",
+  "result": "原文有",
+  "original": "有媒體報導指台中地院處理吳乃仁案司法雙標",
+  "speaker": "媒體報導；台中地院澄清絕無雙標",
+  "url": "https://www.mirrormedia.mg/story/20260806-167inv-115633",
+  "note": ""
+ },
+ {
+  "id": "du_liu#52",
+  "quote": "徐巧芯涉潛艦、回扣",
+  "result": "措辭不同",
+  "original": "指控徐巧芯涉及潛艦聲紋、收受回饋及內線交易等案",
+  "speaker": "杜秉澄",
+  "url": "https://www.cna.com.tw/news/asoc/202406110041.aspx",
+  "note": "原文為「回饋」非「回扣」；鏡週刊頁杜稱「潛艦、回扣、股票…不敢講」"
+ },
+ {
+  "id": "egg#53",
+  "quote": "只辦小官",
+  "result": "措辭不同",
+  "original": "大案小辦…最終推給小公務員、高官卻沒問題",
+  "speaker": "徐巧芯",
+  "url": "https://udn.com/news/story/6656/8970207",
+  "note": "張啓楷「抓小放大、辦民不辦官」；中時頁無「只辦小官」"
+ },
+ {
+  "id": "egg#54",
+  "quote": "過期蛋銷毀",
+  "result": "措辭不同",
+  "original": "農業部…始指示畜產會辦理銷毀作業",
+  "speaker": "監察院調查報告",
+  "url": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/67568",
+  "note": "原文用「逾期」；5,429萬餘顆與5,772萬顆數字均有"
+ },
+ {
+  "id": "egg#55",
+  "quote": "官員圖利超思",
+  "result": "原文找不到",
+  "original": "被控圖利的官員均查無不法犯罪實據",
+  "speaker": "記者敘述（北檢結果）",
+  "url": "https://www.cna.com.tw/news/aipl/202508290090.aspx",
+  "note": "自由時報4420573無法開啟；聯合報8970207亦無"
+ },
+ {
+  "id": "egg#56",
+  "quote": "無獨厚超思",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.cna.com.tw/news/aipl/202508290090.aspx",
+  "note": "聯合報8968985無法開啟；桃園市府頁無"
+ },
+ {
+  "id": "fee_cyj#57",
+  "quote": "未查到羈押",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://judgment.judicial.gov.tw/FILES/TPHM/114%2c%e6%8a%97%2c2227%2c20250912%2c1.pdf",
+  "note": "為報告舊卡片用語；裁定撤銷原裁定、陳怡君100萬具保停止羈押"
+ },
+ {
+  "id": "fee_cyj#58",
+  "quote": "立法委員補助費用",
+  "result": "原文有",
+  "original": "立法院應每年以公務預算編列立法委員補助費用",
+  "speaker": "中央社記者敘述",
+  "url": "https://www.cna.com.tw/news/aipl/202601300341.aspx",
+  "note": "117/2/1施行"
+ },
+ {
+  "id": "fee_cyj#59",
+  "quote": "以加薪之名行除罪化之實",
+  "result": "措辭不同",
+  "original": "藍白推動修法是以助理加薪之名行除罪化之實",
+  "speaker": "綠營（未寫明民進黨團）",
+  "url": "https://wantrich.chinatimes.com/news/20260131900114-420501",
+  "note": "多「助理」二字；連結實際可開啟；中央社作民進黨立委批「掛羊頭賣狗肉」"
+ },
+ {
+  "id": "fee_cyj#60",
+  "quote": "錢都是公用",
+  "result": "措辭不同",
+  "original": "錢沒有進私人口袋，都是「公用」",
+  "speaker": "張惠霖（應為，主語略含糊）",
+  "url": "https://udn.com/news/story/7321/9629793",
+  "note": "9260244無"
+ },
+ {
+  "id": "fee_cyj#61",
+  "quote": "認罪是為了交保",
+  "result": "措辭不同",
+  "original": "先前是想要交保，才會說違心之論",
+  "speaker": "張惠霖",
+  "url": "https://udn.com/news/story/7321/9629793",
+  "note": "摘要作「當初是想交保才認罪」；裁定、今周刊無"
+ },
+ {
+  "id": "fee_czy#62",
+  "quote": "立法委員補助費用",
+  "result": "原文有",
+  "original": "立法院應每年以公務預算編列立法委員補助費用",
+  "speaker": "中央社記者敘述",
+  "url": "https://www.cna.com.tw/news/aipl/202601300341.aspx",
+  "note": "117/2/1施行"
+ },
+ {
+  "id": "fee_czy#63",
+  "quote": "以加薪之名行除罪化之實",
+  "result": "措辭不同",
+  "original": "藍白推動修法是以助理加薪之名行除罪化之實",
+  "speaker": "綠營（未寫明民進黨團）",
+  "url": "https://wantrich.chinatimes.com/news/20260131900114-420501",
+  "note": "多「助理」二字；連結實際可開啟；中央社作民進黨立委批「掛羊頭賣狗肉」"
+ },
+ {
+  "id": "fee_czy#64",
+  "quote": "選舉期間出動國家機器、司法追殺",
+  "result": "措辭不同",
+  "original": "出動國家機器…讓國民黨年輕政治工作者面臨司法追殺",
+  "speaker": "鄭麗文",
+  "url": "https://news.ltn.com.tw/news/politics/breakingnews/5625688",
+  "note": "導言「選舉期間動用國家機器、司法打壓」；1774687無法開啟"
+ },
+ {
+  "id": "fee_hst#65",
+  "quote": "立法委員補助費用",
+  "result": "原文有",
+  "original": "立法院應每年以公務預算編列立法委員補助費用",
+  "speaker": "中央社記者敘述",
+  "url": "https://www.cna.com.tw/news/aipl/202601300341.aspx",
+  "note": "117/2/1施行"
+ },
+ {
+  "id": "fee_hst#66",
+  "quote": "以加薪之名行除罪化之實",
+  "result": "措辭不同",
+  "original": "藍白推動修法是以助理加薪之名行除罪化之實",
+  "speaker": "綠營（未寫明民進黨團）",
+  "url": "https://wantrich.chinatimes.com/news/20260131900114-420501",
+  "note": "多「助理」二字；連結實際可開啟；中央社作民進黨立委批「掛羊頭賣狗肉」"
+ },
+ {
+  "id": "fee_hst#67",
+  "quote": "2年緩刑",
+  "result": "原文找不到",
+  "original": "判二年徒刑，褫奪公權三年，緩刑五年定讞",
+  "speaker": "記者敘述",
+  "url": "https://udn.com/news/story/7321/9586756",
+  "note": "2年是徒刑，緩刑為5年"
+ },
+ {
+  "id": "fee_hst#68",
+  "quote": "藍綠助理費案判得不一樣",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://udn.com/news/story/7321/9585764",
+  "note": "9585764、9602826無；自由時報1774687無法開啟"
+ },
+ {
+  "id": "fee_kha#69",
+  "quote": "實質補助、彈性勻用",
+  "result": "原文有",
+  "original": "屬「實質補助、彈性勻用」",
+  "speaker": "記者轉述高院二審理由",
+  "url": "https://udn.com/news/story/124151/9207658",
+  "note": "台灣英文新聞無法開啟；9207341無"
+ },
+ {
+  "id": "fee_kha#70",
+  "quote": "立法委員補助費用",
+  "result": "原文有",
+  "original": "立法院應每年以公務預算編列立法委員補助費用",
+  "speaker": "中央社記者敘述",
+  "url": "https://www.cna.com.tw/news/aipl/202601300341.aspx",
+  "note": "117/2/1施行"
+ },
+ {
+  "id": "fee_kha#71",
+  "quote": "以加薪之名行除罪化之實",
+  "result": "措辭不同",
+  "original": "藍白推動修法是以助理加薪之名行除罪化之實",
+  "speaker": "綠營（未寫明民進黨團）",
+  "url": "https://wantrich.chinatimes.com/news/20260131900114-420501",
+  "note": "多「助理」二字；連結實際可開啟；中央社作民進黨立委批「掛羊頭賣狗肉」"
+ },
+ {
+  "id": "fee_kha#72",
+  "quote": "約1年5個月",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://udn.com/news/story/6656/9243754",
+  "note": "原文只有日期（113/7/26停職、12/17同意復職），未寫期間長度"
+ },
+ {
+  "id": "fee_kha#73",
+  "quote": "重返民眾黨？",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://newtalk.tw/news/view/2026-01-06/1013347",
+  "note": "司法院新聞稿與新頭殼頁均未提黨籍"
+ },
+ {
+  "id": "fee_kha#74",
+  "quote": "事件時民眾黨，現無黨籍",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://newtalk.tw/news/view/2026-01-06/1013347",
+  "note": "司法院新聞稿與新頭殼頁均未提黨籍"
+ },
+ {
+  "id": "fee_kha#75",
+  "quote": "沒有一毛錢進到口袋",
+  "result": "措辭不同",
+  "original": "沒貪污、沒任何一毛錢進到口袋",
+  "speaker": "高虹安（記者轉述）",
+  "url": "https://www.cna.com.tw/news/asoc/202512160085.aspx",
+  "note": ""
+ },
+ {
+  "id": "fee_kha#76",
+  "quote": "法官迴護、替助理費除罪",
+  "result": "措辭不同",
+  "original": "對於高虹安多所迴護…為陳玉珍試辦貪污助理費除罪",
+  "speaker": "律師黃帝穎",
+  "url": "https://tw.news.yahoo.com/%E9%AB%98%E8%99%B9%E5%AE%89%E4%BA%8C%E5%AF%A9%E6%94%B9%E5%88%A4%E8%B2%AA%E6%B1%A1%E7%84%A1%E7%BD%AA-%E5%BE%8B%E5%B8%AB-%E7%82%BA%E9%99%B3%E7%8E%89%E7%8F%8D%E8%A9%A6%E8%BE%A6%E5%8A%A9%E7%90%86%E8%B2%BB%E9%99%A4%E7%BD%AA-033400892.html",
+  "note": "聯合報9207341僅「不少人…質疑法官因政黨顏色而有不同見解」"
+ },
+ {
+  "id": "fee_ldh#77",
+  "quote": "政治干預司法、司法干預初選",
+  "result": "原文找不到",
+  "original": "只會顯得國民黨想用政治介入司法案件",
+  "speaker": "台南市議會民進黨團",
+  "url": "https://www.worldjournal.com/wj/story/121218/8829633",
+  "note": "amp網址被擋，改開非amp版；台灣英文新聞無法開啟；未見林岱樺此語"
+ },
+ {
+  "id": "fee_ldh#78",
+  "quote": "立法委員補助費用",
+  "result": "原文有",
+  "original": "立法院應每年以公務預算編列立法委員補助費用",
+  "speaker": "中央社記者敘述",
+  "url": "https://www.cna.com.tw/news/aipl/202601300341.aspx",
+  "note": "117/2/1施行"
+ },
+ {
+  "id": "fee_ldh#79",
+  "quote": "以加薪之名行除罪化之實",
+  "result": "措辭不同",
+  "original": "藍白推動修法是以助理加薪之名行除罪化之實",
+  "speaker": "綠營（未寫明民進黨團）",
+  "url": "https://wantrich.chinatimes.com/news/20260131900114-420501",
+  "note": "多「助理」二字；連結實際可開啟；中央社作民進黨立委批「掛羊頭賣狗肉」"
+ },
+ {
+  "id": "fee_ldh#80",
+  "quote": "釋煌基（洪正威）",
+  "result": "原文有",
+  "original": "通法寺住持釋煌基（俗名洪正威）",
+  "speaker": "記者敘述",
+  "url": "https://tw.news.yahoo.com/%E6%9E%97%E5%B2%B1%E6%A8%BA%E6%B6%89%E8%B2%AA%E6%A1%88%E8%B5%B7%E8%A8%B4%E8%83%9E%E5%BC%9F%E7%AD%894%E4%BA%BA%E7%A7%BB%E5%AF%A9%E6%B3%95%E9%99%A2%E5%85%A8%E4%BA%A4%E4%BF%9D-160714730.html",
+  "note": "公視作「釋煌智」"
+ },
+ {
+  "id": "fee_ldh#81",
+  "quote": "公益侵占",
+  "result": "原文有",
+  "original": "依公益侵占罪起訴",
+  "speaker": "記者敘述",
+  "url": "https://tw.news.yahoo.com/%E6%9E%97%E5%B2%B1%E6%A8%BA%E6%B6%89%E8%B2%AA%E6%A1%88%E8%B5%B7%E8%A8%B4%E8%83%9E%E5%BC%9F%E7%AD%894%E4%BA%BA%E7%A7%BB%E5%AF%A9%E6%B3%95%E9%99%A2%E5%85%A8%E4%BA%A4%E4%BF%9D-160714730.html",
+  "note": "公視無此詞"
+ },
+ {
+  "id": "fee_ldh#82",
+  "quote": "起訴書刻意漏列有利證據",
+  "result": "措辭不同",
+  "original": "起訴書刻意漏列諸多有利的證據",
+  "speaker": "林岱樺（聲明）",
+  "url": "https://news.tvbs.com.tw/politics/3017349",
+  "note": ""
+ },
+ {
+  "id": "fee_ldh#83",
+  "quote": "林岱樺 4 個月起訴、林宜瑾 10 個月沒進度",
+  "result": "措辭不同",
+  "original": "林岱樺短短4個月起訴…全案至今過了10個月，還沒進度",
+  "speaker": "台南市議會國民黨團書記長林燕祝",
+  "url": "https://www.worldjournal.com/wj/story/121218/8829633",
+  "note": "聯合報9603945無"
+ },
+ {
+  "id": "fee_lyj#84",
+  "quote": "立法委員補助費用",
+  "result": "原文有",
+  "original": "立法院應每年以公務預算編列立法委員補助費用",
+  "speaker": "中央社記者敘述",
+  "url": "https://www.cna.com.tw/news/aipl/202601300341.aspx",
+  "note": "117/2/1施行"
+ },
+ {
+  "id": "fee_lyj#85",
+  "quote": "以加薪之名行除罪化之實",
+  "result": "措辭不同",
+  "original": "藍白推動修法是以助理加薪之名行除罪化之實",
+  "speaker": "綠營（未寫明民進黨團）",
+  "url": "https://wantrich.chinatimes.com/news/20260131900114-420501",
+  "note": "多「助理」二字；連結實際可開啟；中央社作民進黨立委批「掛羊頭賣狗肉」"
+ },
+ {
+  "id": "fee_lyj#86",
+  "quote": "超過1412萬",
+  "result": "原文有",
+  "original": "助理費超過1412萬元",
+  "speaker": "檢方（記者轉述）",
+  "url": "https://news.pts.org.tw/article/815860",
+  "note": "天地傳媒、聯合報作判決認定1412萬7388元"
+ },
+ {
+  "id": "fee_lyj#87",
+  "quote": "橫跨6屆",
+  "result": "原文有",
+  "original": "橫跨6屆 賴總統嫡系立委林宜瑾詐領助理費判7年",
+  "speaker": "聯合報標題",
+  "url": "https://udn.com/news/story/7321/9603945",
+  "note": ""
+ },
+ {
+  "id": "fee_lyj#88",
+  "quote": "黃姓女助理",
+  "result": "原文有",
+  "original": "依偽證罪起訴前黃姓女助理",
+  "speaker": "記者敘述",
+  "url": "https://www.cna.com.tw/news/asoc/202602090253.aspx",
+  "note": "ETtoday未開"
+ },
+ {
+  "id": "fee_lyj#89",
+  "quote": "助理費是民代共業，用在服務處",
+  "result": "措辭不同",
+  "original": "中央及地方民代為服務選民，服務處開銷很大",
+  "speaker": "林宜瑾的律師",
+  "url": "https://udn.com/news/story/7321/9602826",
+  "note": "無「共業」；林宜瑾本人稱服務處開銷大、薪水無法支應"
+ },
+ {
+  "id": "fee_lyj#90",
+  "quote": "同黨不同命",
+  "result": "原文有",
+  "original": "真是同黨不同命",
+  "speaker": "台南市議會國民黨團",
+  "url": "https://www.worldjournal.com/wj/story/121218/8829633",
+  "note": "amp版被擋，改開非amp版"
+ },
+ {
+  "id": "fee_rlx#91",
+  "quote": "起訴時已羈押 2 個月",
+  "result": "無出處",
+  "original": "羈押近2個月後，檢方11日偵查終結",
+  "speaker": "（另案）",
+  "url": "https://news.pts.org.tw/article/580466",
+  "note": "搜得相近語句屬嘉義市議員戴寧案（2022/5），非冉齡軒；冉齡軒報導未見羈押"
+ },
+ {
+  "id": "fee_rlx#92",
+  "quote": "立法委員補助費用",
+  "result": "原文有",
+  "original": "立法院應每年以公務預算編列立法委員補助費用",
+  "speaker": "中央社記者敘述",
+  "url": "https://www.cna.com.tw/news/aipl/202601300341.aspx",
+  "note": "117/2/1施行"
+ },
+ {
+  "id": "fee_rlx#93",
+  "quote": "以加薪之名行除罪化之實",
+  "result": "措辭不同",
+  "original": "藍白推動修法是以助理加薪之名行除罪化之實",
+  "speaker": "綠營（未寫明民進黨團）",
+  "url": "https://wantrich.chinatimes.com/news/20260131900114-420501",
+  "note": "多「助理」二字；連結實際可開啟；中央社作民進黨立委批「掛羊頭賣狗肉」"
+ },
+ {
+  "id": "fee_rlx#94",
+  "quote": "前台中市議員（第3屆）",
+  "result": "措辭不同",
+  "original": "台中市前議員冉齡軒…擔任台中市議會第3屆議員",
+  "speaker": "記者敘述",
+  "url": "https://udn.com/news/story/7321/9631231",
+  "note": "詞序不同，意思相同"
+ },
+ {
+  "id": "fee_rlx#95",
+  "quote": "助理費是大水庫，議員可自行分配",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://www.cna.com.tw/news/asoc/202607160087.aspx",
+  "note": "中央社、聯合報9207341無；自由時報4122613無法開啟"
+ },
+ {
+  "id": "fee_rlx#96",
+  "quote": "彈性勻用",
+  "result": "原文找不到",
+  "original": "",
+  "speaker": "",
+  "url": "https://udn.com/news/story/6656/9207341",
+  "note": "所附頁無；聯合報124151/9207658有「實質補助、彈性勻用」"
+ },
+ {
+  "id": "fee_tsh#97",
+  "quote": "約 4 年司法程序",
+  "result": "措辭不同",
+  "original": "歷經四年司法糾纏",
+  "speaker": "蔡淑惠（記者轉述）",
+  "url": "https://udn.com/news/story/7326/9552661",
+  "note": "聯合報作2021年搜索，自由時報作2011年"
+ }
+]

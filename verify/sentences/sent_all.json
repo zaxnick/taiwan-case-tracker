@@ -1,0 +1,5184 @@
+[
+ {
+  "id": "ace.P0",
+  "slug": "ace",
+  "kind": "P",
+  "text": "潘奕彰（交易所創辦人）：被告；一審中",
+  "sources": [
+   "中央社：ACE 王牌交易所起訴 32 人 https://www.cna.com.tw/news/asoc/202404260055.aspx"
+  ]
+ },
+ {
+  "id": "ace.P1",
+  "slug": "ace",
+  "kind": "P",
+  "text": "王晨桓（律師）：被告；認罪大部分；交保",
+  "sources": [
+   "中央社：ACE 王牌交易所起訴 32 人 https://www.cna.com.tw/news/asoc/202404260055.aspx",
+   "數位時代：王晨桓保金增至 800 萬、除藏匿人犯外認罪 https://www.bnext.com.tw/article/87790/ace-emporary-manager-was-rejected-by-court"
+  ]
+ },
+ {
+  "id": "ace.C2",
+  "slug": "ace",
+  "kind": "C",
+  "text": "案情：檢方指他們發行沒有實際用途的虛擬幣，在自家交易所上架並操縱價格。",
+  "sources": [
+   "中央社：ACE 王牌交易所起訴 32 人 https://www.cna.com.tw/news/asoc/202404260055.aspx"
+  ]
+ },
+ {
+  "id": "ace.C3",
+  "slug": "ace",
+  "kind": "C",
+  "text": "律師角色：檢方指王晨桓扮演「軍師」、洩漏偵查秘密，求刑 12 年以上；他除藏匿人犯外，其餘指控都認罪。",
+  "sources": [
+   "中央社：ACE 王牌交易所起訴 32 人 https://www.cna.com.tw/news/asoc/202404260055.aspx",
+   "數位時代：王晨桓保金增至 800 萬、除藏匿人犯外認罪 https://www.bnext.com.tw/article/87790/ace-emporary-manager-was-rejected-by-court"
+  ]
+ },
+ {
+  "id": "ace.C4",
+  "slug": "ace",
+  "kind": "C",
+  "text": "監理：金管會對 ACE 裁罰，指客戶審查、交易監控等缺失。",
+  "sources": [
+   "數位時代：金管會首例裁罰 ACE 152 萬 https://www.bnext.com.tw/article/88141/taiwan-fsc-vasp-first-penalty"
+  ]
+ },
+ {
+  "id": "ai_voice.P5",
+  "slug": "ai_voice",
+  "kind": "P",
+  "text": "黃建豪（主嫌）：被告；羈押中",
+  "sources": [
+   "公視：AI 變聲愛情詐騙起訴 57 人 https://news.pts.org.tw/article/825232",
+   "ETtoday：黃建豪續押、許湘綺 200 萬交保 https://www.ettoday.net/news/20260903/3230532.htm"
+  ]
+ },
+ {
+  "id": "ai_voice.P6",
+  "slug": "ai_voice",
+  "kind": "P",
+  "text": "許湘綺（妻）：被告；200 萬交保",
+  "sources": [
+   "公視：AI 變聲愛情詐騙起訴 57 人 https://news.pts.org.tw/article/825232",
+   "ETtoday：黃建豪續押、許湘綺 200 萬交保 https://www.ettoday.net/news/20260903/3230532.htm"
+  ]
+ },
+ {
+  "id": "ai_voice.C7",
+  "slug": "ai_voice",
+  "kind": "C",
+  "text": "目前狀態：2026/9/2 起訴，起訴時黃建豪續押、許湘綺 200 萬交保；一審審理中。",
+  "sources": [
+   "ETtoday：黃建豪續押、許湘綺 200 萬交保 https://www.ettoday.net/news/20260903/3230532.htm"
+  ]
+ },
+ {
+  "id": "ai_voice.C8",
+  "slug": "ai_voice",
+  "kind": "C",
+  "text": "手法：以 AI 變聲冒充公關小姐，誘使被害人買高價商品。",
+  "sources": [
+   "公視：AI 變聲愛情詐騙起訴 57 人 https://news.pts.org.tw/article/825232"
+  ]
+ },
+ {
+  "id": "ai_voice.C9",
+  "slug": "ai_voice",
+  "kind": "C",
+  "text": "報導不一致：起訴報導寫 2022 年起運作，聲押時報導寫 2019 年起；以起訴書為準。",
+  "sources": [
+   "公視：AI 變聲愛情詐騙起訴 57 人 https://news.pts.org.tw/article/825232",
+   "聯合報：聲押時報導集團自 2019 年起運作 https://udn.com/news/story/124490/9501461"
+  ]
+ },
+ {
+  "id": "ai_voice.C10",
+  "slug": "ai_voice",
+  "kind": "C",
+  "text": "另案：詐團內部的性虐懲罰由警方另案偵辦。",
+  "sources": [
+   "自由時報：詐團內部懲罰另案偵辦 https://news.ltn.com.tw/news/Taipei/breakingnews/5560408"
+  ]
+ },
+ {
+  "id": "art.P11",
+  "slug": "art",
+  "kind": "P",
+  "text": "賴清德（總統）：宣布協定成果，籲立院儘速通過；—",
+  "sources": [
+   "自由時報：賴總統 2/13 籲儘速送立院（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/news/politics/breakingnews/5342410"
+  ]
+ },
+ {
+  "id": "art.P12",
+  "slug": "art",
+  "kind": "P",
+  "text": "卓榮泰（行政院長）：稱馬鈴薯逐顆檢查；盼完整通過；—",
+  "sources": [
+   "中時：逐顆檢驗爭議（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20260424900042-420301"
+  ]
+ },
+ {
+  "id": "art.P13",
+  "slug": "art",
+  "kind": "P",
+  "text": "鄭麗君（行政院副院長）：率團談判；稱待美方確認後送國會；—",
+  "sources": [
+   "中央社：待與美方確認後送國會 https://www.cna.com.tw/news/aipl/202602240042.aspx"
+  ]
+ },
+ {
+  "id": "art.P14",
+  "slug": "art",
+  "kind": "P",
+  "text": "李慧芝（行政院發言人）：解釋 30 天期限、逐顆說法；—",
+  "sources": [
+   "經濟日報：政院解釋 30 天、帛琉協定前例 https://money.udn.com/money/story/7307/9361099",
+   "世界日報：抽驗率爭議、逐顆定調 https://www.worldjournal.com/wj/story/121220/9799868"
+  ]
+ },
+ {
+  "id": "art.P15",
+  "slug": "art",
+  "kind": "P",
+  "text": "石崇良（衛福部長）：美牛品項與萊劑標準；新標準未預告",
+  "sources": [
+   "衛福部：美牛四大不變 https://mohw.gov.tw/cp-7396-85455-1.html"
+  ]
+ },
+ {
+  "id": "art.P16",
+  "slug": "art",
+  "kind": "P",
+  "text": "陳駿季（農業部長）：馬鈴薯檢疫條件；已實施",
+  "sources": [
+   "衛福部（轉行政院）：馬鈴薯標準不變 https://mohw.gov.tw/cp-16-86211-1.html"
+  ]
+ },
+ {
+  "id": "art.P17",
+  "slug": "art",
+  "kind": "P",
+  "text": "胡忠一（農業部次長）：稱加工用馬鈴薯抽檢約 60%；—",
+  "sources": [
+   "關鍵評論網：立委質詢、7 月進口 https://www.thenewslens.com/article/266941"
+  ]
+ },
+ {
+  "id": "art.P18",
+  "slug": "art",
+  "kind": "P",
+  "text": "柯文哲（民眾黨創黨主席）：「要有東西才能審」；—",
+  "sources": [
+   "中央社：柯文哲籲儘速送立院 https://www.cna.com.tw/news/aipl/202602130102.aspx"
+  ]
+ },
+ {
+  "id": "art.P19",
+  "slug": "art",
+  "kind": "P",
+  "text": "黃國昌（民眾黨主席）：批食安態度大轉彎；—",
+  "sources": [
+   "聯合報：黃國昌批評 https://udn.com/news/story/123025/9328522"
+  ]
+ },
+ {
+  "id": "art.P20",
+  "slug": "art",
+  "kind": "P",
+  "text": "林沛祥（國民黨團書記長）：要求產業衝擊評估；—",
+  "sources": [
+   "央廣：藍白要求產業衝擊評估（原連結失效，依 2026/12/7 審查） https://today.line.me/tw/v3/article/aG8mpBW"
+  ]
+ },
+ {
+  "id": "art.P21",
+  "slug": "art",
+  "kind": "P",
+  "text": "施俊吉（前行政院副院長）：批關稅下降靠美國法院不是談判；—",
+  "sources": [
+   "聯合報：122 條款被判失效、施俊吉評論 https://udn.com/news/story/6656/9490796"
+  ]
+ },
+ {
+  "id": "art.C22",
+  "slug": "art",
+  "kind": "C",
+  "text": "協定：2026/2/13 簽署。政府稱取得 15% 不疊加與 232 最優惠待遇；台灣承諾開放美牛絞肉與心、肝、腎，萊劑對齊 Codex，2025–2029 年對美採購合計 848 億美元：液化天然氣與原油 444 億、電力與電網等設備 252 億、民航機及引擎 152 億。附件三寫 TECRO 透過指定代表「促成」特定企業採購，第 6.2 條寫依附件三「將採購」，並受台方國內法限制；協定未使用「拘束力」字樣，附件屬協定一部分（第 7.",
+  "sources": [
+   "行政院：協定簽署新聞稿 https://www.ey.gov.tw/Page/9277F759E41CCD91/57ccb4e9-e592-4755-9b6f-3aaf9b49294c",
+   "USTR：台美對等貿易協定全文（附件三 Expanded Procurement and Purchases、第 6.2、7.2 條） https://ustr.gov/sites/default/files/files/Press/Releases/2026/AIT-TECRO%20ART%20sanitized.pdf",
+   "關鍵評論網（中央社）：政院稱由國營事業依原定採購規劃自美採購 https://www.thenewslens.com/article/264748"
+  ]
+ },
+ {
+  "id": "art.C23",
+  "slug": "art",
+  "kind": "C",
+  "text": "出入：一週後美國最高法院判 IEEPA 對等關稅違法，美方改用 122 條款，之後 122 條款關稅又被判失效，15% 的談判基礎已改變。政府原說「儘速」送立院，後改稱待美方通知，至 4/10 仍未送審。",
+  "sources": [
+   "台灣英文新聞：白宮稱 15% 全球關稅與 232 無關 https://www.taiwannews.com.tw/zh/news/6307474",
+   "中時：122 條款 10%→15%（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20260223900043-420201",
+   "聯合報：122 條款被判失效、施俊吉評論 https://udn.com/news/story/6656/9490796"
+  ]
+ },
+ {
+  "id": "art.C24",
+  "slug": "art",
+  "kind": "C",
+  "text": "馬鈴薯：院長說「逐顆檢查」，實際化學檢驗是抽批，法定區間 2%–10%、食藥署稱現階段 2%，政院事後改稱是肉眼檢疫。10 月首批 339 公噸外觀沒發芽，靠抽驗才驗出龍葵鹼超標。",
+  "sources": [
+   "聯合報報導（2026/12/7 核對） https://udn.com/news/story/7266/9458551",
+   "中時：逐顆檢驗爭議（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20260424900042-420301",
+   "世界日報：抽驗率爭議、逐顆定調 https://www.worldjournal.com/wj/story/121220/9799868"
+  ]
+ },
+ {
+  "id": "art.R25",
+  "slug": "art",
+  "kind": "R",
+  "text": "說法「「15% 不疊加」」→ 查核：2/20 最高法院判 IEEPA 關稅違法；美方改用 122 條款全球 10%，宣布升到 15%；122 條款關稅之後又被國際貿易法庭判失效。",
+  "sources": [
+   "行政院：協定簽署新聞稿 https://www.ey.gov.tw/Page/9277F759E41CCD91/57ccb4e9-e592-4755-9b6f-3aaf9b49294c",
+   "台灣英文新聞：白宮稱 15% 全球關稅與 232 無關 https://www.taiwannews.com.tw/zh/news/6307474",
+   "中時：122 條款 10%→15%（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20260223900043-420201"
+  ]
+ },
+ {
+  "id": "art.R26",
+  "slug": "art",
+  "kind": "R",
+  "text": "說法「232 優惠不受影響」→ 查核：白宮回覆：新的全球關稅與 232 條款無關。",
+  "sources": [
+   "關鍵評論網：政院稱 232 不受影響 https://www.thenewslens.com/article/264961",
+   "台灣英文新聞：白宮稱 15% 全球關稅與 232 無關 https://www.taiwannews.com.tw/zh/news/6307474"
+  ]
+ },
+ {
+  "id": "art.R27",
+  "slug": "art",
+  "kind": "R",
+  "text": "說法「「儘速」送立院」→ 查核：3/5 政院改稱待美方通知後再送；4/10 民眾黨團指 ART、MOU 均尚未送審；之後未查到送審紀錄。",
+  "sources": [
+   "自由時報：賴總統 2/13 籲儘速送立院（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/news/politics/breakingnews/5342410",
+   "中央社：李慧芝待美通知 https://www.cna.com.tw/news/aipl/202603050147.aspx",
+   "經濟日報：ART、MOU 尚未送審，民眾黨團提延會（2026/4/10）https://money.udn.com/money/story/5612/9433411"
+  ]
+ },
+ {
+  "id": "art.R28",
+  "slug": "art",
+  "kind": "R",
+  "text": "說法「30 天期限的解釋」→ 查核：條文是「報請行政院核轉立法院審議」；政院舉的帛琉前例，報院後約 2 個月送立院。截至最後確認日 4/10，已超過前例間隔；之後狀態未查到。",
+  "sources": [
+   "經濟日報：政院解釋 30 天、帛琉協定前例 https://money.udn.com/money/story/7307/9361099",
+   "中央社：30 天送立院規定 https://www.cna.com.tw/news/aipl/202602130234.aspx"
+  ]
+ },
+ {
+  "id": "art.R29",
+  "slug": "art",
+  "kind": "R",
+  "text": "說法「馬鈴薯「逐顆檢查」」→ 查核：化學檢驗是抽批，法定 2%–10%、現階段 2%；2025 年查驗批約占報驗 4%；339 公噸外觀無發芽靠抽驗驗出，也顯示抽驗能在邊境攔截。外觀檢疫與化學抽驗是兩種不同檢查。",
+  "sources": [
+   "中時：逐顆檢驗爭議（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20260424900042-420301",
+   "聯合報報導（2026/12/7 核對） https://udn.com/news/story/7266/9458551",
+   "世界日報：抽驗率爭議、逐顆定調 https://www.worldjournal.com/wj/story/121220/9799868"
+  ]
+ },
+ {
+  "id": "art.R30",
+  "slug": "art",
+  "kind": "R",
+  "text": "說法「馬鈴薯「標準不變」」→ 查核：含量標準確實沒變；改變的是「發芽怎麼處理」：從整批退運改為送加工廠剔除。",
+  "sources": [
+   "衛福部（轉行政院）：馬鈴薯標準不變 https://mohw.gov.tw/cp-16-86211-1.html"
+  ]
+ },
+ {
+  "id": "art.R31",
+  "slug": "art",
+  "kind": "R",
+  "text": "說法「美牛敏感部位仍禁止」→ 查核：新品項尚未進口，沒有邊境資料可驗證。",
+  "sources": [
+   "衛福部：美牛四大不變 https://mohw.gov.tw/cp-7396-85455-1.html"
+  ]
+ },
+ {
+  "id": "art.R32",
+  "slug": "art",
+  "kind": "R",
+  "text": "說法「輸美平均關稅降到 12.33%」→ 查核：試算基礎是 IEEPA 關稅，已失效；央行另估美國整體加權平均關稅在判決後下降。",
+  "sources": [
+   "行政院：關稅談判結果專案報告（2026/3/3）https://www.ey.gov.tw/File/50FEFF3BD6265209",
+   "台灣英文新聞：白宮稱 15% 全球關稅與 232 無關 https://www.taiwannews.com.tw/zh/news/6307474",
+   "央行：122 條款對加權平均關稅影響 https://www.cbc.gov.tw/dl-225079-88e2eba2e01c47ad9f4240cd5dc32cd5.html"
+  ]
+ },
+ {
+  "id": "cambodia.P33",
+  "slug": "cambodia",
+  "kind": "P",
+  "text": "蔡男（柬埔寨端成員）：被告；在押",
+  "sources": [
+   "聯合報：誘騙情侶赴柬勒贖、起訴 5 人 https://udn.com/news/story/7321/9881057"
+  ]
+ },
+ {
+  "id": "cambodia.P34",
+  "slug": "cambodia",
+  "kind": "P",
+  "text": "王男（當鋪業者）：媒介；—",
+  "sources": [
+   "刑事警察局新聞資料：柬埔寨誘騙囚禁案 https://www.ey.gov.tw/File/CA24493B990F6447"
+  ]
+ },
+ {
+  "id": "cambodia.C35",
+  "slug": "cambodia",
+  "kind": "C",
+  "text": "目前狀態：起訴 5 人，仍有共犯在逃。",
+  "sources": [
+   "民生電子報：中檢起訴罪名、5 人在押、共犯在逃 https://lifenews.com.tw/616420"
+  ]
+ },
+ {
+  "id": "cambodia.C36",
+  "slug": "cambodia",
+  "kind": "C",
+  "text": "案情：被害人被以「精品代購」名義騙往柬埔寨，遭囚禁逼做詐騙，家人付贖金後才獲釋。",
+  "sources": [
+   "刑事警察局新聞資料：柬埔寨誘騙囚禁案 https://www.ey.gov.tw/File/CA24493B990F6447"
+  ]
+ },
+ {
+  "id": "cambodia.C37",
+  "slug": "cambodia",
+  "kind": "C",
+  "text": "數字更新：刑事局 9 月稱財損約 220 萬、6 人到案，起訴時為 239 萬、5 人；差異原因未公開，可能是到案人數與起訴範圍不同，待起訴書核對。",
+  "sources": [
+   "刑事警察局新聞資料：柬埔寨誘騙囚禁案 https://www.ey.gov.tw/File/CA24493B990F6447",
+   "公視：財損約 239 萬、贖金 5,000 多顆泰達幣 https://news.pts.org.tw/article/836105",
+   "民生電子報：中檢起訴罪名、5 人在押、共犯在逃 https://lifenews.com.tw/616420"
+  ]
+ },
+ {
+  "id": "chen_imb.P38",
+  "slug": "chen_imb",
+  "kind": "P",
+  "text": "陳歐珀（前立委）：被告發人；im.B 部分偵查中；另案一審 16 年",
+  "sources": [
+   "聯合報：陳歐珀 im.B 部分仍偵辦；告發人與揭弊者 https://udn.com/news/story/7321/9442079",
+   "台灣英文新聞：陳歐珀貪污案一審 16 年 https://www.taiwannews.com.tw/zh/news/6339946"
+  ]
+ },
+ {
+  "id": "chen_imb.P39",
+  "slug": "chen_imb",
+  "kind": "P",
+  "text": "徐巧芯、張斯綱（告發人）：告發；—",
+  "sources": [
+   "聯合報：陳歐珀 im.B 部分仍偵辦；告發人與揭弊者 https://udn.com/news/story/7321/9442079"
+  ]
+ },
+ {
+  "id": "chen_imb.C40",
+  "slug": "chen_imb",
+  "kind": "C",
+  "text": "目前狀態：im.B 部分仍由北檢偵辦；他另因收受物流業者賄賂等案，一審判 16 年。",
+  "sources": [
+   "聯合報：陳歐珀 im.B 部分仍偵辦；告發人與揭弊者 https://udn.com/news/story/7321/9442079",
+   "台灣英文新聞：陳歐珀貪污案一審 16 年 https://www.taiwannews.com.tw/zh/news/6339946"
+  ]
+ },
+ {
+  "id": "chen_imb.C41",
+  "slug": "chen_imb",
+  "kind": "C",
+  "text": "告發內容：2023/5 國民黨徐巧芯、張斯綱告發他政治獻金登載不實、疑似貪汙；查扣的筆記本記有與 im.B 主嫌曾耀鋒的金錢往來。",
+  "sources": [
+   "聯合報：陳歐珀 im.B 部分仍偵辦；告發人與揭弊者 https://udn.com/news/story/7321/9442079"
+  ]
+ },
+ {
+  "id": "chen_imb.C42",
+  "slug": "chen_imb",
+  "kind": "C",
+  "text": "黨內處理：民進黨廉政會曾在 2025/3 認為 im.B 部分未涉不法而簽結；這是黨內程序，不是司法結論。",
+  "sources": [
+   "新頭殼：民進黨廉政會 2025/3 簽結陳歐珀 im.B 部分 https://newtalk.tw/news/view/2025-06-04/974441"
+  ]
+ },
+ {
+  "id": "chen_imb.C43",
+  "slug": "chen_imb",
+  "kind": "C",
+  "text": "程序指標：從告發起算已超過 3 年未見偵結公告。法務部規定的「逾 2 年應瞭解原因」是從檢察官開始偵查之日起算，該日期未公開，所以無法確認是否已逾線；只能列為時間偏長，不能據此推論原因。",
+  "sources": [
+   "法務部：檢察官偵查案件逾 2 年應瞭解原因 https://mojlaw.moj.gov.tw/LawContent.aspx?LSID=FL054792"
+  ]
+ },
+ {
+  "id": "chen_imb.R44",
+  "slug": "chen_imb",
+  "kind": "R",
+  "text": "說法「「與 im.B 無關」」→ 查核：查扣筆記本記有與主嫌金錢往來；北檢仍在偵查。",
+  "sources": [
+   "聯合報：陳歐珀 im.B 部分仍偵辦；告發人與揭弊者 https://udn.com/news/story/7321/9442079"
+  ]
+ },
+ {
+  "id": "dpp_chensb.P45",
+  "slug": "dpp_chensb",
+  "kind": "P",
+  "text": "陳水扁（前總統）：合併 20 年；保外就醫中",
+  "sources": [
+   "壹蘋：4案定讞、合併20年、2015保外 https://news.nextapple.com/lifestyle/20240507/94E1600F780B107C0B96F76BE6A3F7D1",
+   "聯合報：保外就醫11年展延43次、五不原則 https://udn.com/news/story/6656/9243615"
+  ]
+ },
+ {
+  "id": "dpp_chensb.P46",
+  "slug": "dpp_chensb",
+  "kind": "P",
+  "text": "吳淑珍（前總統夫人）：17 年 6 月；未查到",
+  "sources": [
+   "CTWANT：四案合併20年、吳淑珍17年6月（原連結失效，依 2026/12/7 審查） https://www.ctwant.com/search/%E9%99%B3%E6%95%8F%E8%96%B0/"
+  ]
+ },
+ {
+  "id": "dpp_chensb.C47",
+  "slug": "dpp_chensb",
+  "kind": "C",
+  "text": "目前狀態：仍為受刑人，保外就醫中（截至 2026/1 報導）。",
+  "sources": [
+   "聯合報：保外就醫11年展延43次、五不原則 https://udn.com/news/story/6656/9243615"
+  ]
+ },
+ {
+  "id": "dpp_chensb.C48",
+  "slug": "dpp_chensb",
+  "kind": "C",
+  "text": "定讞內容：龍潭購地 11 年、陳敏薰買官 8 年 2010/11/11 定讞；另元大併復華 10 年等，合併 20 年。各報導列的第 4 案不同（洗錢或偽證），以判決為準。",
+  "sources": [
+   "大紀元：龍潭11年、陳敏薰8年定讞（2010/11/11） https://www.epochtimes.com/b5/10/11/11/n3081889.htm",
+   "壹蘋：4案定讞、合併20年、2015保外 https://news.nextapple.com/lifestyle/20240507/94E1600F780B107C0B96F76BE6A3F7D1",
+   "CTWANT：四案合併20年、吳淑珍17年6月（原連結失效，依 2026/12/7 審查） https://www.ctwant.com/search/%E9%99%B3%E6%95%8F%E8%96%B0/"
+  ]
+ },
+ {
+  "id": "dpp_chensb.C49",
+  "slug": "dpp_chensb",
+  "kind": "C",
+  "text": "免訴：國務機要費案因 2022 年會計法修正除罪而免訴；陳敏薰案洗錢部分因追訴權時效完成免訴確定。",
+  "sources": [
+   "關鍵評論網：國務機要費案免訴確定（會計法修正） https://www.thenewslens.com/article/161533",
+   "Yahoo：陳敏薰案洗錢部分免訴確定（原連結失效，依 2026/12/7 審查） https://tw.news.yahoo.com/%E9%99%B3%E6%95%8F%E8%96%B0%E8%B2%B7%E5%AE%98%E6%A1%88%E5%BB%B6%E7%87%9216%E5%B9%B4-%E9%99%B3%E6%B0%B4%E6%89%81%E6%B4%97%E9%8C%A2%E7%BD%AA-%E8%BF%BD%E8%A8%B4%E6%AC%8A%E5%B7%B2%E6%B6%88%E6%BB%85-%E5%85%8D%E8%A8%B4%E7%A2%BA%E5%AE%9A-130836096.html"
+  ]
+ },
+ {
+  "id": "dpp_chensb.C50",
+  "slug": "dpp_chensb",
+  "kind": "C",
+  "text": "保外爭議：中監訂「五不」原則，2026/1 主持節目被認定違規而喊停。",
+  "sources": [
+   "聯合報：保外就醫11年展延43次、五不原則 https://udn.com/news/story/6656/9243615"
+  ]
+ },
+ {
+  "id": "dpp_chensb.R51",
+  "slug": "dpp_chensb",
+  "kind": "R",
+  "text": "說法「「健康狀況不佳需保外」」→ 查核：展延 43 次屬實；同期主持廣播、受訪等多次被質疑違反五不。",
+  "sources": [
+   "聯合報：保外就醫11年展延43次、五不原則 https://udn.com/news/story/6656/9243615"
+  ]
+ },
+ {
+  "id": "dpp_chenzz.P52",
+  "slug": "dpp_chenzz",
+  "kind": "P",
+  "text": "陳致中（前高雄市議員）：洗錢 1 年；2024/2 假釋",
+  "sources": [
+   "中央社：陳致中洗錢1年定讞、議會解職說明（2023/4/26） https://www.cna.com.tw/news/asoc/202304260311.aspx",
+   "台灣英文新聞（轉中央社）：陳致中合併1年2月、2024/2/6假釋 https://www.taiwannews.com.tw/zh/news/5092367"
+  ]
+ },
+ {
+  "id": "dpp_chenzz.P53",
+  "slug": "dpp_chenzz",
+  "kind": "P",
+  "text": "黃睿靚（陳致中妻）：10 月、併科罰金 100 萬，緩刑 4 年（須向公庫支付 100 萬）；緩刑",
+  "sources": [
+   "最高法院111年度台上字第4948號刑事判決（112/4/26宣判）新聞稿（2026/12/7 核對） https://www.judicial.gov.tw/tw/cp-1888-853666-7389d-1.html",
+   "中央社：陳致中洗錢1年定讞、議會解職說明（2023/4/26） https://www.cna.com.tw/news/asoc/202304260311.aspx"
+  ]
+ },
+ {
+  "id": "dpp_chenzz.C54",
+  "slug": "dpp_chenzz",
+  "kind": "C",
+  "text": "目前狀態：2024/2/6 假釋出獄。",
+  "sources": [
+   "台灣英文新聞（轉中央社）：陳致中合併1年2月、2024/2/6假釋 https://www.taiwannews.com.tw/zh/news/5092367"
+  ]
+ },
+ {
+  "id": "dpp_chenzz.C55",
+  "slug": "dpp_chenzz",
+  "kind": "C",
+  "text": "判決認定：協助母親吳淑珍，以海外帳戶掩飾龍潭購地案、南港展覽館案犯罪所得。",
+  "sources": [
+   "中央社：陳致中洗錢1年定讞、議會解職說明（2023/4/26） https://www.cna.com.tw/news/asoc/202304260311.aspx"
+  ]
+ },
+ {
+  "id": "dpp_chenzz.C56",
+  "slug": "dpp_chenzz",
+  "kind": "C",
+  "text": "職務：依地方制度法解除議員職務，因未褫奪公權、非賄選，席次不遞補。",
+  "sources": [
+   "中央社：陳致中洗錢1年定讞、議會解職說明（2023/4/26） https://www.cna.com.tw/news/asoc/202304260311.aspx",
+   "公視：陳致中1年定讞、不遞補 https://news.pts.org.tw/article/634141"
+  ]
+ },
+ {
+  "id": "dpp_chenzz.C57",
+  "slug": "dpp_chenzz",
+  "kind": "C",
+  "text": "合併執行：洗錢與偽證等罪由高院裁定應執行 1 年 2 月。",
+  "sources": [
+   "台灣英文新聞（轉中央社）：陳致中合併1年2月、2024/2/6假釋 https://www.taiwannews.com.tw/zh/news/5092367"
+  ]
+ },
+ {
+  "id": "dpp_chenzz.R58",
+  "slug": "dpp_chenzz",
+  "kind": "R",
+  "text": "說法「「判決邏輯有點怪」」→ 查核：妻子獲緩刑的理由是難以推拒婆婆；屬量刑判斷，非無罪。",
+  "sources": [
+   "TVBS：選罷法修法與陳致中 https://news.tvbs.com.tw/politics/2113861",
+   "TVBS：陳致中黃睿靚判決內容 https://news.tvbs.com.tw/politics/2107483"
+  ]
+ },
+ {
+  "id": "dpp_gaozp.P59",
+  "slug": "dpp_gaozp",
+  "kind": "P",
+  "text": "高志鵬（前立委）：圖利 4 年 6 月；2021/2 假釋",
+  "sources": [
+   "公視：高志鵬4年半定讞（2018/12） https://news.pts.org.tw/article/417563",
+   "中央社：高志鵬再審抗告駁回；2019/1/10入獄、2021/2假釋 https://www.cna.com.tw/news/asoc/202307150032.aspx"
+  ]
+ },
+ {
+  "id": "dpp_gaozp.P60",
+  "slug": "dpp_gaozp",
+  "kind": "P",
+  "text": "姚糧鈿（前國會助理）：居中收款；未查到",
+  "sources": [
+   "鏡週刊：判決事實（東豐閣、50萬政治獻金） https://www.mirrormedia.mg/story/amp/20181226inv009"
+  ]
+ },
+ {
+  "id": "dpp_gaozp.C61",
+  "slug": "dpp_gaozp",
+  "kind": "C",
+  "text": "目前狀態：2019/1/10 入監，2021/2/5 服刑過半假釋出監；再審聲請與抗告遭駁回確定（2023/7）。",
+  "sources": [
+   "中央社：高志鵬 2019/1/10 入監、2021/2/5 假釋出監 https://www.cna.com.tw/news/firstnews/202102050249.aspx",
+   "中央社：高志鵬再審抗告駁回；2019/1/10入獄、2021/2假釋 https://www.cna.com.tw/news/asoc/202307150032.aspx"
+  ]
+ },
+ {
+  "id": "dpp_gaozp.C62",
+  "slug": "dpp_gaozp",
+  "kind": "C",
+  "text": "判決認定：2007 年立委任內為業者向國有財產局關說，讓業者取得國有地承租權，收受 50 萬政治獻金；更二審依圖利罪論處。",
+  "sources": [
+   "公視：高志鵬4年半定讞（2018/12） https://news.pts.org.tw/article/417563",
+   "鏡週刊：判決事實（東豐閣、50萬政治獻金） https://www.mirrormedia.mg/story/amp/20181226inv009"
+  ]
+ },
+ {
+  "id": "dpp_gaozp.C63",
+  "slug": "dpp_gaozp",
+  "kind": "C",
+  "text": "法律爭議：同黨立委質疑最高法院採「實質影響力說」；最高法院說明是依圖利罪成立，與職務上行為無關。",
+  "sources": [
+   "公視：高志鵬4年半定讞（2018/12） https://news.pts.org.tw/article/417563"
+  ]
+ },
+ {
+  "id": "dpp_gaozp.C64",
+  "slug": "dpp_gaozp",
+  "kind": "C",
+  "text": "執行過程：定讞後兩度聲請延緩執行未到案，新北檢表示將依法拘提，最後由調查官持拘票到住處發監。",
+  "sources": [
+   "公視：高志鵬二度聲請延至1/15入監 https://news.pts.org.tw/article/419081",
+   "風傳媒：新北檢將依法拘提高志鵬（原連結失效，依 2026/12/7 審查） https://www.storm.mg/article/810031",
+   "自由時報：高志鵬發監執行過程（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/news/society/breakingnews/2818768"
+  ]
+ },
+ {
+  "id": "dpp_gaozp.R65",
+  "slug": "dpp_gaozp",
+  "kind": "R",
+  "text": "說法「「前幾次判無罪又改判有罪」」→ 查核：審理過程確有反覆，最終依圖利定讞。",
+  "sources": [
+   "公視：高志鵬4年半定讞（2018/12） https://news.pts.org.tw/article/417563"
+  ]
+ },
+ {
+  "id": "dpp_gaozp.R66",
+  "slug": "dpp_gaozp",
+  "kind": "R",
+  "text": "說法「「審判長與我有嫌隙」」→ 查核：最高法院認與再審事由無涉。",
+  "sources": [
+   "中央社：高志鵬再審抗告駁回；2019/1/10入獄、2021/2假釋 https://www.cna.com.tw/news/asoc/202307150032.aspx"
+  ]
+ },
+ {
+  "id": "dpp_hsufn.P67",
+  "slug": "dpp_hsufn",
+  "kind": "P",
+  "text": "許富男（前台北市議員）：收賄 6 年定讞；通知發監",
+  "sources": [
+   "中央社：許富男再生瀝青案收賄 判刑6年定讞（2025/12/10） https://www.cna.com.tw/news/asoc/202512100273.aspx",
+   "自由時報：許富男今發監執行（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/news/society/breakingnews/5294215"
+  ]
+ },
+ {
+  "id": "dpp_hsufn.P68",
+  "slug": "dpp_hsufn",
+  "kind": "P",
+  "text": "蔡聰興（前特助、養工處約聘技工）：居中收款；未查到",
+  "sources": [
+   "NOWnews：許富男一審 18 年、更二審改認收賄並依速審法減為 6 年 https://www.nownews.com/news/6527949"
+  ]
+ },
+ {
+  "id": "dpp_hsufn.C69",
+  "slug": "dpp_hsufn",
+  "kind": "C",
+  "text": "目前狀態：2025/12/10 最高法院駁回上訴定讞，之後北檢通知報到發監執行。",
+  "sources": [
+   "中央社：許富男再生瀝青案收賄 判刑6年定讞（2025/12/10） https://www.cna.com.tw/news/asoc/202512100273.aspx",
+   "自由時報：許富男今發監執行（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/news/society/breakingnews/5294215"
+  ]
+ },
+ {
+  "id": "dpp_hsufn.C70",
+  "slug": "dpp_hsufn",
+  "kind": "C",
+  "text": "判決認定：任議員時在議會要求道路工程投標須附「再生瀝青許可證」，限縮投標家數，再按噸數收取權利金。",
+  "sources": [
+   "中央社：許富男再生瀝青案收賄 判刑6年定讞（2025/12/10） https://www.cna.com.tw/news/asoc/202512100273.aspx",
+   "NOWnews：許富男一審 18 年、更二審改認收賄並依速審法減為 6 年 https://www.nownews.com/news/6527949"
+  ]
+ },
+ {
+  "id": "dpp_hsufn.C71",
+  "slug": "dpp_hsufn",
+  "kind": "C",
+  "text": "刑度變化：一審依收賄、藉勢勒索等罪判 18 年；高院更二審改認定僅收賄，並因審理逾 8 年依刑事妥速審判法減刑，判 6 年。",
+  "sources": [
+   "NOWnews：許富男一審 18 年、更二審改認收賄並依速審法減為 6 年 https://www.nownews.com/news/6527949"
+  ]
+ },
+ {
+  "id": "dpp_hsufn.R72",
+  "slug": "dpp_hsufn",
+  "kind": "R",
+  "text": "說法「「纏訟近 20 年」」→ 查核：起訴 2006、定讞 2025，屬實。",
+  "sources": [
+   "NOWnews：許富男創黨黨員、與陳水扁關係 https://www.nownews.com/news/6763629",
+   "中央社：許富男再生瀝青案收賄 判刑6年定讞（2025/12/10） https://www.cna.com.tw/news/asoc/202512100273.aspx"
+  ]
+ },
+ {
+  "id": "dpp_linzl.P73",
+  "slug": "dpp_linzl",
+  "kind": "P",
+  "text": "林哲凌（前口湖鄉長、前縣議員）：收賄 10 年；2026/5/8 執行",
+  "sources": [
+   "聯合報：林哲凌收賄10年定讞（2026/5/7） https://udn.com/news/story/7321/9488249",
+   "自由時報：林哲凌到雲林地檢署報到 https://news.ltn.com.tw/news/society/breakingnews/5430301"
+  ]
+ },
+ {
+  "id": "dpp_linzl.P74",
+  "slug": "dpp_linzl",
+  "kind": "P",
+  "text": "黃姓女子（土地開發業者）：居中收款；未查到",
+  "sources": [
+   "聯合報：林哲凌收賄10年定讞（2026/5/7） https://udn.com/news/story/7321/9488249"
+  ]
+ },
+ {
+  "id": "dpp_linzl.C75",
+  "slug": "dpp_linzl",
+  "kind": "C",
+  "text": "目前狀態：2026/5/7 定讞，5/8 到雲林地檢署報到執行。",
+  "sources": [
+   "自由時報：林哲凌到雲林地檢署報到 https://news.ltn.com.tw/news/society/breakingnews/5430301"
+  ]
+ },
+ {
+  "id": "dpp_linzl.C76",
+  "slug": "dpp_linzl",
+  "kind": "C",
+  "text": "判決認定：鄉長任內透過白手套向光電業者收 400 萬，業者之後取得建照、獲准開工；另一筆 350 萬以假合約、假發票轉給陳抗居民，依商業會計法判 4 月。",
+  "sources": [
+   "聯合報：林哲凌收賄10年定讞（2026/5/7） https://udn.com/news/story/7321/9488249",
+   "中央社：一審10年（2023/5/31） https://www.cna.com.tw/news/asoc/202305310057.aspx"
+  ]
+ },
+ {
+  "id": "dpp_linzl.C77",
+  "slug": "dpp_linzl",
+  "kind": "C",
+  "text": "黨籍：2016 年由民進黨徵召參選鄉長補選，涉案後退黨。",
+  "sources": [
+   "中央社：2016口湖鄉長補選，民進黨徵召林哲凌 https://www.cna.com.tw/news/asoc/201609040238.aspx",
+   "聯合報：林哲凌收賄10年定讞（2026/5/7） https://udn.com/news/story/7321/9488249"
+  ]
+ },
+ {
+  "id": "dpp_linzl.C78",
+  "slug": "dpp_linzl",
+  "kind": "C",
+  "text": "讀法：一審判決後仍依法遞補縣議員，因當時尚未定讞。",
+  "sources": [
+   "公視：林哲凌遞補就任縣議員 https://news.pts.org.tw/article/674863"
+  ]
+ },
+ {
+  "id": "dpp_linzl.R79",
+  "slug": "dpp_linzl",
+  "kind": "R",
+  "text": "說法「「是土地開發佣金」」→ 查核：三審均認定為賄款。",
+  "sources": [
+   "聯合報：林哲凌收賄10年定讞（2026/5/7） https://udn.com/news/story/7321/9488249"
+  ]
+ },
+ {
+  "id": "dpp_qiull.P80",
+  "slug": "dpp_qiull",
+  "kind": "P",
+  "text": "邱莉莉（台南市議長）：無罪確定；續任議長",
+  "sources": [
+   "聯合報：最高法院駁回，邱莉莉等9人無罪確定（2026/8/13） https://udn.com/news/story/7321/9689603"
+  ]
+ },
+ {
+  "id": "dpp_qiull.P81",
+  "slug": "dpp_qiull",
+  "kind": "P",
+  "text": "林志展（台南市副議長）：無罪確定；續任",
+  "sources": [
+   "聯合報：最高法院駁回，邱莉莉等9人無罪確定（2026/8/13） https://udn.com/news/story/7321/9689603"
+  ]
+ },
+ {
+  "id": "dpp_qiull.P82",
+  "slug": "dpp_qiull",
+  "kind": "P",
+  "text": "郭再欽（民進黨前中執委）：本案無罪；另案一審 8 年 6 月",
+  "sources": [
+   "聯合報：最高法院駁回，邱莉莉等9人無罪確定（2026/8/13） https://udn.com/news/story/7321/9689603",
+   "聯合報：郭再欽另案學甲爐碴一審判決 https://udn.com/news/story/7321/9595996"
+  ]
+ },
+ {
+  "id": "dpp_qiull.C83",
+  "slug": "dpp_qiull",
+  "kind": "C",
+  "text": "目前狀態：2026/8/13 無罪確定。",
+  "sources": [
+   "聯合報：最高法院駁回，邱莉莉等9人無罪確定（2026/8/13） https://udn.com/news/story/7321/9689603"
+  ]
+ },
+ {
+  "id": "dpp_qiull.C84",
+  "slug": "dpp_qiull",
+  "kind": "C",
+  "text": "檢方主張：擔心民進黨議員跑票，由郭再欽操盤，以賄選、恐嚇固票。",
+  "sources": [
+   "聯合報：檢方起訴內容與各方反應 https://udn.com/news/story/7321/9690376"
+  ]
+ },
+ {
+  "id": "dpp_qiull.C85",
+  "slug": "dpp_qiull",
+  "kind": "C",
+  "text": "法院理由：二審認檢方只就原審證據判斷再爭執，未提出新事證；方一峰車上事件，法院認未營造壓迫情境。",
+  "sources": [
+   "聯合報：二審仍無罪、高分院理由 https://udn.com/news/story/7321/9329518"
+  ]
+ },
+ {
+  "id": "dpp_qiull.R86",
+  "slug": "dpp_qiull",
+  "kind": "R",
+  "text": "說法「「判決與民間觀感有落差」」→ 查核：屬評論；法院以證據不足判無罪。",
+  "sources": [
+   "聯合報：國民黨議員質疑判決 https://udn.com/news/story/6656/9691268",
+   "聯合報：二審仍無罪、高分院理由 https://udn.com/news/story/7321/9329518"
+  ]
+ },
+ {
+  "id": "dpp_wunr.P87",
+  "slug": "dpp_wunr",
+  "kind": "P",
+  "text": "吳乃仁（前台糖董事長）：9 月定讞；民事執行中",
+  "sources": [
+   "台灣英文新聞（轉中央社）：吳乃仁遭管收、刑事9月、2015/1出獄 https://www.taiwannews.com.tw/zh/news/6381957",
+   "鏡週刊：台糖撤回管收、釋放、命查報財產 https://www.mirrormedia.mg/story/20260806-167inv-115633"
+  ]
+ },
+ {
+  "id": "dpp_wunr.P88",
+  "slug": "dpp_wunr",
+  "kind": "P",
+  "text": "洪奇昌（前立委）：引見業者；未查到",
+  "sources": [
+   "聯合報：2012一審背信3年10月 https://udn.com/news/story/6656/9543493"
+  ]
+ },
+ {
+  "id": "dpp_wunr.C89",
+  "slug": "dpp_wunr",
+  "kind": "C",
+  "text": "目前狀態：刑事已執行完畢（2014/5 入獄、2015/1 外役監刑滿出獄）；民事強制執行中，法院已命台糖查報財產。",
+  "sources": [
+   "台灣英文新聞（轉中央社）：吳乃仁遭管收、刑事9月、2015/1出獄 https://www.taiwannews.com.tw/zh/news/6381957",
+   "聯合報：北院拘提吳乃仁撲空；背信罪9月 https://udn.com/news/story/6656/9544469",
+   "鏡週刊：台糖撤回管收、釋放、命查報財產 https://www.mirrormedia.mg/story/20260806-167inv-115633"
+  ]
+ },
+ {
+  "id": "dpp_wunr.C90",
+  "slug": "dpp_wunr",
+  "kind": "C",
+  "text": "判決認定：任台糖董事長時，在前立委洪奇昌引見下，改變「只租不售」，將土地賣給春龍公司。",
+  "sources": [
+   "台灣英文新聞（轉中央社）：吳乃仁遭管收、刑事9月、2015/1出獄 https://www.taiwannews.com.tw/zh/news/6381957",
+   "聯合報：2012一審背信3年10月 https://udn.com/news/story/6656/9543493"
+  ]
+ },
+ {
+  "id": "dpp_wunr.C91",
+  "slug": "dpp_wunr",
+  "kind": "C",
+  "text": "罪名口徑：聯合報寫背信罪 9 月，中央社轉載寫圖利 9 月；2012 一審為背信 3 年 10 月。罪名需以判決書核對。",
+  "sources": [
+   "聯合報：北院拘提吳乃仁撲空；背信罪9月 https://udn.com/news/story/6656/9544469",
+   "台灣英文新聞（轉中央社）：吳乃仁遭管收、刑事9月、2015/1出獄 https://www.taiwannews.com.tw/zh/news/6381957",
+   "聯合報：2012一審背信3年10月 https://udn.com/news/story/6656/9543493"
+  ]
+ },
+ {
+  "id": "dpp_wunr.C92",
+  "slug": "dpp_wunr",
+  "kind": "C",
+  "text": "民事：台中地院 2026/6/11 准予管收；台糖 6/22 撤回聲請後釋放。",
+  "sources": [
+   "台灣英文新聞（轉中央社）：吳乃仁遭管收、刑事9月、2015/1出獄 https://www.taiwannews.com.tw/zh/news/6381957",
+   "鏡週刊：台糖撤回管收、釋放、命查報財產 https://www.mirrormedia.mg/story/20260806-167inv-115633"
+  ]
+ },
+ {
+  "id": "dpp_wunr.R93",
+  "slug": "dpp_wunr",
+  "kind": "R",
+  "text": "說法「「判決是冤獄」」→ 查核：再審仍判有罪 9 月。",
+  "sources": [
+   "新頭殼：2013年賴清德等人記者會稱冤獄 https://newtalk.tw/news/view/2026-06-03/1039053",
+   "台灣英文新聞（轉中央社）：吳乃仁遭管收、刑事9月、2015/1出獄 https://www.taiwannews.com.tw/zh/news/6381957"
+  ]
+ },
+ {
+  "id": "dpp_wunr.R94",
+  "slug": "dpp_wunr",
+  "kind": "R",
+  "text": "說法「「司法雙標」」→ 查核：台中地院稱依債權人聲請管收與釋放。",
+  "sources": [
+   "鏡週刊：台糖撤回管收、釋放、命查報財產 https://www.mirrormedia.mg/story/20260806-167inv-115633"
+  ]
+ },
+ {
+  "id": "dpp_xuzm.P95",
+  "slug": "dpp_xuzm",
+  "kind": "P",
+  "text": "徐志明（前立委）：12 年定讞；未查到",
+  "sources": [
+   "TVBS：徐志明12年定讞（2005/10/6） https://news.tvbs.com.tw/entry/424369"
+  ]
+ },
+ {
+  "id": "dpp_xuzm.P96",
+  "slug": "dpp_xuzm",
+  "kind": "P",
+  "text": "徐張貴華（前大寮鄉長、妻）：一審 15 年；未查到",
+  "sources": [
+   "自由時報：徐志明定讞、解職、妻子一審（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/news/politics/paper/37534"
+  ]
+ },
+ {
+  "id": "dpp_xuzm.C97",
+  "slug": "dpp_xuzm",
+  "kind": "C",
+  "text": "目前狀態：2005/10/6 定讞，立委解職；2005/10/7 入監；出獄或假釋日期未查到。",
+  "sources": [
+   "TVBS：徐志明12年定讞（2005/10/6） https://news.tvbs.com.tw/entry/424369",
+   "ETtoday：歷屆立委犯罪史（徐志明解職）（原連結失效，依 2026/12/7 審查） https://www.ettoday.net/news/20240726/2781461.htm",
+   "TVBS：徐志明 2005/10/7 入監 https://news.tvbs.com.tw/local/424273"
+  ]
+ },
+ {
+  "id": "dpp_xuzm.C98",
+  "slug": "dpp_xuzm",
+  "kind": "C",
+  "text": "判決認定：1994 年任大寮鄉長，興建民眾活動中心游泳池工程收回扣 395 萬。",
+  "sources": [
+   "自由時報：徐志明定讞、解職、妻子一審（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/news/politics/paper/37534"
+  ]
+ },
+ {
+  "id": "dpp_xuzm.C99",
+  "slug": "dpp_xuzm",
+  "kind": "C",
+  "text": "家人：妻子徐張貴華任大寮鄉長期間另涉回扣 560 萬，一審 15 年；最終結果未查到。",
+  "sources": [
+   "自由時報：徐志明定讞、解職、妻子一審（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/news/politics/paper/37534"
+  ]
+ },
+ {
+  "id": "du_liu.P100",
+  "slug": "du_liu",
+  "kind": "P",
+  "text": "杜秉澄（水房負責人）：被告；一審 15 年；高院 2025/12/5 裁定 100 萬交保，當日未辦保還押，2026/2 報導已交保",
+  "sources": [
+   "聯合報：劉向婕、杜秉澄一審刑度與認定 2,289 萬 https://udn.com/news/story/7321/9046033",
+   "today.line.me報導（2026/12/7 核對） https://today.line.me/tw/v3/article/oq9NVoq",
+   "worldjournal.com報導（2026/12/7 核對） https://www.worldjournal.com/wj/story/121218/9311068"
+  ]
+ },
+ {
+  "id": "du_liu.P101",
+  "slug": "du_liu",
+  "kind": "P",
+  "text": "劉向婕（成員）：被告；一審 10 年；2025/12/8 以 80 萬交保出所；「和解中」未查到依據，報導只稱她要求杜賠償被害人",
+  "sources": [
+   "聯合報：劉向婕、杜秉澄一審刑度與認定 2,289 萬 https://udn.com/news/story/7321/9046033",
+   "worldjournal.com報導（2026/12/7 核對） https://www.worldjournal.com/wj/story/121218/9311068",
+   "NOWNEWS：杜秉澄夫婦羈押約 1 年 8 個月後交保 https://www.nownews.com/news/6762517"
+  ]
+ },
+ {
+  "id": "du_liu.C102",
+  "slug": "du_liu",
+  "kind": "C",
+  "text": "目前狀態：一審杜秉澄 15 年、劉向婕 10 年；高院裁定分別 100 萬、80 萬交保，二審審理中。",
+  "sources": [
+   "聯合報：劉向婕、杜秉澄一審刑度與認定 2,289 萬 https://udn.com/news/story/7321/9046033",
+   "NOWNEWS：杜秉澄夫婦羈押約 1 年 8 個月後交保 https://www.nownews.com/news/6762517"
+  ]
+ },
+ {
+  "id": "du_liu.C103",
+  "slug": "du_liu",
+  "kind": "C",
+  "text": "金額差異：起訴認定洗錢 2,753 萬，一審認定 2,289 萬，差異原因待起訴書與判決附表核對。",
+  "sources": [
+   "中央社：北檢起訴劉向婕等 4 人、洗錢 2,753 萬 https://www.cna.com.tw/news/asoc/202407170063.aspx",
+   "聯合報：劉向婕、杜秉澄一審刑度與認定 2,289 萬 https://udn.com/news/story/7321/9046033"
+  ]
+ },
+ {
+  "id": "du_liu.C104",
+  "slug": "du_liu",
+  "kind": "C",
+  "text": "和解：劉向婕與部分被害人和解；高院正在調解賠償。",
+  "sources": [
+   "聯合報：民事連帶賠償與和解 https://udn.com/news/story/7321/8982706",
+   "鏡週刊：高院調解和解進度 https://www.mirrormedia.mg/story/20260207inv003"
+  ]
+ },
+ {
+  "id": "du_liu.C105",
+  "slug": "du_liu",
+  "kind": "C",
+  "text": "政治關聯：杜秉澄在庭外指控徐巧芯涉潛艦、回扣、股票等，目前沒有證據支持；徐巧芯否認並提告誹謗。親屬不推定黨籍。",
+  "sources": [
+   "鏡週刊：杜秉澄出庭批評徐巧芯 https://www.mirrormedia.mg/story/20260204edi018",
+   "中央社：杜秉澄指控徐巧芯、北檢一併調查 https://www.cna.com.tw/news/asoc/202406110041.aspx",
+   "中央社：徐巧芯提告誹謗、海軍回函 https://www.cna.com.tw/news/asoc/202406110281.aspx"
+  ]
+ },
+ {
+  "id": "du_liu.R106",
+  "slug": "du_liu",
+  "kind": "R",
+  "text": "說法「「徐巧芯涉潛艦、回扣」」→ 查核：沒有公開證據；海軍回函否認她索取聲紋資料。",
+  "sources": [
+   "鏡週刊：杜秉澄出庭批評徐巧芯 https://www.mirrormedia.mg/story/20260204edi018",
+   "中央社：杜秉澄指控徐巧芯、北檢一併調查 https://www.cna.com.tw/news/asoc/202406110041.aspx",
+   "中央社：徐巧芯提告誹謗、海軍回函 https://www.cna.com.tw/news/asoc/202406110281.aspx"
+  ]
+ },
+ {
+  "id": "egg.P107",
+  "slug": "egg",
+  "kind": "P",
+  "text": "吳諭非（業者）：被告；一審中；限制出境至 2026/6/30",
+  "sources": [
+   "公視：超思案起訴 3 人、5 名官員簽結 https://news.pts.org.tw/article/767905",
+   "聯合報：吳諭非限制出境、科技監控至 2026/6/30 https://udn.com/news/story/7321/9085220"
+  ]
+ },
+ {
+  "id": "egg.P108",
+  "slug": "egg",
+  "kind": "P",
+  "text": "陳吉仲（前農業部長）：被告發；簽結",
+  "sources": [
+   "中央社：超思案陳吉仲等 5 名官員簽結 https://www.cna.com.tw/news/aipl/202508290090.aspx"
+  ]
+ },
+ {
+  "id": "egg.P109",
+  "slug": "egg",
+  "kind": "P",
+  "text": "林聰賢（畜產會董事長）：被告發；簽結",
+  "sources": [
+   "旺得富（中時）：簽結理由與各方反應（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20250829900191-420201"
+  ]
+ },
+ {
+  "id": "egg.C110",
+  "slug": "egg",
+  "kind": "C",
+  "text": "目前狀態：吳諭非、秦語喬與畜產會前專員吳俊達一審審理中，3 人否認。",
+  "sources": [
+   "壹蘋：超思案首次開庭、3 人否認（原連結失效，依 2026/12/7 審查） https://tw.nextapple.com/local/20251022/B0D4F5CE2F278DFD30C89646A18DB8CE"
+  ]
+ },
+ {
+  "id": "egg.C111",
+  "slug": "egg",
+  "kind": "C",
+  "text": "檢方認定：北檢起訴主張：吳諭非虛構供應鏈、浮報日本與巴西蛋價格，向畜產會詐領；畜產會專員未實際驗收。",
+  "sources": [
+   "聯合報：超思案起訴細節 https://udn.com/news/story/7321/8968985",
+   "聯合報：超思案詐領手法 https://udn.com/news/story/124225/8970197"
+  ]
+ },
+ {
+  "id": "egg.C112",
+  "slug": "egg",
+  "kind": "C",
+  "text": "官員部分：檢方認為官員金流無異常、與業者無資金往來，5 人簽結。民眾黨黃國昌、國民黨徐巧芯等批評「只辦小官」。",
+  "sources": [
+   "旺得富（中時）：簽結理由與各方反應（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20250829900191-420201",
+   "聯合報：在野批簽結 https://udn.com/news/story/6656/8970207"
+  ]
+ },
+ {
+  "id": "egg.C113",
+  "slug": "egg",
+  "kind": "C",
+  "text": "行政責任：監察院糾正農業部，過期蛋至 2024/6 已銷毀 5,772 萬顆（另 2023/9/27 累計過期 5,429 萬餘顆）；刑事簽結不等於行政上沒有缺失。",
+  "sources": [
+   "監察院《專案進口雞蛋案》調查報告（113年8月7日，田秋堇、葉大華、蔡崇義）（2026/12/7 核對） https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/67568",
+   "桃園市府轉載：監察院糾正農業部、5,429 萬顆過期蛋 https://oba.tycg.gov.tw/News_Content.aspx?n=8734&s=1361704"
+  ]
+ },
+ {
+  "id": "egg.R114",
+  "slug": "egg",
+  "kind": "R",
+  "text": "說法「「官員圖利超思」」→ 查核：檢方：無具體事證，簽結。",
+  "sources": [
+   "自由時報：徐巧芯 2023/9 告發陳吉仲（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/news/politics/breakingnews/4420573",
+   "聯合報：在野批簽結 https://udn.com/news/story/6656/8970207",
+   "中央社：超思案陳吉仲等 5 名官員簽結 https://www.cna.com.tw/news/aipl/202508290090.aspx"
+  ]
+ },
+ {
+  "id": "egg.R115",
+  "slug": "egg",
+  "kind": "R",
+  "text": "說法「「無獨厚超思」」→ 查核：9 家廠商簽約；但專員未驗收、過期蛋大量銷毀。",
+  "sources": [
+   "中央社：超思案陳吉仲等 5 名官員簽結 https://www.cna.com.tw/news/aipl/202508290090.aspx",
+   "聯合報：超思案起訴細節 https://udn.com/news/story/7321/8968985",
+   "桃園市府轉載：監察院糾正農業部、5,429 萬顆過期蛋 https://oba.tycg.gov.tw/News_Content.aspx?n=8734&s=1361704"
+  ]
+ },
+ {
+  "id": "fee_cyj.P116",
+  "slug": "fee_cyj",
+  "kind": "P",
+  "text": "陳怡君（台北市議員）：被告；一審 7 年 10 月；停權；落選",
+  "sources": [
+   "關鍵評論網：陳怡君一審 7 年 10 月、各罪刑度 https://www.thenewslens.com/article/263487",
+   "三立：士林地檢署上訴、民進黨停權 2 年 6 月（原連結失效，依 2026/12/7 審查） https://www.setn.com/klist/62335",
+   "NOWNEWS：2026 台北市議員選舉，涉案議員連任受挫 https://www.nownews.com/news/6896549"
+  ]
+ },
+ {
+  "id": "fee_cyj.P117",
+  "slug": "fee_cyj",
+  "kind": "P",
+  "text": "張惠霖（辦公室主任）：被告；一審 5 年 10 月；二審改口",
+  "sources": [
+   "關鍵評論網：陳怡君一審 7 年 10 月、各罪刑度 https://www.thenewslens.com/article/263487",
+   "聯合報：二審開庭，張惠霖改口否認收賄 https://udn.com/news/story/7321/9629793"
+  ]
+ },
+ {
+  "id": "fee_cyj.P118",
+  "slug": "fee_cyj",
+  "kind": "P",
+  "text": "胡偉良、高明義（品嘉建設）：行賄；1 年、6 月",
+  "sources": [
+   "聯合報：陳怡君一審全體被告刑度、起訴內容、搜索日期 https://udn.com/news/story/7321/9260244"
+  ]
+ },
+ {
+  "id": "fee_cyj.C119",
+  "slug": "fee_cyj",
+  "kind": "C",
+  "text": "目前狀態：士林地院 2026/1/12 判 7 年 10 月；士林地檢署認為過輕上訴，二審審理中。",
+  "sources": [
+   "關鍵評論網：陳怡君一審 7 年 10 月、各罪刑度 https://www.thenewslens.com/article/263487",
+   "三立：士林地檢署上訴、民進黨停權 2 年 6 月（原連結失效，依 2026/12/7 審查） https://www.setn.com/klist/62335",
+   "聯合報：二審開庭，張惠霖改口否認收賄 https://udn.com/news/story/7321/9629793"
+  ]
+ },
+ {
+  "id": "fee_cyj.C120",
+  "slug": "fee_cyj",
+  "kind": "C",
+  "text": "網站更正：本站卡片原寫「未查到羈押」，是錯誤。實際上她 2025/2/13 搜索後先以 100 萬交保，6/3 起與辦公室主任張惠霖被羈押禁見，至 9/12 高院撤銷羈押、命 100 萬元具保，已更正。",
+  "sources": [
+   "臺灣高等法院114年度抗字第2227號刑事裁定（114/9/12）；同院114年度抗字第1397號（114/6/16）（2026/12/7 核對） https://judgment.judicial.gov.tw/FILES/TPHM/114%2c%e6%8a%97%2c2227%2c20250912%2c1.pdf",
+   "中央社報導（2026/12/7 核對） https://www.cna.com.tw/news/ait/202502130363.aspx",
+   "今周刊：陳怡君羈押禁見至 2025/9 由高院裁定交保 https://www.businesstoday.com.tw/article/category/183027/post/202601120030/"
+  ]
+ },
+ {
+  "id": "fee_cyj.C121",
+  "slug": "fee_cyj",
+  "kind": "C",
+  "text": "認罪範圍：她承認詐領助理費，但否認收受建商賄款；二審時主任張惠霖也改口否認收賄，稱先前認罪是為了交保。",
+  "sources": [
+   "關鍵評論網：陳怡君一審 7 年 10 月、各罪刑度 https://www.thenewslens.com/article/263487",
+   "聯合報：二審開庭，張惠霖改口否認收賄 https://udn.com/news/story/7321/9629793"
+  ]
+ },
+ {
+  "id": "fee_cyj.C122",
+  "slug": "fee_cyj",
+  "kind": "C",
+  "text": "政治後果：民進黨停權 2 年 6 月；她脫黨登記參選，2026/11/28 未能連任。",
+  "sources": [
+   "三立：士林地檢署上訴、民進黨停權 2 年 6 月（原連結失效，依 2026/12/7 審查） https://www.setn.com/klist/62335",
+   "風傳媒：陳怡君脫黨登記參選（原連結失效，依 2026/12/7 審查） https://www.storm.mg/keyword/%E8%84%AB%E9%BB%A8%E5%8F%83%E9%81%B8",
+   "NOWNEWS：2026 台北市議員選舉，涉案議員連任受挫 https://www.nownews.com/news/6896549"
+  ]
+ },
+ {
+  "id": "fee_cyj.R123",
+  "slug": "fee_cyj",
+  "kind": "R",
+  "text": "說法「「錢都是公用」」→ 查核：一審認定款項用於房租、買股票等私人用途。",
+  "sources": [
+   "聯合報：二審開庭，張惠霖改口否認收賄 https://udn.com/news/story/7321/9629793",
+   "聯合報：陳怡君一審全體被告刑度、起訴內容、搜索日期 https://udn.com/news/story/7321/9260244"
+  ]
+ },
+ {
+  "id": "fee_cyj.R124",
+  "slug": "fee_cyj",
+  "kind": "R",
+  "text": "說法「「認罪是為了交保」」→ 查核：羈押期間約 3 個月（2025/6/3–9/12）；認罪是否出於非任意，由二審判斷。",
+  "sources": [
+   "聯合報：二審開庭，張惠霖改口否認收賄 https://udn.com/news/story/7321/9629793",
+   "臺灣高等法院114年度抗字第2227號刑事裁定（114/9/12）；同院114年度抗字第1397號（114/6/16）（2026/12/7 核對） https://judgment.judicial.gov.tw/FILES/TPHM/114%2c%e6%8a%97%2c2227%2c20250912%2c1.pdf",
+   "今周刊：陳怡君羈押禁見至 2025/9 由高院裁定交保 https://www.businesstoday.com.tw/article/category/183027/post/202601120030/"
+  ]
+ },
+ {
+  "id": "fee_czy.P125",
+  "slug": "fee_czy",
+  "kind": "P",
+  "text": "朱珍瑤（桃園市議員）：被告；一審 8 年；連任",
+  "sources": [
+   "自由時報：朱珍瑤一審 8 年、詐領 17 萬 7,278 元 https://news.ltn.com.tw/news/society/paper/1774687",
+   "數位時代：2026 桃園市議員當選名單（原連結失效，依 2026/12/7 審查） https://www.bnext.com.tw/article/93256/2026-taoyuan-taichung-city-councilor-election-results"
+  ]
+ },
+ {
+  "id": "fee_czy.P126",
+  "slug": "fee_czy",
+  "kind": "P",
+  "text": "朱母、朱妹（親屬）：共犯；各 4 年 6 月",
+  "sources": [
+   "自由時報：朱珍瑤一審 8 年、詐領 17 萬 7,278 元 https://news.ltn.com.tw/news/society/paper/1774687"
+  ]
+ },
+ {
+  "id": "fee_czy.C127",
+  "slug": "fee_czy",
+  "kind": "C",
+  "text": "目前狀態：桃園地院一審判 8 年、褫奪公權 5 年，可上訴；她在 2026/11 選舉仍當選連任。",
+  "sources": [
+   "自由時報：朱珍瑤一審 8 年、詐領 17 萬 7,278 元 https://news.ltn.com.tw/news/society/paper/1774687",
+   "數位時代：2026 桃園市議員當選名單（原連結失效，依 2026/12/7 審查） https://www.bnext.com.tw/article/93256/2026-taoyuan-taichung-city-councilor-election-results"
+  ]
+ },
+ {
+  "id": "fee_czy.C128",
+  "slug": "fee_czy",
+  "kind": "C",
+  "text": "案情：法院認定她以李姓阿姨當人頭助理，薪資轉給母親與妹妹，半年間詐領 17 萬餘元。",
+  "sources": [
+   "自由時報：朱珍瑤一審 8 年、詐領 17 萬 7,278 元 https://news.ltn.com.tw/news/society/paper/1774687"
+  ]
+ },
+ {
+  "id": "fee_czy.C129",
+  "slug": "fee_czy",
+  "kind": "C",
+  "text": "金額與刑度：金額是同類案件中最小之一，刑度卻與孫韻璇（203 萬、8 年）相同，遠高於認罪繳回的黃紹庭。這個罪名（利用職務機會詐取財物）法定刑為 7 年以上，沒有自白或繳回等減刑事由時，刑度起點就高；她的量刑理由待判決全文核對。",
+  "sources": [
+   "聯合報：孫韻璇二審仍判 8 年 https://udn.com/news/story/7321/9660952",
+   "聯合報：黃紹庭定讞、緩刑條件 https://udn.com/news/story/7321/9585764"
+  ]
+ },
+ {
+  "id": "fee_czy.C130",
+  "slug": "fee_czy",
+  "kind": "C",
+  "text": "政治攻防：國民黨主席鄭麗文到八德聲援時，指民進黨在選舉期間動用司法與檢調；國民黨團也稱辦藍辦綠速度不同。本案一審是法院判決，不是檢調選前搜索；所稱介選目前沒有可核實的證據。",
+  "sources": [
+   "自由時報：鄭麗文赴八德稱檢調介選（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/news/politics/breakingnews/5625688",
+   "聯合報：國民黨團指檢調辦藍辦綠速度不同（2026/11/24） https://udn.com/news/story/6656/9898372"
+  ]
+ },
+ {
+  "id": "fee_czy.R131",
+  "slug": "fee_czy",
+  "kind": "R",
+  "text": "說法「「選舉期間出動國家機器、司法追殺」」→ 查核：朱珍瑤案行為在 2018–2019 年，一審由法院判決；查無可核實的政治指令紀錄。",
+  "sources": [
+   "自由時報：鄭麗文赴八德稱檢調介選（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/news/politics/breakingnews/5625688",
+   "自由時報：朱珍瑤一審 8 年、詐領 17 萬 7,278 元 https://news.ltn.com.tw/news/society/paper/1774687"
+  ]
+ },
+ {
+  "id": "fee_hst.P132",
+  "slug": "fee_hst",
+  "kind": "P",
+  "text": "黃紹庭（高雄市議員）：被告；2 年緩刑確定、解職",
+  "sources": [
+   "聯合報：黃紹庭定讞、緩刑條件 https://udn.com/news/story/7321/9585764",
+   "聯合報：黃紹庭褫奪公權解職、各審量刑理由 https://udn.com/news/story/7321/9586756"
+  ]
+ },
+ {
+  "id": "fee_hst.P133",
+  "slug": "fee_hst",
+  "kind": "P",
+  "text": "李淑慧（配偶）：共同控管帳戶；依報導已繳回所得",
+  "sources": [
+   "公視：黃紹庭偵辦 2 個多月後起訴、法院裁定 150 萬交保 https://news.pts.org.tw/article/726446"
+  ]
+ },
+ {
+  "id": "fee_hst.P134",
+  "slug": "fee_hst",
+  "kind": "P",
+  "text": "葉姓助理（助理）：被告；二審 2 年緩刑",
+  "sources": [
+   "聯合報：黃紹庭二審、葉姓助理改口認罪 https://udn.com/news/story/7321/9290703"
+  ]
+ },
+ {
+  "id": "fee_hst.C135",
+  "slug": "fee_hst",
+  "kind": "C",
+  "text": "目前狀態：最高法院駁回上訴確定：2 年、緩刑 5 年、褫奪公權 3 年，需付公庫 200 萬、240 小時義務勞務、7 堂法治教育。不必入監，但已解除議員職務。",
+  "sources": [
+   "聯合報：黃紹庭定讞、緩刑條件 https://udn.com/news/story/7321/9585764",
+   "聯合報：黃紹庭褫奪公權解職、各審量刑理由 https://udn.com/news/story/7321/9586756"
+  ]
+ },
+ {
+  "id": "fee_hst.C136",
+  "slug": "fee_hst",
+  "kind": "C",
+  "text": "再審：2026/12 最高法院撤銷高雄高分院駁回其再審與停止執行聲請的裁定，發回更裁；原確定判決仍有效。",
+  "sources": [
+   "太報：黃紹庭再審與停止執行聲請，高雄高分院 8/31 駁回，最高法院撤銷發回更裁（2026/12/4 報導） https://www.taisounds.com/news/content/95/313480"
+  ]
+ },
+ {
+  "id": "fee_hst.C137",
+  "slug": "fee_hst",
+  "kind": "C",
+  "text": "量刑理由：一審考量他認罪、指證共犯、與妻繳回全部所得，三罪各 1 年 10 月、合併 2 年並給緩刑；檢方認為過輕上訴，二審只把緩刑條件加重。",
+  "sources": [
+   "聯合報：黃紹庭褫奪公權解職、各審量刑理由 https://udn.com/news/story/7321/9586756",
+   "聯合報：黃紹庭二審、葉姓助理改口認罪 https://udn.com/news/story/7321/9290703"
+  ]
+ },
+ {
+  "id": "fee_hst.C138",
+  "slug": "fee_hst",
+  "kind": "C",
+  "text": "程序指標：搜索當天他一早飛往廈門，3 天後返台才被聲押；報導稱疑似消息走漏，但沒有查到洩密立案或調查結果。",
+  "sources": [
+   "新頭殼：黃紹庭二審；搜索當天飛往廈門 https://newtalk.tw/news/view/2026-01-27/1017059",
+   "公視：黃紹庭偵辦 2 個多月後起訴、法院裁定 150 萬交保 https://news.pts.org.tw/article/726446"
+  ]
+ },
+ {
+  "id": "fee_hst.R139",
+  "slug": "fee_hst",
+  "kind": "R",
+  "text": "說法「「藍綠助理費案判得不一樣」」→ 查核：同為認罪繳回，國民黨黃紹庭 2 年緩刑、民進黨林宜瑾 7 年未緩刑；但國民黨朱珍瑤 17.7 萬判 8 年。",
+  "sources": [
+   "聯合報：黃紹庭定讞、緩刑條件 https://udn.com/news/story/7321/9585764",
+   "聯合報：林宜瑾一審 7 年、認罪並全數繳回 https://udn.com/news/story/7321/9602826",
+   "自由時報：朱珍瑤一審 8 年、詐領 17 萬 7,278 元 https://news.ltn.com.tw/news/society/paper/1774687"
+  ]
+ },
+ {
+  "id": "fee_kha.P140",
+  "slug": "fee_kha",
+  "kind": "P",
+  "text": "高虹安（立委（事件時）、新竹市長）：被告；二審 6 月；檢方上訴；連任",
+  "sources": [
+   "聯合報：高虹安二審改依偽造文書判 6 月、將復職 https://udn.com/news/story/124151/9207658",
+   "新頭殼：高檢署 2026/1/5 對高虹安提起上訴 https://newtalk.tw/news/view/2026-01-06/1013347",
+   "NOWNEWS：高虹安 2026/11/28 連任 https://www.nownews.com/news/6896481"
+  ]
+ },
+ {
+  "id": "fee_kha.P141",
+  "slug": "fee_kha",
+  "kind": "P",
+  "text": "陳奐宇、黃惠玟、王郁文（助理）：共同被告；一審有罪緩刑",
+  "sources": [
+   "台灣英文新聞（中央社）：一審認定所得 11 萬 6,514 元、高院理由 https://taiwannews.com.tw/zh/news/6265702"
+  ]
+ },
+ {
+  "id": "fee_kha.C142",
+  "slug": "fee_kha",
+  "kind": "C",
+  "text": "目前狀態：二審改判共同犯使公務員登載不實罪（偽造文書章）6 月、得易科罰金；高檢署 2026/1/5 就貪污部分上訴。網站卡片記載被告依法不得再上訴。",
+  "sources": [
+   "新頭殼：高檢署 2026/1/5 對高虹安提起上訴 https://newtalk.tw/news/view/2026-01-06/1013347",
+   "公視：高虹安二審被告不得上訴 https://news.pts.org.tw/article/786056"
+  ]
+ },
+ {
+  "id": "fee_kha.C143",
+  "slug": "fee_kha",
+  "kind": "C",
+  "text": "關鍵爭點：一審認定浮報助理酬金與加班費、所得 11 萬 6,514 元，構成貪污。二審依立法院回函，認為助理費屬「實質補助、彈性勻用」，助理也確有工作，所以沒有貪污犯意，只成立申報不實。",
+  "sources": [
+   "台灣英文新聞（中央社）：一審認定所得 11 萬 6,514 元、高院理由 https://taiwannews.com.tw/zh/news/6265702",
+   "聯合報：高虹安二審改依偽造文書判 6 月、將復職 https://udn.com/news/story/124151/9207658",
+   "聯合報：高虹安與童仲彥案刑度差異的理由 https://udn.com/news/story/6656/9207341"
+  ]
+ },
+ {
+  "id": "fee_kha.C144",
+  "slug": "fee_kha",
+  "kind": "C",
+  "text": "各方評價：律師黃帝穎批評二審等同替助理費除罪；高虹安則稱一審違反長年穩定見解。兩者都是當事方或評論者意見。",
+  "sources": [
+   "鏡週刊（Yahoo）：律師黃帝穎批評二審判決（原連結失效，依 2026/12/7 審查） https://tw.news.yahoo.com/%E9%AB%98%E8%99%B9%E5%AE%89%E4%BA%8C%E5%AF%A9%E6%94%B9%E5%88%A4%E8%B2%AA%E6%B1%A1%E7%84%A1%E7%BD%AA-%E5%BE%8B%E5%B8%AB-%E7%82%BA%E9%99%B3%E7%8E%89%E7%8F%8D%E8%A9%A6%E8%BE%A6%E5%8A%A9%E7%90%86%E8%B2%BB%E9%99%A4%E7%BD%AA-033400892.html",
+   "中國時報：高虹安一審 7 年 4 月與其聲明 https://www.chinatimes.com/realtimenews/20240726003935-260407"
+  ]
+ },
+ {
+  "id": "fee_kha.C145",
+  "slug": "fee_kha",
+  "kind": "C",
+  "text": "政治後果：一審後停職約 1 年 5 個月；2025/7 罷免未通過；二審後復職並在 2026/11 連任。",
+  "sources": [
+   "聯合報：高虹安停職 1 年 5 個月 https://udn.com/news/story/124151/9210198",
+   "TVBS：高虹安罷免未通過、案件起源 https://news.tvbs.com.tw/politics/2938196",
+   "NOWNEWS：高虹安 2025/12/18 復職 https://www.nownews.com/news/6766257"
+  ]
+ },
+ {
+  "id": "fee_kha.R146",
+  "slug": "fee_kha",
+  "kind": "R",
+  "text": "說法「「沒有一毛錢進到口袋」」→ 查核：二審認定沒有貪污犯意，但申報不實成立。",
+  "sources": [
+   "中央社：高虹安案時序（停審釋憲、辯論終結、宣判） https://www.cna.com.tw/news/asoc/202512160085.aspx",
+   "聯合報：高虹安二審改依偽造文書判 6 月、將復職 https://udn.com/news/story/124151/9207658"
+  ]
+ },
+ {
+  "id": "fee_kha.R147",
+  "slug": "fee_kha",
+  "kind": "R",
+  "text": "說法「「法官迴護、替助理費除罪」」→ 查核：高院說明是依事實認定（助理確有工作）與立院回函。",
+  "sources": [
+   "鏡週刊（Yahoo）：律師黃帝穎批評二審判決（原連結失效，依 2026/12/7 審查） https://tw.news.yahoo.com/%E9%AB%98%E8%99%B9%E5%AE%89%E4%BA%8C%E5%AF%A9%E6%94%B9%E5%88%A4%E8%B2%AA%E6%B1%A1%E7%84%A1%E7%BD%AA-%E5%BE%8B%E5%B8%AB-%E7%82%BA%E9%99%B3%E7%8E%89%E7%8F%8D%E8%A9%A6%E8%BE%A6%E5%8A%A9%E7%90%86%E8%B2%BB%E9%99%A4%E7%BD%AA-033400892.html",
+   "聯合報：高虹安與童仲彥案刑度差異的理由 https://udn.com/news/story/6656/9207341"
+  ]
+ },
+ {
+  "id": "fee_ldh.P148",
+  "slug": "fee_ldh",
+  "kind": "P",
+  "text": "林岱樺（立委）：被告；否認；一審中",
+  "sources": [
+   "公視：林岱樺等 10 人起訴（2025/6/23） https://news.pts.org.tw/article/757559"
+  ]
+ },
+ {
+  "id": "fee_ldh.P149",
+  "slug": "fee_ldh",
+  "kind": "P",
+  "text": "林岱融（胞弟、記帳士）：被告；一審中",
+  "sources": [
+   "公視：林岱樺等 10 人起訴（2025/6/23） https://news.pts.org.tw/article/757559",
+   "中央社（遠見轉載）：追加起訴公益侵占 1,379 萬（2026/9/9） https://www.gvm.com.tw/article/132929"
+  ]
+ },
+ {
+  "id": "fee_ldh.P150",
+  "slug": "fee_ldh",
+  "kind": "P",
+  "text": "釋煌智（通法寺住持）：背信、公益侵占被告；在押後交保",
+  "sources": [
+   "自由時報：起訴細節，人頭助理 1,473 萬、加班費 22 萬（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/amp/news/politics/breakingnews/5083862",
+   "台灣英文新聞（綜合中天、台視）：2025/2/20 搜索、承辦檢察官、交保情形 https://www.taiwannews.com.tw/zh/news/6041283"
+  ]
+ },
+ {
+  "id": "fee_ldh.P151",
+  "slug": "fee_ldh",
+  "kind": "P",
+  "text": "林岱縝（胞妹）：追加起訴；一審中",
+  "sources": [
+   "TVBS：林岱縝追加起訴、廉政會暫不處分 https://news.tvbs.com.tw/politics/3017349"
+  ]
+ },
+ {
+  "id": "fee_ldh.C152",
+  "slug": "fee_ldh",
+  "kind": "C",
+  "text": "目前狀態：高雄地院一審審理中，尚未判決；林岱樺否認全部起訴事實。",
+  "sources": [
+   "公視：林岱樺首次準備庭不認罪 https://news.pts.org.tw/article/778254"
+  ]
+ },
+ {
+  "id": "fee_ldh.C153",
+  "slug": "fee_ldh",
+  "kind": "C",
+  "text": "起訴內容：檢方認定兩名親屬掛名助理 13 年，詐領 1,473 萬餘元，另浮報加班費 22 萬餘元；之後胞妹林岱縝也被追加起訴。",
+  "sources": [
+   "自由時報：起訴細節，人頭助理 1,473 萬、加班費 22 萬（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/amp/news/politics/breakingnews/5083862",
+   "TVBS：林岱縝追加起訴、廉政會暫不處分 https://news.tvbs.com.tw/politics/3017349"
+  ]
+ },
+ {
+  "id": "fee_ldh.C154",
+  "slug": "fee_ldh",
+  "kind": "C",
+  "text": "追加起訴：2026/9 檢方再以公益侵占追加起訴林岱樺與胞弟等 3 人，指 2020、2024 兩屆立委選舉的政治獻金被以不實發票挪用 1,379 萬餘元。林岱樺聲明內容與事實不符。",
+  "sources": [
+   "中央社（遠見轉載）：追加起訴公益侵占 1,379 萬（2026/9/9） https://www.gvm.com.tw/article/132929",
+   "聯合報：追加起訴金流細節與林岱樺聲明 https://udn.com/news/story/6656/9744989"
+  ]
+ },
+ {
+  "id": "fee_ldh.C155",
+  "slug": "fee_ldh",
+  "kind": "C",
+  "text": "程序指標：搜索到起訴 123 天，比同黨林宜瑾案（約 13–14 個月）快很多；國民黨台南市議會黨團曾以此質疑。林岱樺則稱是「政治干預司法、司法干預初選」。兩種說法都屬當事方主張，目前沒有可核實的干預證據。",
+  "sources": [
+   "世界日報：台南市議會國民黨團比較林岱樺與林宜瑾偵辦速度（原連結失效，依 2026/12/7 審查） https://www.worldjournal.com/wj/amp/story/121218/8829633",
+   "台灣英文新聞（綜合中天、台視）：2025/2/20 搜索、承辦檢察官、交保情形 https://www.taiwannews.com.tw/zh/news/6041283"
+  ]
+ },
+ {
+  "id": "fee_ldh.R156",
+  "slug": "fee_ldh",
+  "kind": "R",
+  "text": "說法「「政治干預司法、司法干預初選」」→ 查核：搜索發生在民進黨高雄市長初選前；目前沒有公開證據顯示有人指示偵辦。",
+  "sources": [
+   "台灣英文新聞（綜合中天、台視）：2025/2/20 搜索、承辦檢察官、交保情形 https://www.taiwannews.com.tw/zh/news/6041283"
+  ]
+ },
+ {
+  "id": "fee_ldh.R157",
+  "slug": "fee_ldh",
+  "kind": "R",
+  "text": "說法「「起訴書刻意漏列有利證據」」→ 查核：是否漏列由法院審理判斷；一審尚未判決。",
+  "sources": [
+   "TVBS：林岱縝追加起訴、廉政會暫不處分 https://news.tvbs.com.tw/politics/3017349"
+  ]
+ },
+ {
+  "id": "fee_ldh.R158",
+  "slug": "fee_ldh",
+  "kind": "R",
+  "text": "說法「「林岱樺 4 個月起訴、林宜瑾 10 個月沒進度」」→ 查核：說法當時屬實：林宜瑾 2024/8 搜索，2025/10 才起訴。",
+  "sources": [
+   "世界日報：台南市議會國民黨團比較林岱樺與林宜瑾偵辦速度（原連結失效，依 2026/12/7 審查） https://www.worldjournal.com/wj/amp/story/121218/8829633",
+   "聯合報：判決理由，橫跨六屆、非一時失慮 https://udn.com/news/story/7321/9603945"
+  ]
+ },
+ {
+  "id": "fee_lyj.P159",
+  "slug": "fee_lyj",
+  "kind": "P",
+  "text": "林宜瑾（立委）：被告；一審 7 年，上訴中",
+  "sources": [
+   "聯合報：林宜瑾一審 7 年、認罪並全數繳回 https://udn.com/news/story/7321/9602826",
+   "聯合報：林宜瑾聲明將上訴 https://udn.com/news/story/7315/9603257"
+  ]
+ },
+ {
+  "id": "fee_lyj.P160",
+  "slug": "fee_lyj",
+  "kind": "P",
+  "text": "黃姓主任（服務處主任）：共犯；2 年、緩刑 5 年",
+  "sources": [
+   "聯合報：林宜瑾一審 7 年、認罪並全數繳回 https://udn.com/news/story/7321/9602826"
+  ]
+ },
+ {
+  "id": "fee_lyj.P161",
+  "slug": "fee_lyj",
+  "kind": "P",
+  "text": "黃姓助理（助理）：偽證；6 月、緩刑 2 年",
+  "sources": [
+   "聯合報：林宜瑾一審 7 年、認罪並全數繳回 https://udn.com/news/story/7321/9602826"
+  ]
+ },
+ {
+  "id": "fee_lyj.C162",
+  "slug": "fee_lyj",
+  "kind": "C",
+  "text": "目前狀態：台南地院 2026/7/2 判 7 年、褫奪公權 4 年，未緩刑；林宜瑾聲明上訴。",
+  "sources": [
+   "聯合報：林宜瑾一審 7 年、認罪並全數繳回 https://udn.com/news/story/7321/9602826",
+   "聯合報：林宜瑾聲明將上訴 https://udn.com/news/story/7315/9603257"
+  ]
+ },
+ {
+  "id": "fee_lyj.C163",
+  "slug": "fee_lyj",
+  "kind": "C",
+  "text": "認罪與量刑：她在偵查中認罪並繳回全部 1,412 萬餘元，檢方也請求減刑。法院仍認為她擔任多屆民代、犯行長達十餘年，不是一時失慮，所以不給緩刑。",
+  "sources": [
+   "聯合報：林宜瑾一審 7 年、認罪並全數繳回 https://udn.com/news/story/7321/9602826",
+   "聯合報：判決理由，橫跨六屆、非一時失慮 https://udn.com/news/story/7321/9603945"
+  ]
+ },
+ {
+  "id": "fee_lyj.C164",
+  "slug": "fee_lyj",
+  "kind": "C",
+  "text": "程序指標：搜索到起訴約 13–14 個月，比同黨林岱樺案慢很多。地檢署沒有說明原因；這只是時間差異，不推論原因。",
+  "sources": [
+   "世界日報：台南市議會國民黨團比較林岱樺與林宜瑾偵辦速度（原連結失效，依 2026/12/7 審查） https://www.worldjournal.com/wj/amp/story/121218/8829633"
+  ]
+ },
+ {
+  "id": "fee_lyj.C165",
+  "slug": "fee_lyj",
+  "kind": "C",
+  "text": "黨內處理：民進黨廉政會表示一審有罪就一定要處分，最低停權。",
+  "sources": [
+   "公視：林宜瑾一審與廉政會表態 https://news.pts.org.tw/article/815860"
+  ]
+ },
+ {
+  "id": "fee_lyj.R166",
+  "slug": "fee_lyj",
+  "kind": "R",
+  "text": "說法「「助理費是民代共業，用在服務處」」→ 查核：法院認定款項也用在個人支出，且非一時失慮；起訴也列胞弟車禍賠償。",
+  "sources": [
+   "聯合報：林宜瑾一審 7 年、認罪並全數繳回 https://udn.com/news/story/7321/9602826",
+   "聯合報：判決理由，橫跨六屆、非一時失慮 https://udn.com/news/story/7321/9603945"
+  ]
+ },
+ {
+  "id": "fee_lyj.R167",
+  "slug": "fee_lyj",
+  "kind": "R",
+  "text": "說法「「同黨不同命」」→ 查核：偵辦時間確實比林岱樺案長；一審刑度卻沒有比較輕。",
+  "sources": [
+   "世界日報：台南市議會國民黨團比較林岱樺與林宜瑾偵辦速度（原連結失效，依 2026/12/7 審查） https://www.worldjournal.com/wj/amp/story/121218/8829633"
+  ]
+ },
+ {
+  "id": "fee_rlx.P168",
+  "slug": "fee_rlx",
+  "kind": "P",
+  "text": "冉齡軒（台中市議員）：被告；4 年確定；入監未查到",
+  "sources": [
+   "中央社：冉齡軒 4 年確定、啟動防逃 https://www.cna.com.tw/news/asoc/202607160087.aspx"
+  ]
+ },
+ {
+  "id": "fee_rlx.P169",
+  "slug": "fee_rlx",
+  "kind": "P",
+  "text": "邱裕明（丈夫、葬儀社經營者）：共犯；二審 3 年 8 月",
+  "sources": [
+   "Taiwan News：冉齡軒二審、手法與期間 https://www.taiwannews.com.tw/news/6090681",
+   "三立：冉齡軒起訴與 70 萬交保、二審改判 https://www.setn.com/klist/313592"
+  ]
+ },
+ {
+  "id": "fee_rlx.C170",
+  "slug": "fee_rlx",
+  "kind": "C",
+  "text": "目前狀態：4 年徒刑確定，法院已通知檢方啟動防逃機制；是否已入監服刑，目前未查到公開報導。",
+  "sources": [
+   "中央社：冉齡軒 4 年確定、啟動防逃 https://www.cna.com.tw/news/asoc/202607160087.aspx"
+  ]
+ },
+ {
+  "id": "fee_rlx.C171",
+  "slug": "fee_rlx",
+  "kind": "C",
+  "text": "案情：她與經營葬儀社的丈夫，把葬儀社臨時工列為助理並高報薪資；起訴指一半用在私人開銷，包括供養師父。",
+  "sources": [
+   "Taiwan News：冉齡軒二審、手法與期間 https://www.taiwannews.com.tw/news/6090681",
+   "三立：冉齡軒起訴與 70 萬交保、二審改判 https://www.setn.com/klist/313592"
+  ]
+ },
+ {
+  "id": "fee_rlx.C172",
+  "slug": "fee_rlx",
+  "kind": "C",
+  "text": "被告說法：她主張議員助理費 24 萬元是總額補助，可以「大水庫」自行分配；法院沒有採納。",
+  "sources": [
+   "自由時報：冉齡軒曾羈押 2 個多月、主張「大水庫」 https://news.ltn.com.tw/news/politics/breakingnews/4122613"
+  ]
+ },
+ {
+  "id": "fee_rlx.C173",
+  "slug": "fee_rlx",
+  "kind": "C",
+  "text": "對照：金額只有 148 萬卻判 4 年。報導顯示她否認、主張「大水庫」，沒有自白減刑的空間；完整量刑理由待判決核對。",
+  "sources": [
+   "自由時報：冉齡軒曾羈押 2 個多月、主張「大水庫」 https://news.ltn.com.tw/news/politics/breakingnews/4122613"
+  ]
+ },
+ {
+  "id": "fee_rlx.R174",
+  "slug": "fee_rlx",
+  "kind": "R",
+  "text": "說法「「助理費是大水庫，議員可自行分配」」→ 查核：法院三審都依貪污罪判 4 年。",
+  "sources": [
+   "自由時報：冉齡軒曾羈押 2 個多月、主張「大水庫」 https://news.ltn.com.tw/news/politics/breakingnews/4122613",
+   "中央社：冉齡軒 4 年確定、啟動防逃 https://www.cna.com.tw/news/asoc/202607160087.aspx",
+   "聯合報：高虹安與童仲彥案刑度差異的理由 https://udn.com/news/story/6656/9207341"
+  ]
+ },
+ {
+  "id": "fee_tsh.P175",
+  "slug": "fee_tsh",
+  "kind": "P",
+  "text": "蔡淑惠（台南市議員）：被告；二審 2 年緩刑；未再參選",
+  "sources": [
+   "ETtoday：蔡淑惠一審 2 年緩刑、各罪刑度 https://www.ettoday.net/news/20250512/2959067.htm",
+   "聯合報：蔡淑惠二審駁回、檢方質疑自白 https://udn.com/news/story/7321/9530423",
+   "聯合報：蔡淑惠最後總質詢、2021/3/8 遭搜索 https://udn.com/news/story/7326/9552661"
+  ]
+ },
+ {
+  "id": "fee_tsh.P176",
+  "slug": "fee_tsh",
+  "kind": "P",
+  "text": "黃姓前夫等 3 人（助理）：共犯；認罪、繳回",
+  "sources": [
+   "ETtoday：蔡淑惠一審 2 年緩刑、各罪刑度 https://www.ettoday.net/news/20250512/2959067.htm",
+   "聯合報：蔡淑惠二審駁回、檢方質疑自白 https://udn.com/news/story/7321/9530423"
+  ]
+ },
+ {
+  "id": "fee_tsh.C177",
+  "slug": "fee_tsh",
+  "kind": "C",
+  "text": "目前狀態：台南高分院駁回檢方上訴，維持 2 年、緩刑 5 年，可上訴。",
+  "sources": [
+   "聯合報：蔡淑惠二審駁回、檢方質疑自白 https://udn.com/news/story/7321/9530423"
+  ]
+ },
+ {
+  "id": "fee_tsh.C178",
+  "slug": "fee_tsh",
+  "kind": "C",
+  "text": "檢方主張：檢方認為她直到最後一次偵查庭才遞狀認罪，對細節又稱不知情，不該依自白減刑；二審沒有採納。",
+  "sources": [
+   "聯合報：蔡淑惠二審駁回、檢方質疑自白 https://udn.com/news/story/7321/9530423"
+  ]
+ },
+ {
+  "id": "fee_tsh.C179",
+  "slug": "fee_tsh",
+  "kind": "C",
+  "text": "偵審時長：她說 2021/3/8 遭搜索，歷經約 4 年司法程序；自由時報同一則寫成 2011 年。聯合報的 2021 年與「約 4 年司法程序」、2025 年一審的時序一致，暫以 2021 為準，待搜索或起訴原始紀錄確認。",
+  "sources": [
+   "聯合報：蔡淑惠最後總質詢、2021/3/8 遭搜索 https://udn.com/news/story/7326/9552661",
+   "自由時報：蔡淑惠最後總質詢（年份與他報不同） https://news.ltn.com.tw/news/politics/breakingnews/5464781"
+  ]
+ },
+ {
+  "id": "fee_tsh.C180",
+  "slug": "fee_tsh",
+  "kind": "C",
+  "text": "政治後果：2026/6 在議會做最後一次總質詢，宣布告別 33 年從政。",
+  "sources": [
+   "聯合報：蔡淑惠最後總質詢、2021/3/8 遭搜索 https://udn.com/news/story/7326/9552661"
+  ]
+ },
+ {
+  "id": "fee_tsh.R181",
+  "slug": "fee_tsh",
+  "kind": "R",
+  "text": "說法「「錢沒有用在私人身上」」→ 查核：法院仍認定構成貪污，但量刑上考量繳回與自白。",
+  "sources": [
+   "聯合報：蔡淑惠二審駁回、檢方質疑自白 https://udn.com/news/story/7321/9530423",
+   "ETtoday：蔡淑惠一審 2 年緩刑、各罪刑度 https://www.ettoday.net/news/20250512/2959067.htm"
+  ]
+ },
+ {
+  "id": "fuku.P182",
+  "slug": "fuku",
+  "kind": "P",
+  "text": "馬英九（總統（2011））：核災後禁止五縣食品；—",
+  "sources": [
+   "衛福部：2015 通報 286 件產品製造地疑涉五縣 https://www.mohw.gov.tw/cp-2642-20934-1.html"
+  ]
+ },
+ {
+  "id": "fuku.P183",
+  "slug": "fuku",
+  "kind": "P",
+  "text": "郝龍斌、賴士葆（國民黨副主席、立委）：2018 公投第 9 案領銜人；公投通過",
+  "sources": [
+   "食力：公投領銜人與陳時中回應 https://www.foodnext.net/column/columnist/paper/5852263545"
+  ]
+ },
+ {
+  "id": "fuku.P184",
+  "slug": "fuku",
+  "kind": "P",
+  "text": "蔡英文（總統）：2022 有條件開放；開放前與安倍通話；—",
+  "sources": [
+   "TVBS：安倍稱台灣已跨越 CPTPP 障礙 https://news.tvbs.com.tw/politics/1712769"
+  ]
+ },
+ {
+  "id": "fuku.P185",
+  "slug": "fuku",
+  "kind": "P",
+  "text": "蘇貞昌（行政院長（2022））：稱核食絕不准進口、檢驗量能 7 萬件；—",
+  "sources": [
+   "中央社：蘇貞昌稱核食絕不准進口（2021/9/23）https://www.cna.com.tw/news/aipl/202109230302.aspx",
+   "行政院：蘇貞昌稱檢測量能每年約 7 萬件 https://www.ey.gov.tw/Page/9277F759E41CCD91/8b6d67e0-36ff-4aa1-90cf-dd5a9bf57e46"
+  ]
+ },
+ {
+  "id": "fuku.P186",
+  "slug": "fuku",
+  "kind": "P",
+  "text": "鄧振中（政務委員）：說日方若提福島食品需面對；—",
+  "sources": [
+   "天下：鄧振中稱日方若提福島食品需面對處理 https://www.cw.com.tw/article/5118226"
+  ]
+ },
+ {
+  "id": "fuku.P187",
+  "slug": "fuku",
+  "kind": "P",
+  "text": "姜至剛（食藥署長（2025））：稱無反對意見、與中日爭議無關；—",
+  "sources": [
+   "聯合報：解禁後發現輻射將公告並調升抽驗率 https://udn.com/news/story/7266/9155552",
+   "中時：日本農相歡迎、解禁時機（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20251122900081-420501"
+  ]
+ },
+ {
+  "id": "fuku.P188",
+  "slug": "fuku",
+  "kind": "P",
+  "text": "曾銘宗（國民黨團總召）：2021 質詢是否為 CPTPP 開放；—",
+  "sources": [
+   "中央社：蘇貞昌稱核食絕不准進口（2021/9/23）https://www.cna.com.tw/news/aipl/202109230302.aspx"
+  ]
+ },
+ {
+  "id": "fuku.P189",
+  "slug": "fuku",
+  "kind": "P",
+  "text": "李彥秀（國民黨立委）：批 2025 解禁時機；—",
+  "sources": [
+   "聯合報：解禁時機與各黨 https://udn.com/news/story/7266/9155629"
+  ]
+ },
+ {
+  "id": "fuku.P190",
+  "slug": "fuku",
+  "kind": "P",
+  "text": "黃國昌（民眾黨主席）：要求嚴格把關；—",
+  "sources": [
+   "風傳媒：黃國昌 2024（原連結失效，依 2026/12/7 審查） https://www.storm.mg/keyword/福島食品"
+  ]
+ },
+ {
+  "id": "fuku.P191",
+  "slug": "fuku",
+  "kind": "P",
+  "text": "邱臣遠（民眾黨團總召（2022））：不反對，要求溝通、溯源與標示；—",
+  "sources": [
+   "中央社：各黨團 2022 立場 https://www.cna.com.tw/news/aipl/202202080119.aspx"
+  ]
+ },
+ {
+  "id": "fuku.C192",
+  "slug": "fuku",
+  "kind": "C",
+  "text": "數據：日本食品邊境檢驗 27 萬多批全部合格，這點沒有反證；但其中五縣食品只有 2022 年後的 24,304 批，其餘多是五縣以外產品。微量檢出以茶類最多（0.62%）。",
+  "sources": [
+   "TVBS：2025/11/21 回歸常態 https://health.tvbs.com.tw/nutrition/359164",
+   "中時：日本農相歡迎、解禁時機（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20251122900081-420501",
+   "聯合報：解禁後發現輻射將公告並調升抽驗率 https://udn.com/news/story/7266/9155552"
+  ]
+ },
+ {
+  "id": "fuku.C193",
+  "slug": "fuku",
+  "kind": "C",
+  "text": "出入：2021 年蘇貞昌說「核食絕不准進口」，2022 年開放五縣，政府的解釋是五縣食品不等於核食。官方說過的檢驗量能有 7 萬件與 4 萬件兩種，統計範圍是否相同待核對；預告期「無反對意見」的根據只有 6 份意見（「無反對意見」屬實，但總共只有 6 份意見，不能代表多數民意）；2025 年解禁後改為抽驗，比例沒有公布。",
+  "sources": [
+   "中央社：蘇貞昌稱核食絕不准進口（2021/9/23）https://www.cna.com.tw/news/aipl/202109230302.aspx",
+   "TVBS：蘇貞昌稱絕不會進口核食（2022/1/18）https://news.tvbs.com.tw/politics/1693896",
+   "行政院：蘇貞昌稱檢測量能每年約 7 萬件 https://www.ey.gov.tw/Page/9277F759E41CCD91/8b6d67e0-36ff-4aa1-90cf-dd5a9bf57e46"
+  ]
+ },
+ {
+  "id": "fuku.C194",
+  "slug": "fuku",
+  "kind": "C",
+  "text": "政治：國民黨 2018 推動的公投以 779 萬票通過維持禁令，效力 2 年過後民進黨政府分三階段開放。政府說開放與 CPTPP 無關，日方卻多次把兩者連在一起；台灣至今仍未進入入會程序。",
+  "sources": [
+   "中選會：2018 公投結果（原連結失效，依 2026/12/7 審查） https://clarify.cec.gov.tw:443/upload/file/2018-12-03/9617f16e-8616-42d9-b052-a6efa6595712/c0e7ec8903c018054138e2f7b5a409cc.pdf",
+   "衛福部：日本食品管制預告（2024/7）https://mohw.gov.tw/cp-2704-79441-1.html",
+   "TVBS：2025/11/21 回歸常態 https://health.tvbs.com.tw/nutrition/359164"
+  ]
+ },
+ {
+  "id": "fuku.R195",
+  "slug": "fuku",
+  "kind": "R",
+  "text": "說法「「27 萬批全部合格」」→ 查核：數字屬實；但五縣食品只占 24,304 批，其餘多是五縣以外的日本產品。",
+  "sources": [
+   "TVBS：2025/11/21 回歸常態 https://health.tvbs.com.tw/nutrition/359164",
+   "中時：日本農相歡迎、解禁時機（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20251122900081-420501",
+   "聯合報：解禁後發現輻射將公告並調升抽驗率 https://udn.com/news/story/7266/9155552"
+  ]
+ },
+ {
+  "id": "fuku.R196",
+  "slug": "fuku",
+  "kind": "R",
+  "text": "說法「「核食絕不准進口」」→ 查核：2022/2 開放五縣食品；政府的說法是五縣食品不等於核食，「不能貼標籤」。",
+  "sources": [
+   "中央社：蘇貞昌稱核食絕不准進口（2021/9/23）https://www.cna.com.tw/news/aipl/202109230302.aspx",
+   "TVBS：蘇貞昌稱絕不會進口核食（2022/1/18）https://news.tvbs.com.tw/politics/1693896",
+   "中央社：2022 雙證與標準比較 https://www.cna.com.tw/news/aipl/202202080049.aspx"
+  ]
+ },
+ {
+  "id": "fuku.R197",
+  "slug": "fuku",
+  "kind": "R",
+  "text": "說法「檢驗量能」→ 查核：核安會 2025 盤點：約 4 萬件；另有報導稱維持 7 萬件以上。",
+  "sources": [
+   "行政院：蘇貞昌稱檢測量能每年約 7 萬件 https://www.ey.gov.tw/Page/9277F759E41CCD91/8b6d67e0-36ff-4aa1-90cf-dd5a9bf57e46",
+   "公視：27 萬批、微量檢出統計 https://news.pts.org.tw/article/782493",
+   "食力：解禁後改風險分級抽驗 https://www.foodnext.net/news/newsnow/paper/6471131288"
+  ]
+ },
+ {
+  "id": "fuku.R198",
+  "slug": "fuku",
+  "kind": "R",
+  "text": "說法「預告期「無反對意見」」→ 查核：全部只收到 6 份意見：1 份贊成、4 份詢問；2018 公投曾有 779 萬票同意維持禁令。",
+  "sources": [
+   "聯合報：解禁後發現輻射將公告並調升抽驗率 https://udn.com/news/story/7266/9155552",
+   "TVBS：2025/11/21 回歸常態 https://health.tvbs.com.tw/nutrition/359164",
+   "中選會：2018 公投結果（原連結失效，依 2026/12/7 審查） https://clarify.cec.gov.tw:443/upload/file/2018-12-03/9617f16e-8616-42d9-b052-a6efa6595712/c0e7ec8903c018054138e2f7b5a409cc.pdf"
+  ]
+ },
+ {
+  "id": "fuku.R199",
+  "slug": "fuku",
+  "kind": "R",
+  "text": "說法「解禁後持續把關」→ 查核：解禁後的抽驗比例、批數官方未公布；地方衛生局另有市售抽驗，如苗栗 2025 年 36 件全合格。",
+  "sources": [
+   "聯合報：解禁後發現輻射將公告並調升抽驗率 https://udn.com/news/story/7266/9155552",
+   "苗栗縣衛生局：2025 年市售日本食品抽驗 36 件 https://www.fda.gov.tw/tc/csmnewsContent.aspx?id=t624072&mid=267"
+  ]
+ },
+ {
+  "id": "fuku.R200",
+  "slug": "fuku",
+  "kind": "R",
+  "text": "說法「產地申報可靠」→ 查核：2015 年通報 286 件產品製造地疑涉五縣；2016 年又查出 41 品項；輻射都未檢出。",
+  "sources": [
+   "中央社：2022 雙證與標準比較 https://www.cna.com.tw/news/aipl/202202080049.aspx",
+   "衛福部：2015 通報 286 件產品製造地疑涉五縣 https://www.mohw.gov.tw/cp-2642-20934-1.html",
+   "衛福部：2016 標示查核 41 品項 https://mohw.gov.tw/cp-2704-9635-1.html"
+  ]
+ },
+ {
+  "id": "fuku.R201",
+  "slug": "fuku",
+  "kind": "R",
+  "text": "說法「與 CPTPP 無關」→ 查核：安倍在開放時說台灣已跨越 CPTPP 障礙；日本工商會 2023 年以 CPTPP 為由要求完全取消；2025/11 執委會仍未納入台灣。",
+  "sources": [
+   "自由時報：蘇貞昌 CPTPP（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/news/politics/breakingnews/3845144",
+   "天下：鄧振中稱日方若提福島食品需面對處理 https://www.cw.com.tw/article/5118226",
+   "TVBS：安倍稱台灣已跨越 CPTPP 障礙 https://news.tvbs.com.tw/politics/1712769"
+  ]
+ },
+ {
+  "id": "fuku.R202",
+  "slug": "fuku",
+  "kind": "R",
+  "text": "說法「解禁與中日爭議無關」→ 查核：預告（8/29）早於爭議；公告（11/21）在爭議期間；日本農相公開歡迎。",
+  "sources": [
+   "中時：日本農相歡迎、解禁時機（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20251122900081-420501"
+  ]
+ },
+ {
+  "id": "gamble81.P203",
+  "slug": "gamble81",
+  "kind": "P",
+  "text": "王女（記帳代理人）：被告；偵查中羈押；起訴",
+  "sources": [
+   "中央社：博弈集團洗錢 81 億、記帳代理人起訴 https://www.cna.com.tw/news/asoc/202611120069.aspx"
+  ]
+ },
+ {
+  "id": "gamble81.C204",
+  "slug": "gamble81",
+  "kind": "C",
+  "text": "目前狀態：2026/7/16 搜索；11/12 起訴王、李兩名記帳及報稅代理人、事務所員工與提供公司帳戶者共 4 人；法院程序未查到。",
+  "sources": [
+   "Sigma（轉述中檢新聞稿）：2026/7/16 會同國稅局搜索；王女另涉指示員工虛開發票 https://sigma.world/zh-hant/news/taiwan-gambling-money-laundering-28-shell-companies/",
+   "中央社：博弈集團洗錢 81 億、記帳代理人起訴 https://www.cna.com.tw/news/asoc/202611120069.aspx",
+   "自由時報：中檢起訴 4 人，王姓、李姓記帳及報稅代理人利用 28 家人頭公司帳戶 https://news.ltn.com.tw/news/society/breakingnews/5638753"
+  ]
+ },
+ {
+  "id": "gamble81.C205",
+  "slug": "gamble81",
+  "kind": "C",
+  "text": "缺口：報導沒有提到博弈集團主嫌是否到案；被起訴的是協助開設帳戶的記帳代理人等人。",
+  "sources": [
+   "中央社：博弈集團洗錢 81 億、記帳代理人起訴 https://www.cna.com.tw/news/asoc/202611120069.aspx"
+  ]
+ },
+ {
+  "id": "hong_bw.P206",
+  "slug": "hong_bw",
+  "kind": "P",
+  "text": "洪柏葳（前議員）：被告；一審 2 年 2 月",
+  "sources": [
+   "中央社：洪柏葳一審 2 年 2 月 https://www.cna.com.tw/news/asoc/202611030126.aspx"
+  ]
+ },
+ {
+  "id": "hong_bw.C207",
+  "slug": "hong_bw",
+  "kind": "C",
+  "text": "目前狀態：彰化地院一審：加重詐欺 6 罪各 1 年 8 月，應執行 2 年 2 月，可上訴。",
+  "sources": [
+   "中央社：洪柏葳一審 2 年 2 月 https://www.cna.com.tw/news/asoc/202611030126.aspx"
+  ]
+ },
+ {
+  "id": "hong_bw.C208",
+  "slug": "hong_bw",
+  "kind": "C",
+  "text": "案情：法院認定他參與收購帳戶，偵審中均自白，但不是核心成員。",
+  "sources": [
+   "中央社：洪柏葳一審 2 年 2 月 https://www.cna.com.tw/news/asoc/202611030126.aspx"
+  ]
+ },
+ {
+  "id": "hong_bw.C209",
+  "slug": "hong_bw",
+  "kind": "C",
+  "text": "另案：他另因擔任車手，北院 2025 年初判 1 年 5 月；新北檢 2025/9/10 就另一筆面交 125 萬起訴、求刑 2 年；他曾對警方說不知道自己是車手。",
+  "sources": [
+   "中央社：洪柏葳車手案北院 2025 年初判 1 年 5 月；新北檢 2025/9 另案起訴求刑 2 年 https://www.cna.com.tw/news/asoc/202509100389.aspx",
+   "自由時報：洪柏葳另案擔任車手被聲押（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/news/society/paper/1680626"
+  ]
+ },
+ {
+  "id": "hsu_case.P210",
+  "slug": "hsu_case",
+  "kind": "P",
+  "text": "徐巧芯（立委）：被告發人；未列被告",
+  "sources": [
+   "中央社：台灣基進告發徐巧芯、北檢分他案、富邦銀聲明 https://www.cna.com.tw/news/asoc/202406130109.aspx"
+  ]
+ },
+ {
+  "id": "hsu_case.P211",
+  "slug": "hsu_case",
+  "kind": "P",
+  "text": "台灣基進（政黨）：告發人；—",
+  "sources": [
+   "中央社：台灣基進告發徐巧芯、北檢分他案、富邦銀聲明 https://www.cna.com.tw/news/asoc/202406130109.aspx"
+  ]
+ },
+ {
+  "id": "hsu_case.C212",
+  "slug": "hsu_case",
+  "kind": "C",
+  "text": "目前狀態：北檢分他字案處理，之後沒有起訴或簽結的公開資訊。",
+  "sources": [
+   "中央社：台灣基進告發徐巧芯、北檢分他案、富邦銀聲明 https://www.cna.com.tw/news/asoc/202406130109.aspx"
+  ]
+ },
+ {
+  "id": "hsu_case.C213",
+  "slug": "hsu_case",
+  "kind": "C",
+  "text": "告發內容：台灣基進指她協助婆婆向富邦銀行借款涉詐貸，資金流入大姑劉向婕。",
+  "sources": [
+   "中央社：台灣基進告發徐巧芯、北檢分他案、富邦銀聲明 https://www.cna.com.tw/news/asoc/202406130109.aspx"
+  ]
+ },
+ {
+  "id": "hsu_case.C214",
+  "slug": "hsu_case",
+  "kind": "C",
+  "text": "各方回應：徐巧芯請檢方調查；富邦銀稱無超貸、無關說。",
+  "sources": [
+   "中央社：台灣基進告發徐巧芯、北檢分他案、富邦銀聲明 https://www.cna.com.tw/news/asoc/202406130109.aspx"
+  ]
+ },
+ {
+  "id": "hsu_case.C215",
+  "slug": "hsu_case",
+  "kind": "C",
+  "text": "讀法：法務部把他字案列為「其他偵查案件」；檢察官可簽結存查，或簽請改分偵字案。分他字案不代表當事人已被列為被告。查不到結果不等於沒有結論。",
+  "sources": [
+   "法務部：檢察案件編號計數分案報結實施要點（他字為其他偵查案件） https://mojlaw.moj.gov.tw/LawContent.aspx?lsid=FL010189&media=print"
+  ]
+ },
+ {
+  "id": "hsu_case.R216",
+  "slug": "hsu_case",
+  "kind": "R",
+  "text": "說法「「利用職權詐貸」」→ 查核：富邦銀稱無超貸；檢方未公開結論。",
+  "sources": [
+   "中央社：台灣基進告發徐巧芯、北檢分他案、富邦銀聲明 https://www.cna.com.tw/news/asoc/202406130109.aspx"
+  ]
+ },
+ {
+  "id": "imb.P217",
+  "slug": "imb",
+  "kind": "P",
+  "text": "曾耀鋒（im.B 主嫌）：被告；吸金部分確定；定讞前一直羈押",
+  "sources": [
+   "最高法院 114 年度台上字第 4674 號判決（im.B）（原連結失效，依 2026/12/7 審查） https://judgment.judicial.gov.tw/FILES/TPSM/114%2c%e5%8f%b0%e4%b8%8a%2c4674%2c20251230%2c1.pdf",
+   "三立：im.B 二審與延押 https://www.setn.com/klist/552015"
+  ]
+ },
+ {
+  "id": "imb.C218",
+  "slug": "imb",
+  "kind": "C",
+  "text": "目前狀態：最高法院判決銀行法吸金部分確定，洗錢罪與犯罪所得沒收撤銷發回高院更審。",
+  "sources": [
+   "最高法院 114 年度台上字第 4674 號判決（im.B）（原連結失效，依 2026/12/7 審查） https://judgment.judicial.gov.tw/FILES/TPSM/114%2c%e5%8f%b0%e4%b8%8a%2c4674%2c20251230%2c1.pdf",
+   "中央社：最高法院 2025/12/30 依銀行法判曾耀鋒 13 年、張淑芬 9 年 6 月確定，洗錢與沒收發回 https://www.cna.com.tw/news/asoc/202512300222.aspx"
+  ]
+ },
+ {
+  "id": "imb.C219",
+  "slug": "imb",
+  "kind": "C",
+  "text": "常見誤解：媒體常寫「定讞 13 年」，實際只確定一部分，洗錢與沒收仍在審理。",
+  "sources": [
+   "TVBS：im.B 定讞相關報導 https://news.tvbs.com.tw/news/searchresult/im.B/news",
+   "最高法院 114 年度台上字第 4674 號判決（im.B）（原連結失效，依 2026/12/7 審查） https://judgment.judicial.gov.tw/FILES/TPSM/114%2c%e5%8f%b0%e4%b8%8a%2c4674%2c20251230%2c1.pdf"
+  ]
+ },
+ {
+  "id": "imb.C220",
+  "slug": "imb",
+  "kind": "C",
+  "text": "被害人：自救會長期批評錢追不回；依法金錢混同時要等判決確定才發還。",
+  "sources": [
+   "三立：im.B 二審與延押 https://www.setn.com/klist/552015"
+  ]
+ },
+ {
+  "id": "imb.R221",
+  "slug": "imb",
+  "kind": "R",
+  "text": "說法「「im.B 定讞 13 年」」→ 查核：只有吸金部分確定，洗錢與沒收發回。",
+  "sources": [
+   "TVBS：im.B 定讞相關報導 https://news.tvbs.com.tw/news/searchresult/im.B/news",
+   "最高法院 114 年度台上字第 4674 號判決（im.B）（原連結失效，依 2026/12/7 審查） https://judgment.judicial.gov.tw/FILES/TPSM/114%2c%e5%8f%b0%e4%b8%8a%2c4674%2c20251230%2c1.pdf"
+  ]
+ },
+ {
+  "id": "kmt_hezh.P222",
+  "slug": "kmt_hezh",
+  "kind": "P",
+  "text": "何智輝（前立委）：13 年定讞；通緝中",
+  "sources": [
+   "中央社：何智輝13年定讞（2016/12/21） https://www.cna.com.tw/news/asoc/201612210416.aspx",
+   "自由時報：行賄法官、通緝至2035、未依速審法減刑 https://news.ltn.com.tw/news/society/breakingnews/1924326"
+  ]
+ },
+ {
+  "id": "kmt_hezh.C223",
+  "slug": "kmt_hezh",
+  "kind": "C",
+  "text": "目前狀態：通緝中，未到案執行。",
+  "sources": [
+   "自由時報：行賄法官、通緝至2035、未依速審法減刑 https://news.ltn.com.tw/news/society/breakingnews/1924326"
+  ]
+ },
+ {
+  "id": "kmt_hezh.C224",
+  "slug": "kmt_hezh",
+  "kind": "C",
+  "text": "判決認定：立委任內藉預算審查職權，促使提前發放銅鑼基地獎勵金，挪償私人債務。",
+  "sources": [
+   "自由時報：行賄法官、通緝至2035、未依速審法減刑 https://news.ltn.com.tw/news/society/breakingnews/1924326"
+  ]
+ },
+ {
+  "id": "kmt_hezh.C225",
+  "slug": "kmt_hezh",
+  "kind": "C",
+  "text": "行賄法官：更一審曾因行賄審判長獲判無罪，被收買法官均已判刑定讞入監。",
+  "sources": [
+   "自由時報：行賄法官、通緝至2035、未依速審法減刑 https://news.ltn.com.tw/news/society/breakingnews/1924326"
+  ]
+ },
+ {
+  "id": "kmt_hezh.C226",
+  "slug": "kmt_hezh",
+  "kind": "C",
+  "text": "未減刑：最高法院認延滯出於被告自身，不依速審法減刑。",
+  "sources": [
+   "自由時報：行賄法官、通緝至2035、未依速審法減刑 https://news.ltn.com.tw/news/society/breakingnews/1924326"
+  ]
+ },
+ {
+  "id": "kmt_licq.P227",
+  "slug": "kmt_licq",
+  "kind": "P",
+  "text": "李朝卿（前南投縣長）：21 年 2 月；服刑中",
+  "sources": [
+   "新頭殼：合併執行21年2月定讞（2025/1/24） https://newtalk.tw/news/view/2025-01-24/954508"
+  ]
+ },
+ {
+  "id": "kmt_licq.P228",
+  "slug": "kmt_licq",
+  "kind": "P",
+  "text": "簡瑞祺（妻舅）：6 年 6 月；未查到",
+  "sources": [
+   "台灣英文新聞（轉中央社）：歷審與17罪定讞 https://www.taiwannews.com.tw/zh/news/5918316"
+  ]
+ },
+ {
+  "id": "kmt_licq.C229",
+  "slug": "kmt_licq",
+  "kind": "C",
+  "text": "目前狀態：服刑中；若無假釋，報導估約 89 歲出獄。",
+  "sources": [
+   "新頭殼：合併執行21年2月定讞（2025/1/24） https://newtalk.tw/news/view/2025-01-24/954508"
+  ]
+ },
+ {
+  "id": "kmt_licq.C230",
+  "slug": "kmt_licq",
+  "kind": "C",
+  "text": "判決認定：縣長任內在莫拉克等災修工程向包商收回扣，妻舅擔任白手套。",
+  "sources": [
+   "公視：李朝卿8罪定讞、須入監（2018/10） https://news.pts.org.tw/article/410318",
+   "台灣英文新聞（轉中央社）：歷審與17罪定讞 https://www.taiwannews.com.tw/zh/news/5918316"
+  ]
+ },
+ {
+  "id": "kmt_licq.C231",
+  "slug": "kmt_licq",
+  "kind": "C",
+  "text": "歷審：一審 30 年；最高法院分批定讞，2025/1/24 合併執行 21 年 2 月確定。",
+  "sources": [
+   "公視：一審30年、所得逾3,173萬 https://news.pts.org.tw/article/305125",
+   "新頭殼：合併執行21年2月定讞（2025/1/24） https://newtalk.tw/news/view/2025-01-24/954508"
+  ]
+ },
+ {
+  "id": "kmt_licq.C232",
+  "slug": "kmt_licq",
+  "kind": "C",
+  "text": "當事人說法：稱沒拿錢、司法成選舉工具；法院不採。",
+  "sources": [
+   "公視：李朝卿稱司法成選舉工具 https://news.pts.org.tw/article/410376"
+  ]
+ },
+ {
+  "id": "kmt_licq.R233",
+  "slug": "kmt_licq",
+  "kind": "R",
+  "text": "說法「「司法成選舉工具」」→ 查核：各審均判有罪，定讞時點與選舉接近屬實。",
+  "sources": [
+   "公視：李朝卿稱司法成選舉工具 https://news.pts.org.tw/article/410376",
+   "公視：李朝卿8罪定讞、須入監（2018/10） https://news.pts.org.tw/article/410318"
+  ]
+ },
+ {
+  "id": "kmt_linys.P234",
+  "slug": "kmt_linys",
+  "kind": "P",
+  "text": "林益世（前立委）：2 年定讞；收賄更二審；2020/4 假釋",
+  "sources": [
+   "公視：林益世財產來源不明2年定讞、收賄發回（2018/8/22） https://news.pts.org.tw/article/403931",
+   "聯合報：更二審勘驗偵訊光碟（2025/11） https://udn.com/news/story/7321/9150357",
+   "自由時報：林益世2018/9入監、2020/4假釋 https://news.ltn.com.tw/news/society/breakingnews/3135903"
+  ]
+ },
+ {
+  "id": "kmt_linys.P235",
+  "slug": "kmt_linys",
+  "kind": "P",
+  "text": "沈若蘭（林母）：湮滅證據 5 月定讞；—",
+  "sources": [
+   "鏡週刊：2年、罰金1580萬定讞；家人洗錢無罪 https://www.mirrormedia.mg/story/20180822inv010"
+  ]
+ },
+ {
+  "id": "kmt_linys.P236",
+  "slug": "kmt_linys",
+  "kind": "P",
+  "text": "彭愛佳（林妻）：無罪確定；—",
+  "sources": [
+   "鏡週刊：2年、罰金1580萬定讞；家人洗錢無罪 https://www.mirrormedia.mg/story/20180822inv010"
+  ]
+ },
+ {
+  "id": "kmt_linys.C237",
+  "slug": "kmt_linys",
+  "kind": "C",
+  "text": "目前狀態：財產來源不明 2 年已執行完畢；6,300 萬收賄部分在高院更二審；已考取牙醫師。",
+  "sources": [
+   "中央社：6300萬案一審5年6月、二審12年、更一審4年10月 https://www.cna.com.tw/news/asoc/202404160077.aspx",
+   "聯合報：更二審勘驗偵訊光碟（2025/11） https://udn.com/news/story/7321/9150357",
+   "自由時報：林益世考取牙醫師、2020/4假釋 https://news.ltn.com.tw/news/politics/breakingnews/5558255"
+  ]
+ },
+ {
+  "id": "kmt_linys.C238",
+  "slug": "kmt_linys",
+  "kind": "C",
+  "text": "定讞部分：2018/8/22 最高法院判財產來源不明 2 年定讞；索賄 8,300 萬與洗錢部分無罪確定。",
+  "sources": [
+   "公視：林益世財產來源不明2年定讞、收賄發回（2018/8/22） https://news.pts.org.tw/article/403931",
+   "自由時報：林益世2018/9入監、2020/4假釋 https://news.ltn.com.tw/news/society/breakingnews/3135903"
+  ]
+ },
+ {
+  "id": "kmt_linys.C239",
+  "slug": "kmt_linys",
+  "kind": "C",
+  "text": "法律爭點：收賄部分各審在「法定職權說」與「實質影響力說」間反覆；大法庭後採實質影響力說並發回。",
+  "sources": [
+   "公視：大法庭採實質影響力說、發回更審 https://news.pts.org.tw/article/625711"
+  ]
+ },
+ {
+  "id": "kmt_linys.C240",
+  "slug": "kmt_linys",
+  "kind": "C",
+  "text": "讀法：未確定部分推定無罪；纏訟原因主要是法律見解分歧。",
+  "sources": [
+   "公視：大法庭採實質影響力說、發回更審 https://news.pts.org.tw/article/625711"
+  ]
+ },
+ {
+  "id": "kmt_linys.R241",
+  "slug": "kmt_linys",
+  "kind": "R",
+  "text": "說法「「沒有恐嚇也沒有貪污」」→ 查核：收賄部分尚未確定；財產來源不明已確定。",
+  "sources": [
+   "公視：大法庭採實質影響力說、發回更審 https://news.pts.org.tw/article/625711",
+   "公視：林益世財產來源不明2年定讞、收賄發回（2018/8/22） https://news.pts.org.tw/article/403931"
+  ]
+ },
+ {
+  "id": "kmt_liqj.P242",
+  "slug": "kmt_liqj",
+  "kind": "P",
+  "text": "李全教（前台南市議長）：9 月定讞；已期滿",
+  "sources": [
+   "司法院：李全教更二審新聞稿（9月、褫奪公權3年） https://www.judicial.gov.tw/tw/cp-1888-141723-26ef3-1.html",
+   "Yahoo：李全教另涉民事糾紛報導（2025） https://tw.news.yahoo.com/%E5%89%8D%E8%AD%B0%E9%95%B7%E8%A8%AD%E5%B1%801-%E7%A9%BA%E6%89%8B%E5%A5%97%E7%99%BD%E7%8B%BC-%E6%9D%8E%E5%85%A8%E6%95%99%E8%A2%AB%E6%8E%A7%E8%A9%90%E9%A8%99%E8%B2%B7%E6%88%BF%E6%94%BE%E8%B2%B8-%E9%85%92%E5%95%86%E6%85%98%E6%8F%B94500%E8%90%AC%E5%82%B5%E5%8B%99-220000073.html"
+  ]
+ },
+ {
+  "id": "kmt_liqj.C243",
+  "slug": "kmt_liqj",
+  "kind": "C",
+  "text": "目前狀態：已服刑期滿。",
+  "sources": [
+   "Yahoo：李全教另涉民事糾紛報導（2025） https://tw.news.yahoo.com/%E5%89%8D%E8%AD%B0%E9%95%B7%E8%A8%AD%E5%B1%801-%E7%A9%BA%E6%89%8B%E5%A5%97%E7%99%BD%E7%8B%BC-%E6%9D%8E%E5%85%A8%E6%95%99%E8%A2%AB%E6%8E%A7%E8%A9%90%E9%A8%99%E8%B2%B7%E6%88%BF%E6%94%BE%E8%B2%B8-%E9%85%92%E5%95%86%E6%85%98%E6%8F%B94500%E8%90%AC%E5%82%B5%E5%8B%99-220000073.html"
+  ]
+ },
+ {
+  "id": "kmt_liqj.C244",
+  "slug": "kmt_liqj",
+  "kind": "C",
+  "text": "判決認定：透過中間人以「企業家贊助」「同額競選」探詢議員投票意願，對方拒絕，更二審認定只到預備階段。",
+  "sources": [
+   "司法院：李全教更二審新聞稿（9月、褫奪公權3年） https://www.judicial.gov.tw/tw/cp-1888-141723-26ef3-1.html"
+  ]
+ },
+ {
+  "id": "kmt_liqj.C245",
+  "slug": "kmt_liqj",
+  "kind": "C",
+  "text": "刑度變化：一審 4 年、二審 3 年 6 月、更一審 4 年、更二審改判 9 月，檢方未上訴而確定。",
+  "sources": [
+   "中國時報：檢方放棄上訴、提早服刑 https://www.chinatimes.com/newspapers/20200205000722-260107",
+   "中央社：歷審刑度（4年→3年6月→4年→9月） https://www.cna.com.tw/news/asoc/201912310141.aspx"
+  ]
+ },
+ {
+  "id": "kmt_liqj.C246",
+  "slug": "kmt_liqj",
+  "kind": "C",
+  "text": "另案：議員選舉賄選的民事當選無效之訴 2016 年定讞。",
+  "sources": [
+   "三立：議員當選無效定讞（2016/8/30） https://www.setn.com/klist/0/638"
+  ]
+ },
+ {
+  "id": "kmt_liqj.R247",
+  "slug": "kmt_liqj",
+  "kind": "R",
+  "text": "說法「「政治迫害」」→ 查核：歷審皆判有罪，刑度變輕是法律評價改變。",
+  "sources": [
+   "Yahoo：李全教稱政治迫害、南檢回應 https://tw.news.yahoo.com/%E8%AD%B0%E9%95%B7%E8%B3%84%E9%81%B8%E5%88%A4%E5%88%91%E7%A2%BA%E5%AE%9A-%E6%9D%8E%E5%85%A8%E6%95%99%E6%8F%90%E6%97%A9%E6%9C%8D%E5%88%91-201023446.html",
+   "司法院：李全教更二審新聞稿（9月、褫奪公權3年） https://www.judicial.gov.tw/tw/cp-1888-141723-26ef3-1.html"
+  ]
+ },
+ {
+  "id": "kmt_tsaizy.P248",
+  "slug": "kmt_tsaizy",
+  "kind": "P",
+  "text": "蔡正元（前立委）：業務侵占 3 年 6 月；服刑中",
+  "sources": [
+   "聯合報：蔡正元業務侵占3年6月，2025/12/31二審定讞 https://udn.com/news/story/7321/9368627",
+   "聯合報：蔡正元入監、再審駁回 https://udn.com/news/story/7321/9432343"
+  ]
+ },
+ {
+  "id": "kmt_tsaizy.C249",
+  "slug": "kmt_tsaizy",
+  "kind": "C",
+  "text": "目前狀態：在台北監獄服刑，再審聲請遭駁回。",
+  "sources": [
+   "聯合報：蔡正元入監、再審駁回 https://udn.com/news/story/7321/9432343"
+  ]
+ },
+ {
+  "id": "kmt_tsaizy.C250",
+  "slug": "kmt_tsaizy",
+  "kind": "C",
+  "text": "判決認定：處理中影股權案時，業務侵占約 7,172 萬、背信約 2 億 861 萬，合計約 2.8 億（二審判決）；商業會計法另判 6 月可易科。",
+  "sources": [
+   "臺灣高等法院110年度金上重訴字第61號刑事判決（114/12/31）（2026/12/7 核對） https://data.judicial.gov.tw/opendl/JDocFile/TPHM/110%2c%e9%87%91%e4%b8%8a%e9%87%8d%e8%a8%b4%2c61%2c20251231%2c5.pdf",
+   "聯合報：北檢將發監；侵占阿波羅2.8億 https://udn.com/news/story/7321/9383210"
+  ]
+ },
+ {
+  "id": "kmt_tsaizy.C251",
+  "slug": "kmt_tsaizy",
+  "kind": "C",
+  "text": "定讞方式：業務侵占罪不得上訴三審，二審判決即確定。",
+  "sources": [
+   "聯合報：北檢將發監；侵占阿波羅2.8億 https://udn.com/news/story/7321/9383210"
+  ]
+ },
+ {
+  "id": "kmt_tsaizy.C252",
+  "slug": "kmt_tsaizy",
+  "kind": "C",
+  "text": "執行時程：高院因卷證逾 200 宗，判決後約 2 個多月才送檢方。",
+  "sources": [
+   "聯合報：蔡正元業務侵占3年6月，2025/12/31二審定讞 https://udn.com/news/story/7321/9368627"
+  ]
+ },
+ {
+  "id": "kmt_tsaizy.R253",
+  "slug": "kmt_tsaizy",
+  "kind": "R",
+  "text": "說法「「這是政治追殺」」→ 查核：一、二審均判有罪，再審駁回。",
+  "sources": [
+   "聯合報：入監前稱政治追殺 https://udn.com/news/story/6656/9406392",
+   "聯合報：北檢將發監；侵占阿波羅2.8億 https://udn.com/news/story/7321/9383210",
+   "聯合報：蔡正元入監、再審駁回 https://udn.com/news/story/7321/9432343"
+  ]
+ },
+ {
+  "id": "kmt_yankh.P254",
+  "slug": "kmt_yankh",
+  "kind": "P",
+  "text": "顏寬恒（立委）：偽造文書 6 月定讞；貪污更審；現任",
+  "sources": [
+   "聯合報：顏寬恒二審7年10月；偽造文書6月已定讞 https://udn.com/news/story/7321/9068681",
+   "LINE TODAY（轉）：最高法院2026/5/28撤銷發回 https://today.line.me/tw/v3/article/LXzJl7M"
+  ]
+ },
+ {
+  "id": "kmt_yankh.P255",
+  "slug": "kmt_yankh",
+  "kind": "P",
+  "text": "林進福（被指人頭助理）：同案；更審",
+  "sources": [
+   "聯合報：一審內容、同案被告 https://udn.com/news/story/7321/8997914"
+  ]
+ },
+ {
+  "id": "kmt_yankh.C256",
+  "slug": "kmt_yankh",
+  "kind": "C",
+  "text": "目前狀態：現任立委；貪污部分台中高分院更審中，未確定前推定無罪。",
+  "sources": [
+   "LINE TODAY（轉）：最高法院2026/5/28撤銷發回 https://today.line.me/tw/v3/article/LXzJl7M"
+  ]
+ },
+ {
+  "id": "kmt_yankh.C257",
+  "slug": "kmt_yankh",
+  "kind": "C",
+  "text": "定讞部分：假買賣豪宅的偽造文書部分 6 月已定讞。",
+  "sources": [
+   "聯合報：顏寬恒二審7年10月；偽造文書6月已定讞 https://udn.com/news/story/7321/9068681"
+  ]
+ },
+ {
+  "id": "kmt_yankh.C258",
+  "slug": "kmt_yankh",
+  "kind": "C",
+  "text": "撤銷理由：最高法院認為「人頭助理」的認定仍有疑義。",
+  "sources": [
+   "LINE TODAY（轉）：最高法院2026/5/28撤銷發回 https://today.line.me/tw/v3/article/LXzJl7M"
+  ]
+ },
+ {
+  "id": "kmt_yankh.C259",
+  "slug": "kmt_yankh",
+  "kind": "C",
+  "text": "當事人說法：稱林姓助理確有工作、另有自費助理。",
+  "sources": [
+   "NOWnews：顏寬恒辦公室回應 https://www.nownews.com/news/6729675"
+  ]
+ },
+ {
+  "id": "kmt_yankh.R260",
+  "slug": "kmt_yankh",
+  "kind": "R",
+  "text": "說法「「司法羅織」」→ 查核：最高法院確認人頭助理認定有疑義而發回；尚無最終判決。",
+  "sources": [
+   "NOWnews：顏寬恒辦公室回應 https://www.nownews.com/news/6729675",
+   "LINE TODAY（轉）：最高法院2026/5/28撤銷發回 https://today.line.me/tw/v3/article/LXzJl7M"
+  ]
+ },
+ {
+  "id": "kpcompare.P261",
+  "slug": "kpcompare",
+  "kind": "P",
+  "text": "柯文哲（前台北市長、民眾黨創黨主席）：京華城收賄、公益侵占、背信；一審合併 17 年；羈押約 1 年後 7,000 萬交保；二審中",
+  "sources": [
+   "公視：柯文哲案一審 17 年、羈押與交保時序 https://news.pts.org.tw/article/769437",
+   "芋傳媒（中央社）：二審將全案分三部分審理；一審收賄 13 年 https://taronews.tw/2026/10/19/1210337/"
+  ]
+ },
+ {
+  "id": "kpcompare.P262",
+  "slug": "kpcompare",
+  "kind": "P",
+  "text": "沈慶京（威京集團主席）：行賄；一審 10 年；二審中",
+  "sources": [
+   "公視：柯文哲案一審 17 年、羈押與交保時序 https://news.pts.org.tw/article/769437"
+  ]
+ },
+ {
+  "id": "kpcompare.P263",
+  "slug": "kpcompare",
+  "kind": "P",
+  "text": "應曉薇（台北市議員）：京華城案；一審 15 年 6 月；二審中",
+  "sources": [
+   "公視：柯文哲案一審 17 年、羈押與交保時序 https://news.pts.org.tw/article/769437",
+   "放言：一審沈慶京 10 年、應曉薇 15 年 6 月 https://www.fountmedia.io/article/364570"
+  ]
+ },
+ {
+  "id": "kpcompare.P264",
+  "slug": "kpcompare",
+  "kind": "P",
+  "text": "李文宗（柯競總財務長、眾望基金會董事長）：共同收賄部分一審無罪；背信、公益侵占；二審就 4 人薪資背信部分認罪",
+  "sources": [
+   "中央社：李文宗就眾望基金會 4 人薪資約 210 萬背信部分認罪 https://www.cna.com.tw/news/asoc/202610190214.aspx"
+  ]
+ },
+ {
+  "id": "kpcompare.P265",
+  "slug": "kpcompare",
+  "kind": "P",
+  "text": "陳超明（立委）：SOGO 案收賄；二審無罪；高檢署上訴",
+  "sources": [
+   "聯合報：高檢署就陳超明、徐永明等 5 人上訴三審；100 萬匯入陳超明政治獻金專戶 https://udn.com/news/story/7321/9821911"
+  ]
+ },
+ {
+  "id": "kpcompare.P266",
+  "slug": "kpcompare",
+  "kind": "P",
+  "text": "蘇震清（前立委）：SOGO 案收賄；二審維持 10 年，可上訴",
+  "sources": [
+   "中央社：立委涉貪案二審結果、一審時各人黨籍 https://www.cna.com.tw/news/asoc/202608210038.aspx"
+  ]
+ },
+ {
+  "id": "kpcompare.P267",
+  "slug": "kpcompare",
+  "kind": "P",
+  "text": "陳水扁（前總統）：辜仲諒款項、元大案；辜款部分無罪確定；元大案判決確定",
+  "sources": [
+   "維基文庫：最高法院 101 年度台上字第 3895 號（2012/7/26），裁判史含 99 台上 7078（2010/11/11） https://zh.wikisource.org/wiki/%E6%9C%80%E9%AB%98%E6%B3%95%E9%99%A2101%E5%B9%B4%E5%BA%A6%E5%8F%B0%E4%B8%8A%E5%AD%97%E7%AC%AC3895%E8%99%9F%E5%88%91%E4%BA%8B%E5%88%A4%E6%B1%BA",
+   "維基文庫：最高法院 101 年度台上字第 6482 號（元大案，2012/12/20） https://zh.wikisource.org/wiki/%E6%9C%80%E9%AB%98%E6%B3%95%E9%99%A2101%E5%B9%B4%E5%BA%A6%E5%8F%B0%E4%B8%8A%E5%AD%97%E7%AC%AC6482%E8%99%9F%E5%88%91%E4%BA%8B%E5%88%A4%E6%B1%BA",
+   "部落格轉錄最高法院 2010/11/11 新聞稿：辜仲諒案陳水扁、吳淑珍無罪（二手來源） https://blog.udn.com/ying6100/4589601"
+  ]
+ },
+ {
+  "id": "kpcompare.P268",
+  "slug": "kpcompare",
+  "kind": "P",
+  "text": "鄭文燦（前桃園市長）：華亞科案收賄 500 萬；一審審理中；否認犯罪",
+  "sources": [
+   "太報：廖力廷證稱提袋放茶几下、鄭文燦問「這是什麼」；2018/8 退款 1,100 萬 https://www.taisounds.com/news/content/71/251495"
+  ]
+ },
+ {
+  "id": "kpcompare.C269",
+  "slug": "kpcompare",
+  "kind": "C",
+  "text": "核心問題：政治獻金本身合法；法院判斷是不是賄款，看三件事：收錢的人知不知道、有沒有「錢換職務行為」的合意、錢和具體職務行為能不能對上。同樣是匯進政治獻金專戶，京華城案一審認定有對價，SOGO 案陳超明二審認定證據不足。",
+  "sources": [
+   "壹蘋：判決認定「期約賄賂默示合意」、朱亞虎在外等候未參與會談 https://news.nextapple.com/aitech/20260326/F3DB3539BDDA5CBC79DEBFAF8A520C7A",
+   "中央社：高院認無證據證明陳超明、徐永明行收賄 https://www.cna.com.tw/news/asoc/202608210179.aspx"
+  ]
+ },
+ {
+  "id": "kpcompare.C270",
+  "slug": "kpcompare",
+  "kind": "C",
+  "text": "京華城案現況：一審合併 17 年、褫奪公權 6 年；依判決書，210 萬違背職務收賄判 13 年，四罪應執行 17 年。1,500 萬部分未被認定。柯否認犯罪，二審審理中。",
+  "sources": [
+   "公視：柯文哲案一審 17 年、羈押與交保時序 https://news.pts.org.tw/article/769437",
+   "司法院：北院 113 年度金訴字第 51 號判決（收賄 13 年、應執行 17 年） https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TPDM%2C113%2C%E9%87%91%E8%A8%B4%2C51%2C20260326%2C16",
+   "中天：北院新聞稿，1,500 萬缺補強證據、「不另為無罪之諭知」 https://ctinews.com/news/items/gGaMPQbMWK"
+  ]
+ },
+ {
+  "id": "kpcompare.C271",
+  "slug": "kpcompare",
+  "kind": "C",
+  "text": "政治迫害爭議：大選前一週民進黨已批評京華城容積案，監察院 2024/1/24 公布糾正。時序顯示選戰中有政治攻防；但目前查到的公開資料中，沒有可核實的政治指令或施壓紀錄。這不足以證明政治迫害，也不足以排除一切外部影響。",
+  "sources": [
+   "鏡週刊：大選前一週民進黨批評、柯文哲回應；監院調查內容 https://www.mirrormedia.mg/story/20240202inv010",
+   "中央社：監察院糾正京華城容積獎勵（2024/1/24） https://www.cna.com.tw/news/aipl/202401240183.aspx"
+  ]
+ },
+ {
+  "id": "kpcompare.R272",
+  "slug": "kpcompare",
+  "kind": "R",
+  "text": "說法「「政治獻金就不是賄款」」→ 查核：北院認定 210 萬以 7 人頭分拆匯入，與會面、行政轉向時序密接，是收賄前金；二審仍可改判。",
+  "sources": [
+   "公視：柯文哲案一審 17 年、羈押與交保時序 https://news.pts.org.tw/article/769437",
+   "太報（LINE TODAY）：判決時序，2020/3/24–26 七人頭共 210 萬、4/1 傳訊李文宗（原連結失效，依 2026/12/7 審查） https://today.line.me/tw/v3/article/7NJRReJ",
+   "壹蘋：判決認定「期約賄賂默示合意」、朱亞虎在外等候未參與會談 https://news.nextapple.com/aitech/20260326/F3DB3539BDDA5CBC79DEBFAF8A520C7A"
+  ]
+ },
+ {
+  "id": "kpcompare.R273",
+  "slug": "kpcompare",
+  "kind": "R",
+  "text": "說法「「小沈 1500 就是收賄」」→ 查核：一審認定工作簿為柯製作，但缺乏交付的補強證據，不另為無罪諭知。",
+  "sources": [
+   "聯合報：北檢上訴；判決指提領 1,600 萬與工作簿記載時間有間隔 https://udn.com/news/story/7315/9474074",
+   "中天：北院新聞稿，1,500 萬缺補強證據、「不另為無罪之諭知」 https://ctinews.com/news/items/gGaMPQbMWK",
+   "太報：合議庭認定工作簿為柯製作，但自白須有補強證據 https://www.taisounds.com/news/content/71/248901"
+  ]
+ },
+ {
+  "id": "kpcompare.R274",
+  "slug": "kpcompare",
+  "kind": "R",
+  "text": "說法「「陳超明收賄」」→ 查核：二審：無法證明陳知悉主任與對方約定，改判無罪；高檢署上訴。",
+  "sources": [
+   "聯合報：高檢署就陳超明、徐永明等 5 人上訴三審；100 萬匯入陳超明政治獻金專戶 https://udn.com/news/story/7321/9821911",
+   "中央社：高院認無證據證明陳超明、徐永明行收賄 https://www.cna.com.tw/news/asoc/202608210179.aspx"
+  ]
+ },
+ {
+  "id": "kpcompare.R275",
+  "slug": "kpcompare",
+  "kind": "R",
+  "text": "說法「「司法追殺、政治迫害」」→ 查核：大選前一週民進黨已批評此案；監院選後公布糾正；查無可核實的政治指令或施壓紀錄。",
+  "sources": [
+   "芋傳媒（中央社）：二審將全案分三部分審理；一審收賄 13 年 https://taronews.tw/2026/10/19/1210337/",
+   "鏡週刊：大選前一週民進黨批評、柯文哲回應；監院調查內容 https://www.mirrormedia.mg/story/20240202inv010",
+   "中央社：監察院糾正京華城容積獎勵（2024/1/24） https://www.cna.com.tw/news/aipl/202401240183.aspx"
+  ]
+ },
+ {
+  "id": "kpcompare.R276",
+  "slug": "kpcompare",
+  "kind": "R",
+  "text": "說法「「鄭文燦收的是政治獻金」」→ 查核：證人說法不一，曾稱是政治獻金；檢方指近一年後才返還；2018/8 退款 1,100 萬含 600 萬合法獻金。",
+  "sources": [
+   "太報：廖力廷證稱提袋放茶几下、鄭文燦問「這是什麼」；2018/8 退款 1,100 萬 https://www.taisounds.com/news/content/71/251495",
+   "壹蘋：廖力廷稱偵查時服藥致記憶混淆 https://news.nextapple.com/politics/20260512/5EC758585F81A55454414FC6BFC969B3",
+   "Yahoo（FTNN）：檢方指款項近一年後才返還（原連結失效，依 2026/12/7 審查） https://tw.news.yahoo.com/%E9%84%AD%E6%96%87%E7%87%A6%E5%B0%B7%E5%B0%AC%E4%BA%86-%E6%AA%A2%E6%96%B9%E6%8F%904%E9%BB%9E%E6%8E%A7-%E6%94%BE%E5%AE%98%E9%82%B8%E7%9A%84500%E8%90%AC-%E9%9D%9E%E6%94%BF%E6%B2%BB%E7%8D%BB%E9%87%91-030404591.html"
+  ]
+ },
+ {
+  "id": "laf.P277",
+  "slug": "laf",
+  "kind": "P",
+  "text": "郭力恆（海軍上校）：15 年定讞；2025 病逝",
+  "sources": [
+   "公視：郭力恆拉法葉案 15 年、併科罰金 2 億定讞 https://news.pts.org.tw/article/266936",
+   "中央社（GlobalSecurity 轉載）：郭力恆 2025/7 病逝 https://www.globalsecurity.org/wmd/library/news/taiwan/2025/taiwan-250710-cna06.htm"
+  ]
+ },
+ {
+  "id": "laf.P278",
+  "slug": "laf",
+  "kind": "P",
+  "text": "汪傳浦（軍火代理商）：起訴未到案；2015 病逝",
+  "sources": [
+   "新頭殼：2010/5 國際商會仲裁判泰雷茲付至少 5.91 億美元；2005 起訴汪家 https://newtalk.tw/news/view/2010-05-04/5121",
+   "公視：汪傳浦 2009 年通緝、2015 年病逝；最高法院准沒收 3.1 億美元 https://news.pts.org.tw/article/454294"
+  ]
+ },
+ {
+  "id": "laf.P279",
+  "slug": "laf",
+  "kind": "P",
+  "text": "尹清楓（海軍上校）：被害人；1993 遇害",
+  "sources": [
+   "世界日報：郭力恆判決內容、生前說法 https://www.worldjournal.com/wj/story/121222/8865563"
+  ]
+ },
+ {
+  "id": "laf.C280",
+  "slug": "laf",
+  "kind": "C",
+  "text": "已確定的：郭力恆收賄定讞，服刑 20 年加易服勞役後 2015 年出獄；6 名將官無罪確定；國際仲裁台灣勝訴、已收款。",
+  "sources": [
+   "公視：郭力恆拉法葉案 15 年、併科罰金 2 億定讞 https://news.pts.org.tw/article/266936",
+   "公視：郭力恆 2015 勞役期滿出獄，稱清白 https://news.pts.org.tw/article/300229",
+   "Taipei Times：2010/8 郭力恆一審 15 年、郭問天 2 年；6 名將官 6 月無罪 https://taipeitimes.com/News/taiwan/archives/2010/08/28/2003481498"
+  ]
+ },
+ {
+  "id": "laf.C281",
+  "slug": "laf",
+  "kind": "C",
+  "text": "沒有結果的：汪傳浦 2015 年在英國病逝，未到案；尹清楓命案未破；幻象案因追訴期已過不起訴。",
+  "sources": [
+   "公視：汪傳浦 2009 年通緝、2015 年病逝；最高法院准沒收 3.1 億美元 https://news.pts.org.tw/article/454294",
+   "聯合報：陳水扁稱尹案未破是從政最大遺憾 https://udn.com/news/story/6656/9661616",
+   "今周刊：幻象案追訴期已過，汪家 5 人不起訴 https://www.businesstoday.com.tw/article/category/183027/post/202401090020/"
+  ]
+ },
+ {
+  "id": "laf.C282",
+  "slug": "laf",
+  "kind": "C",
+  "text": "錢的流向：法院裁定沒收約 9 億美元，實際匯回約 58 億新台幣；瑞士認定其餘無法證明與貪污有關，返還汪家。",
+  "sources": [
+   "北檢：2017/7/21 北院裁定沒收約 9 億美元 https://www.tpc.moj.gov.tw/292885/293089/293092/343142",
+   "公視：北檢稱實際匯入 58.26 億；瑞士解凍 6.7 億美元，汪家仍通緝 https://news.pts.org.tw/article/805833",
+   "中央社：瑞士聯邦司法局 2026/3 底決定解凍 https://www.cna.com.tw/news/aopl/202604270288.aspx"
+  ]
+ },
+ {
+  "id": "laf.C283",
+  "slug": "laf",
+  "kind": "C",
+  "text": "讀法：「回扣給了誰」至今沒有判決認定；法國方面曾以國防機密拒交文件。",
+  "sources": [
+   "Taipei Times：法國前財長以國防機密拒交文件 https://www.taipeitimes.com/News/taiwan/archives/2008/10/03/2003424891"
+  ]
+ },
+ {
+  "id": "laf.R284",
+  "slug": "laf",
+  "kind": "R",
+  "text": "說法「「汪先生與尹案毫無瓜葛」」→ 查核：尹案未破，無判決認定任何人涉案。",
+  "sources": [
+   "公視：郭力恆 2015 勞役期滿出獄，稱清白 https://news.pts.org.tw/article/300229",
+   "聯合報：陳水扁稱尹案未破是從政最大遺憾 https://udn.com/news/story/6656/9661616"
+  ]
+ },
+ {
+  "id": "laf.R285",
+  "slug": "laf",
+  "kind": "R",
+  "text": "說法「「不是不敢辦，是特調組辦不出來」」→ 查核：特調小組 2000 年成立，將官部分無罪；尹案未破。",
+  "sources": [
+   "聯合報：陳水扁稱尹案未破是從政最大遺憾 https://udn.com/news/story/6656/9661616",
+   "Taipei Times：2010/8 郭力恆一審 15 年、郭問天 2 年；6 名將官 6 月無罪 https://taipeitimes.com/News/taiwan/archives/2010/08/28/2003481498",
+   "高等檢察署：將官部分以不上訴為宜（特調小組 2000/8/1 成立、2001/7/5 起訴） https://www.tps.moj.gov.tw/16314/16462/16490/16494/225870"
+  ]
+ },
+ {
+  "id": "laf.R286",
+  "slug": "laf",
+  "kind": "R",
+  "text": "說法「退役將官收回扣」→ 查核：將官刑事部分無罪確定；陳被訴誹謗也不成立。",
+  "sources": [
+   "Taipei Times：陳水扁 2005 年指退役將官收回扣，誹謗告訴不成立 https://taiwantt.org.tw/taipeitimes/2010/01/20100114-05.htm",
+   "Taipei Times：2010/8 郭力恆一審 15 年、郭問天 2 年；6 名將官 6 月無罪 https://taipeitimes.com/News/taiwan/archives/2010/08/28/2003481498",
+   "高等檢察署：將官部分以不上訴為宜（特調小組 2000/8/1 成立、2001/7/5 起訴） https://www.tps.moj.gov.tw/16314/16462/16490/16494/225870"
+  ]
+ },
+ {
+  "id": "oil.P287",
+  "slug": "oil",
+  "kind": "P",
+  "text": "蔡清松（中聯董事長）：被控放寬進料標準、未通報；否認；未羈押；兩次交保累計 2,300 萬；審理中",
+  "sources": [
+   "中央社：中檢起訴 15 人與 4 公司（含短報、不法所得）https://www.cna.com.tw/news/asoc/202608180151.aspx",
+   "三立：首次準備程序全部被告否認 https://www.setn.com/news/1918761",
+   "鏡報：中聯、福壽、泰山董事長與福懋總經理各加保 300 萬 https://www.mirrormedia.mg/external/mirrordaily_77534"
+  ]
+ },
+ {
+  "id": "oil.P288",
+  "slug": "oil",
+  "kind": "P",
+  "text": "余凌冲（中聯總經理）：被控短報產量；只認一項偽造文書；7/17 起羈押禁見；10/8 交保、科技監控；審理中",
+  "sources": [
+   "三立：首次準備程序全部被告否認 https://www.setn.com/news/1918761",
+   "遠見（中央社）：廠長交保、總經理羈押經過 https://www.gvm.com.tw/article/131760",
+   "中央社：余凌冲等 4 人交保 https://www.cna.com.tw/news/asoc/202610080078.aspx"
+  ]
+ },
+ {
+  "id": "oil.P289",
+  "slug": "oil",
+  "kind": "P",
+  "text": "陳明榮（中聯廠長）：被控知情隱匿；否認；先交保後羈押；10/8 交保；審理中",
+  "sources": [
+   "三立：首次準備程序全部被告否認 https://www.setn.com/news/1918761",
+   "遠見（中央社）：廠長交保、總經理羈押經過 https://www.gvm.com.tw/article/131760",
+   "中央社：起訴後 4 名主管續押 https://www.cna.com.tw/news/asoc/202608180311.aspx"
+  ]
+ },
+ {
+  "id": "oil.P290",
+  "slug": "oil",
+  "kind": "P",
+  "text": "洪堯昆（福壽董事長）：被控知情未停售；否認；加保 300 萬，未羈押",
+  "sources": [
+   "中央社：中檢起訴 15 人與 4 公司（含短報、不法所得）https://www.cna.com.tw/news/asoc/202608180151.aspx",
+   "三立：首次準備程序全部被告否認 https://www.setn.com/news/1918761",
+   "鏡報：中聯、福壽、泰山董事長與福懋總經理各加保 300 萬 https://www.mirrormedia.mg/external/mirrordaily_77534"
+  ]
+ },
+ {
+  "id": "oil.P291",
+  "slug": "oil",
+  "kind": "P",
+  "text": "張志賓（福懋總經理）：被控知情未停售；否認；加保 300 萬，未羈押",
+  "sources": [
+   "中央社：中檢起訴 15 人與 4 公司（含短報、不法所得）https://www.cna.com.tw/news/asoc/202608180151.aspx",
+   "三立：首次準備程序全部被告否認 https://www.setn.com/news/1918761",
+   "鏡報：中聯、福壽、泰山董事長與福懋總經理各加保 300 萬 https://www.mirrormedia.mg/external/mirrordaily_77534"
+  ]
+ },
+ {
+  "id": "oil.P292",
+  "slug": "oil",
+  "kind": "P",
+  "text": "劉偉龍（泰山董事長）：被控知情未停售；否認；加保 300 萬；前後任總經理曾羈押，10/8 交保",
+  "sources": [
+   "中央社：中檢起訴 15 人與 4 公司（含短報、不法所得）https://www.cna.com.tw/news/asoc/202608180151.aspx",
+   "三立：首次準備程序全部被告否認 https://www.setn.com/news/1918761",
+   "鏡報：中聯、福壽、泰山董事長與福懋總經理各加保 300 萬 https://www.mirrormedia.mg/external/mirrordaily_77534"
+  ]
+ },
+ {
+  "id": "oil.P293",
+  "slug": "oil",
+  "kind": "P",
+  "text": "卓榮泰（行政院長）：立院報告時序；稱中聯惡意隱匿；—",
+  "sources": [
+   "自由時報：卓榮泰立院報告時序（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/news/politics/breakingnews/5505210"
+  ]
+ },
+ {
+  "id": "oil.P294",
+  "slug": "oil",
+  "kind": "P",
+  "text": "石崇良（衛福部長）：承認拍板 20% 門檻；—",
+  "sources": [
+   "中央社：石崇良承認拍板 20% https://www.cna.com.tw/news/ahel/202608050120.aspx"
+  ]
+ },
+ {
+  "id": "oil.P295",
+  "slug": "oil",
+  "kind": "P",
+  "text": "陳時中（行政院政務委員）：稱全面下架恐沒東西吃，遭質詢；—",
+  "sources": [
+   "聯合報：陳菁徽質詢陳時中說法 https://udn.com/news/story/7266/9660306"
+  ]
+ },
+ {
+  "id": "oil.P296",
+  "slug": "oil",
+  "kind": "P",
+  "text": "姜至剛（食藥署長）：主持 7/4 專家會議、做成結論；—",
+  "sources": [
+   "中央社：專家會議紀錄公開、中聯未離席 https://www.cna.com.tw/news/ahel/202608050334.aspx"
+  ]
+ },
+ {
+  "id": "oil.P297",
+  "slug": "oil",
+  "kind": "P",
+  "text": "盧秀燕（台中市長）：台中市府稽查、裁罰業者；—",
+  "sources": [
+   "鏡報：各地方政府罰鍰 https://www.mirrordaily.news/story/73075"
+  ]
+ },
+ {
+  "id": "oil.P298",
+  "slug": "oil",
+  "kind": "P",
+  "text": "黃國昌（民眾黨主席）：批檢方未追究官員；—",
+  "sources": [
+   "聯合報：黃國昌批未追究官員 https://udn.com/news/story/6656/9699363"
+  ]
+ },
+ {
+  "id": "oil.P299",
+  "slug": "oil",
+  "kind": "P",
+  "text": "陳菁徽（國民黨立委）：質詢中聯列席專家會議與 20% 門檻；—",
+  "sources": [
+   "聯合報：陳菁徽質詢陳時中說法 https://udn.com/news/story/7266/9660306"
+  ]
+ },
+ {
+  "id": "oil.C300",
+  "slug": "oil",
+  "kind": "C",
+  "text": "事件：中聯用巴西黃豆製造的沙拉油苯駢芘最高 8.1 ppb，法定上限 2.0。檢方指中聯把黃豆熱損粒進料標準（公司內規，不是政府法規）由 0.5% 放寬到 5%，共 7 批 8,478 公噸超標。問題是下游南僑自主檢驗發現的，不是官方抽驗。",
+  "sources": [
+   "食藥署：6/30 接獲中聯通報、出貨 1,300 公噸（7/1）https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t634379",
+   "中央社：中檢起訴 15 人與 4 公司（含短報、不法所得）https://www.cna.com.tw/news/asoc/202608180151.aspx",
+   "自由時報：卓榮泰立院報告時序（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/news/politics/breakingnews/5505210"
+  ]
+ },
+ {
+  "id": "oil.C301",
+  "slug": "oil",
+  "kind": "C",
+  "text": "官方處置：政府稱第一時間處置。通報隔天確實公布品項，但下架範圍 9 天內改了三次：7/3 說第二層不全面下架，7/7 取消 20% 門檻，7/9 再擴大到 4–6 月全部產品。官方三道把關與 4 年抽驗 275 件全部合格，都沒有攔下這批油。",
+  "sources": [
+   "食藥署：6/30 接獲中聯通報、出貨 1,300 公噸（7/1）https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t634379",
+   "衛福部：三道檢驗把關、第二層不全面下架、回收 17.422 公噸（7/3）https://mohw.gov.tw/cp-7401-87084-1.html",
+   "食力：罰 1.652 億、取消 20% 門檻（原連結失效，依 2026/12/7 審查） https://today.line.me/tw/v3/article/MLVlxyQ"
+  ]
+ },
+ {
+  "id": "oil.C302",
+  "slug": "oil",
+  "kind": "C",
+  "text": "司法：中檢起訴 15 人與 4 家公司，求刑最重 7 年，聲請沒收 8.87 億。10/7 首次準備程序，余凌冲只承認一項偽造文書（業務登載不實），其餘被告與其餘罪名均否認；羈押的 4 人 10/8 交保。在野批評未追究官員責任，但檢方起訴對象只有業者。",
+  "sources": [
+   "中央社：中檢起訴 15 人與 4 公司（含短報、不法所得）https://www.cna.com.tw/news/asoc/202608180151.aspx",
+   "匯流：求刑 7 年與短報數量（原連結失效，依 2026/12/7 審查） https://news.m.pchome.com.tw/politics/cnews/20260818/index-78703356066527227001.html",
+   "三立：首次準備程序全部被告否認 https://www.setn.com/news/1918761"
+  ]
+ },
+ {
+  "id": "oil.R303",
+  "slug": "oil",
+  "kind": "R",
+  "text": "說法「「第一時間處置」」→ 查核：通報隔天公布品項屬實；但 7/3 稱第二層不全面下架，7/7 取消門檻，7/9 全面下架。石崇良承認 20% 由他拍板。",
+  "sources": [
+   "自由時報：卓榮泰立院報告時序（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/news/politics/breakingnews/5505210",
+   "食藥署：6/30 接獲中聯通報、出貨 1,300 公噸（7/1）https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t634379",
+   "衛福部：三道檢驗把關、第二層不全面下架、回收 17.422 公噸（7/3）https://mohw.gov.tw/cp-7401-87084-1.html"
+  ]
+ },
+ {
+  "id": "oil.R304",
+  "slug": "oil",
+  "kind": "R",
+  "text": "說法「第二層不下架「有科學依據」」→ 查核：4 天後自己取消門檻、6 天後全面下架；專家會議 7 人中 4 人支持 20%，其他人有不同意見。",
+  "sources": [
+   "衛福部：三道檢驗把關、第二層不全面下架、回收 17.422 公噸（7/3）https://mohw.gov.tw/cp-7401-87084-1.html",
+   "食藥署：4–6 月產品全面下架（7/9）https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t634464",
+   "食力：罰 1.652 億、取消 20% 門檻（原連結失效，依 2026/12/7 審查） https://today.line.me/tw/v3/article/MLVlxyQ"
+  ]
+ },
+ {
+  "id": "oil.R305",
+  "slug": "oil",
+  "kind": "R",
+  "text": "說法「三道把關機制」→ 查核：2022–2025 官方抽驗 275 件全合格，這批油卻是下游南僑驗出；中聯危害分析沒列苯駢芘；台糖驗出超標拒收，但法律沒要求通報。",
+  "sources": [
+   "衛福部：三道檢驗把關、第二層不全面下架、回收 17.422 公噸（7/3）https://mohw.gov.tw/cp-7401-87084-1.html",
+   "聯合報：食藥署稱 2022–2025 抽驗 275 件全合格；2018–2020 工廠初查合格率不到 6 成 https://udn.com/news/story/124940/9651633",
+   "自由時報：卓榮泰立院報告時序（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/news/politics/breakingnews/5505210"
+  ]
+ },
+ {
+  "id": "oil.R306",
+  "slug": "oil",
+  "kind": "R",
+  "text": "說法「中聯「未參與決策」」→ 查核：7/4 會議中聯代表在場、後段沒離席；專家說是中途應要求入席；石崇良承認要求離席較理想。",
+  "sources": [
+   "中央社：專家會議紀錄公開、中聯未離席 https://www.cna.com.tw/news/ahel/202608050334.aspx",
+   "中央社：與會專家稱中聯中途入席 https://www.cna.com.tw/news/ahel/202608060259.aspx"
+  ]
+ },
+ {
+  "id": "oil.R307",
+  "slug": "oil",
+  "kind": "R",
+  "text": "說法「「全面下架回收」」→ 查核：7/3 回收統計只有 17.422 公噸，同批出貨約 1,300 公噸；最終回收量官方未公布。",
+  "sources": [
+   "食藥署：4–6 月產品全面下架（7/9）https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t634464",
+   "衛福部：三道檢驗把關、第二層不全面下架、回收 17.422 公噸（7/3）https://mohw.gov.tw/cp-7401-87084-1.html",
+   "食藥署：6/30 接獲中聯通報、出貨 1,300 公噸（7/1）https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t634379"
+  ]
+ },
+ {
+  "id": "oil.R308",
+  "slug": "oil",
+  "kind": "R",
+  "text": "說法「被告「沒有延遲通報」」→ 查核：檢方：5 月已知異常、6/30 才通報；4 月員工群組已反映異常。「知悉」「確認」與法定通報義務的起算點不同，是否延遲由法院認定。",
+  "sources": [
+   "三立：首次準備程序全部被告否認 https://www.setn.com/news/1918761",
+   "中央社：中檢起訴 15 人與 4 公司（含短報、不法所得）https://www.cna.com.tw/news/asoc/202608180151.aspx",
+   "聯合報：員工 4 月群組「豆子爛爛的」 https://udn.com/news/story/7314/9669449"
+  ]
+ },
+ {
+  "id": "oil.R309",
+  "slug": "oil",
+  "kind": "R",
+  "text": "說法「「創紀錄」重罰」→ 查核：金額屬實。同口徑比較：中聯罰鍰 1.682 億（含申報不實 300 萬）對檢方聲請沒收中聯 3.73 億；4 家罰鍰合計 1.802 億對聲請沒收合計 8.87 億，約五分之一。",
+  "sources": [
+   "食力：罰 1.652 億、取消 20% 門檻（原連結失效，依 2026/12/7 審查） https://today.line.me/tw/v3/article/MLVlxyQ",
+   "行政院：申報不實再罰 300 萬 https://www.ey.gov.tw/Page/88F151FFCE5C741E/d0c79ebf-a98d-4680-937f-aa6216cc449c",
+   "鏡報：各地方政府罰鍰 https://www.mirrordaily.news/story/73075"
+  ]
+ },
+ {
+  "id": "oil.R310",
+  "slug": "oil",
+  "kind": "R",
+  "text": "說法「修法「補破網」」→ 查核：立法院審議進度未見完成；國民黨版主張罰到 10 億；第三方調查指主因是原料驗收、製程與危害分析失靈，不只是檢驗不足。",
+  "sources": [
+   "商業周刊：食安法修法進度追蹤（原連結失效，依 2026/12/7 審查） https://smart.businessweekly.com.tw/focus/blog/3022046",
+   "三立：政院版與國民黨版修法比較（原連結失效，依 2026/12/7 審查） https://www.setn.com/news/1877153",
+   "食力：修法能否解決風險管理問題 https://www.foodnext.net/issue/paper/6851187140"
+  ]
+ },
+ {
+  "id": "oil.R311",
+  "slug": "oil",
+  "kind": "R",
+  "text": "說法「官員瀆職」→ 查核：起訴對象只有業者；在野未提出官員違法的具體證據。",
+  "sources": [
+   "聯合報：黃國昌批未追究官員 https://udn.com/news/story/6656/9699363",
+   "中央社：中檢起訴 15 人與 4 公司（含短報、不法所得）https://www.cna.com.tw/news/asoc/202608180151.aspx"
+  ]
+ },
+ {
+  "id": "pol_ai10.P312",
+  "slug": "pol_ai10",
+  "kind": "P",
+  "text": "葉俊顯（國發會主委）：說明預算受阻；—",
+  "sources": [
+   "工商時報：AI 新十大建設 1/28 核定、約 1,900 億、2026 年 311 億（原連結失效，依 2026/12/7 審查） https://www.ctee.com.tw/news/20260430700980-430102"
+  ]
+ },
+ {
+  "id": "pol_ai10.C313",
+  "slug": "pol_ai10",
+  "kind": "C",
+  "text": "目前狀態：方案已核定；2026 年總預算拖到 8/14 才表決，新興計畫延後執行；國發會 4 月說約 110 億尚未審完。",
+  "sources": [
+   "聯合報：2026/8/14 總預算表決 https://udn.com/news/story/124984/9690426",
+   "工商時報：AI 新十大建設 1/28 核定、約 1,900 億、2026 年 311 億（原連結失效，依 2026/12/7 審查） https://www.ctee.com.tw/news/20260430700980-430102"
+  ]
+ },
+ {
+  "id": "pol_ai10.C314",
+  "slug": "pol_ai10",
+  "kind": "C",
+  "text": "推動者：國發會、經濟部、數發部、國科會。",
+  "sources": [
+   "工商時報：AI 新十大建設 1/28 核定、約 1,900 億、2026 年 311 億（原連結失效，依 2026/12/7 審查） https://www.ctee.com.tw/news/20260430700980-430102"
+  ]
+ },
+ {
+  "id": "pol_ai10.C315",
+  "slug": "pol_ai10",
+  "kind": "C",
+  "text": "內容：主權 AI 與算力、機器人供應鏈、量子、矽光子、智慧生活等。",
+  "sources": [
+   "經濟日報：主權 AI 及算力 120 億等分項 https://money.udn.com/money/story/7307/9766743"
+  ]
+ },
+ {
+  "id": "pol_ai10.R316",
+  "slug": "pol_ai10",
+  "kind": "R",
+  "text": "說法「「總預算卡關影響 AI 建設」」→ 查核：新興計畫確須預算通過才能執行；延後多久、影響多大未見量化。",
+  "sources": [
+   "鉅亨網：102 億新興計畫因總預算未過受阻 https://news.cnyes.com/news/id/6287512",
+   "聯合報：2026/8/14 總預算表決 https://udn.com/news/story/124984/9690426"
+  ]
+ },
+ {
+  "id": "pol_ai_law.P317",
+  "slug": "pol_ai_law",
+  "kind": "P",
+  "text": "國科會（主管機關）：統籌；—",
+  "sources": [
+   "今周刊：AI 基本法三讀，主管機關改為國科會 https://www.businesstoday.com.tw/article/category/183027/post/202512260026/"
+  ]
+ },
+ {
+  "id": "pol_ai_law.P318",
+  "slug": "pol_ai_law",
+  "kind": "P",
+  "text": "數發部（推動機關）：風險分類框架；—",
+  "sources": [
+   "經濟日報：數發部負責風險分類框架 https://money.udn.com/money/story/7307/9224787"
+  ]
+ },
+ {
+  "id": "pol_ai_law.C319",
+  "slug": "pol_ai_law",
+  "kind": "C",
+  "text": "目前狀態：已施行。是原則法，具體規範要靠各部會子法與數發部的風險分類框架。",
+  "sources": [
+   "經濟日報：數發部負責風險分類框架 https://money.udn.com/money/story/7307/9224787",
+   "總統府公布人工智慧基本法全文（原引艾瑞特整理頁已失效，改引官方原文） https://www.president.gov.tw/File/Doc/80165b6d-cb49-4b49-952f-56e1e6abe51b"
+  ]
+ },
+ {
+  "id": "pol_ai_law.C320",
+  "slug": "pol_ai_law",
+  "kind": "C",
+  "text": "推動者與提案者：國科會 2024 年起草，2025 年改由數發部推動，行政院 2025/8/28 通過草案；立法院協商無共識，院會表決把主管機關定為國科會。",
+  "sources": [
+   "今周刊：AI 基本法三讀，主管機關改為國科會 https://www.businesstoday.com.tw/article/category/183027/post/202512260026/",
+   "中央社：2025/12/23 三讀，藍白表決國科會為主管機關 https://www.cna.com.tw/news/aipl/202512230036.aspx"
+  ]
+ },
+ {
+  "id": "pol_ai_law.C321",
+  "slug": "pol_ai_law",
+  "kind": "C",
+  "text": "修改內容：七大原則；中央主管機關為國科會、地方為直轄市及縣市政府，目的事業主管機關依職掌辦理（第 2 條）；行政院設國家人工智慧戰略特別委員會（第 6 條）；經中央目的事業主管機關會商數發部認定為高風險應用的 AI 產品或系統，應明確標示注意事項或警語（第 5 條第 2 項）；數發部參考國際標準推動風險分類框架（第 16 條），v1.0 於 2026/7/7 發布。",
+  "sources": [
+   "全國法規資料庫：人工智慧基本法（第 2、5、6、16 條） https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0160093",
+   "旺得富：三讀條文，中央主管機關國科會、地方為直轄市及縣市政府 https://wantrich.chinatimes.com/news/20251224900018-420501",
+   "總統府公布人工智慧基本法全文（原引艾瑞特整理頁已失效，改引官方原文） https://www.president.gov.tw/File/Doc/80165b6d-cb49-4b49-952f-56e1e6abe51b"
+  ]
+ },
+ {
+  "id": "pol_ai_law.R322",
+  "slug": "pol_ai_law",
+  "kind": "R",
+  "text": "說法「「為 AI 發展劃出法律紅線」」→ 查核：條文多為原則與政府義務，對民間沒有直接罰則。",
+  "sources": [
+   "iThome：AI 基本法施行規畫 https://www.ithome.com.tw/article/176840",
+   "總統府公布人工智慧基本法全文（原引艾瑞特整理頁已失效，改引官方原文） https://www.president.gov.tw/File/Doc/80165b6d-cb49-4b49-952f-56e1e6abe51b"
+  ]
+ },
+ {
+  "id": "pol_av.P323",
+  "slug": "pol_av",
+  "kind": "P",
+  "text": "陳世凱（交通部長）：11/4 立院說 FSD 準備實車測試；—",
+  "sources": [
+   "Battway：陳世凱 11/4 立院說明、FSD 四道審查關卡 https://www.battway.com.tw/website/info_technology_detailed/507/tesla-fsd-taiwan-review-status-1109"
+  ]
+ },
+ {
+  "id": "pol_av.P324",
+  "slug": "pol_av",
+  "kind": "P",
+  "text": "胡廸琦（交通部監理司長）：說法規不是出沙盒阻礙；常任文官",
+  "sources": [
+   "聯合報：無人自駕公車領照難；交通部稱 19 案沙盒無人申請出沙盒（2026/6） https://udn.com/news/story/7266/9581898"
+  ]
+ },
+ {
+  "id": "pol_av.P325",
+  "slug": "pol_av",
+  "kind": "P",
+  "text": "黃健豪（立委、交委會召委）：草擬自駕基本法，子法 2028 日出；未查到付委",
+  "sources": [
+   "聯合報：黃健豪擬推自駕車發展基本法、國內僅開放 L2（2026/6/28） https://udn.com/news/story/6656/9593544"
+  ]
+ },
+ {
+  "id": "pol_av.P326",
+  "slug": "pol_av",
+  "kind": "P",
+  "text": "賴士葆（立委）：提 AI 自駕公共運輸條例；未查到付委",
+  "sources": [
+   "聯合報：賴士葆將提 AI 自動駕駛公共運輸條例；北市 2027/10 投入 4 輛實測（2026/11） https://udn.com/news/story/6656/9898787"
+  ]
+ },
+ {
+  "id": "pol_av.P327",
+  "slug": "pol_av",
+  "kind": "P",
+  "text": "葛如鈞（立委）：召開 FSD 審驗討論會、公布審查進度；—",
+  "sources": [
+   "U-CAR：交通部認定 FSD 屬 L2 免修法、審驗流程（2026/6） https://news.u-car.com.tw/news/article/88898",
+   "Techritual：葛如鈞稱 FSD 道路測試計畫 11 月底過技術審查、待交通部核定（2026/12/4） https://www.techritual.com/2026/12/04/611735/"
+  ]
+ },
+ {
+  "id": "pol_av.P328",
+  "slug": "pol_av",
+  "kind": "P",
+  "text": "蔣萬安（台北市長）：三階段無人自駕公車；2027 實測為規劃",
+  "sources": [
+   "聯合報：蔣萬安專訪，北市三階段無人自駕公車（2026/6/22） https://udn.com/news/story/6656/9579959"
+  ]
+ },
+ {
+  "id": "pol_av.P329",
+  "slug": "pol_av",
+  "kind": "P",
+  "text": "鍾佳濱（立委）：主張既有沙盒條例架構完整、擴大適用；—",
+  "sources": [
+   "聯合報：鍾佳濱主張既有無人載具條例架構完整 https://udn.com/news/story/6656/9715685"
+  ]
+ },
+ {
+  "id": "pol_av.P330",
+  "slug": "pol_av",
+  "kind": "P",
+  "text": "沈伯洋（台北市長參選人（2026））：批北市沒先規劃變電所；—",
+  "sources": [
+   "公視：北市最快 2027 北士科沙盒、2029 落地（2026/6） https://news.pts.org.tw/article/814192"
+  ]
+ },
+ {
+  "id": "pol_av.C331",
+  "slug": "pol_av",
+  "kind": "C",
+  "text": "現在的法律狀態：能測試、不能商轉：經濟部沙盒條例讓業者最長實驗 4 年，交通部可發試驗車牌；但 L3 以上上路、肇事責任、保險沒有專法。",
+  "sources": [
+   "數位時代：沙盒申請資格與實驗期限 https://www.bnext.com.tw/article/55233/taiwan-autonomous-autonomous-cars-experiment-",
+   "iThome：2019 年交通部鬆綁道安規則，自駕測試兩階段審核 https://www.ithome.com.tw/news/138837",
+   "聯合報：黃健豪擬推自駕車發展基本法、國內僅開放 L2（2026/6/28） https://udn.com/news/story/6656/9593544"
+  ]
+ },
+ {
+  "id": "pol_av.C332",
+  "slug": "pol_av",
+  "kind": "C",
+  "text": "卡在哪：交通部說技術與交通環境還沒達到出沙盒條件、也沒有業者申請；北市與國民黨民代說卡在中央沒有商轉法源。兩種說法都有部分事實。",
+  "sources": [
+   "聯合報：無人自駕公車領照難；交通部稱 19 案沙盒無人申請出沙盒（2026/6） https://udn.com/news/story/7266/9581898",
+   "聯合報：賴士葆、曾獻瑩、邸聖德記者會與自治條例草案（2026/11/24） https://udn.com/news/story/6656/9898044"
+  ]
+ },
+ {
+  "id": "pol_av.C333",
+  "slug": "pol_av",
+  "kind": "C",
+  "text": "FSD 不一樣：交通部認定 Tesla FSD 屬 L2，不用修法，走 2025 年的新技術審驗規定；2026/11 底道路測試計畫過技術審查，待交通部核定。",
+  "sources": [
+   "U-CAR：交通部認定 FSD 屬 L2 免修法、審驗流程（2026/6） https://news.u-car.com.tw/news/article/88898",
+   "Techritual：葛如鈞稱 FSD 道路測試計畫 11 月底過技術審查、待交通部核定（2026/12/4） https://www.techritual.com/2026/12/04/611735/"
+  ]
+ },
+ {
+  "id": "pol_av.R334",
+  "slug": "pol_av",
+  "kind": "R",
+  "text": "說法「「法規絕對不會是出沙盒的阻礙」」→ 查核：實驗期可掛試驗車牌、出沙盒後換正式車牌；但 L3 以上上路、肇責與保險沒有專法，公車業者也要求先釐清責任。",
+  "sources": [
+   "聯合報：無人自駕公車領照難；交通部稱 19 案沙盒無人申請出沙盒（2026/6） https://udn.com/news/story/7266/9581898",
+   "聯合報：黃健豪擬推自駕車發展基本法、國內僅開放 L2（2026/6/28） https://udn.com/news/story/6656/9593544",
+   "公視：國道緩撞車追撞 347 件、175 輛有 ADAS；交通部研議處罰條例（2024） https://news.pts.org.tw/article/695871"
+  ]
+ },
+ {
+  "id": "pol_av.R335",
+  "slug": "pol_av",
+  "kind": "R",
+  "text": "說法「「技術與交通環境還沒達到出沙盒條件」」→ 查核：19 案中沒有業者申請出沙盒；台灣機車混流是審查重點。沒有公開的出沙盒標準可以對照。",
+  "sources": [
+   "聯合報：無人自駕公車領照難；交通部稱 19 案沙盒無人申請出沙盒（2026/6） https://udn.com/news/story/7266/9581898",
+   "NOWNEWS（Yahoo）：交通部「考卷出好」、機車混流是審查重點 https://tw.news.yahoo.com/%E5%8F%B0%E7%81%A3%E7%89%B9%E6%96%AF%E6%8B%89fsd%E5%8A%9F%E8%83%BD%E6%8B%9A%E9%96%8B%E6%94%BE-%E5%89%96%E6%9E%903%E5%9B%B0%E5%A2%83-000516846.html"
+  ]
+ },
+ {
+  "id": "pol_av.R336",
+  "slug": "pol_av",
+  "kind": "R",
+  "text": "說法「「全球首部自駕公車安全指引」」→ 查核：未找到獨立比較；指引無法律拘束力。",
+  "sources": [
+   "ETtoday：交通部發布自駕公車實驗運行安全指引、22 案沙盒（2025/3/14） https://www.ettoday.net/news/20250314/2925400.htm"
+  ]
+ },
+ {
+  "id": "pol_av.R337",
+  "slug": "pol_av",
+  "kind": "R",
+  "text": "說法「「卡在中央缺乏商轉法源」」→ 查核：確實沒有商轉專法；但截至 2026/6 也沒有業者申請出沙盒。",
+  "sources": [
+   "聯合報：賴士葆、曾獻瑩、邸聖德記者會與自治條例草案（2026/11/24） https://udn.com/news/story/6656/9898044",
+   "聯合報：黃健豪擬推自駕車發展基本法、國內僅開放 L2（2026/6/28） https://udn.com/news/story/6656/9593544",
+   "聯合報：無人自駕公車領照難；交通部稱 19 案沙盒無人申請出沙盒（2026/6） https://udn.com/news/story/7266/9581898"
+  ]
+ },
+ {
+  "id": "pol_av.R338",
+  "slug": "pol_av",
+  "kind": "R",
+  "text": "說法「「交通部延宕至今」（引審計部 2023）」→ 查核：交通部 2025 有發布指引；審計部原文未查到。",
+  "sources": [
+   "聯合報：賴士葆、曾獻瑩、邸聖德記者會與自治條例草案（2026/11/24） https://udn.com/news/story/6656/9898044",
+   "ETtoday：交通部發布自駕公車實驗運行安全指引、22 案沙盒（2025/3/14） https://www.ettoday.net/news/20250314/2925400.htm"
+  ]
+ },
+ {
+  "id": "pol_av.R339",
+  "slug": "pol_av",
+  "kind": "R",
+  "text": "說法「「FSD 屬 L2，不用修法」」→ 查核：Tesla 自己也說是需駕駛監督的 L2，駕駛人負責。",
+  "sources": [
+   "U-CAR：交通部認定 FSD 屬 L2 免修法、審驗流程（2026/6） https://news.u-car.com.tw/news/article/88898",
+   "U-CAR：Tesla 聲明 FSD 為 L2、駕駛人為責任主體（2026/6/16） https://news.u-car.com.tw/news/article/88926"
+  ]
+ },
+ {
+  "id": "pol_av.R340",
+  "slug": "pol_av",
+  "kind": "R",
+  "text": "說法「「開 FSD 比人類安全 7 倍」」→ 查核：業者自行統計，沒有台灣道路資料；交通部仍要求在地道路測試。",
+  "sources": [
+   "NOWNEWS（Yahoo）：交通部「考卷出好」、機車混流是審查重點 https://tw.news.yahoo.com/%E5%8F%B0%E7%81%A3%E7%89%B9%E6%96%AF%E6%8B%89fsd%E5%8A%9F%E8%83%BD%E6%8B%9A%E9%96%8B%E6%94%BE-%E5%89%96%E6%9E%903%E5%9B%B0%E5%A2%83-000516846.html"
+  ]
+ },
+ {
+  "id": "pol_av.R341",
+  "slug": "pol_av",
+  "kind": "R",
+  "text": "說法「「台灣自駕巴士已達 L4」」→ 查核：限定場域實驗；一般道路只開放 L2。",
+  "sources": [
+   "聯合報：黃健豪擬推自駕車發展基本法、國內僅開放 L2（2026/6/28） https://udn.com/news/story/6656/9593544",
+   "TVBS：台中自駕巴士 10 月實測、公車事故統計（2026/9/21） https://news.tvbs.com.tw/tech/4024944"
+  ]
+ },
+ {
+  "id": "pol_budget.P342",
+  "slug": "pol_budget",
+  "kind": "P",
+  "text": "卓榮泰（行政院長）：不副署 11 次；—",
+  "sources": [
+   "Yahoo：卓榮泰稱為第 11 次不副署；網路投票 93% 支持（非抽樣） https://tw.news.yahoo.com/%E6%99%AE%E7%99%BC2%E8%90%AC%E5%8D%93%E6%A6%AE%E6%B3%B0%E4%B8%8D%E5%89%AF%E7%BD%B2-%E6%9C%80%E6%96%B0%E7%B6%B2%E8%B7%AF%E6%8A%95%E7%A5%A8%E7%B5%90%E6%9E%9C%E8%B6%85%E9%A9%9A%E4%BA%BA-115125526.html"
+  ]
+ },
+ {
+  "id": "pol_budget.P343",
+  "slug": "pol_budget",
+  "kind": "P",
+  "text": "韓國瑜（立法院長）：多次召集協商；—",
+  "sources": [
+   "聯合報：115 年度卡關至 2026/4，協商後 4/21 付委 https://udn.com/news/story/6656/9449587"
+  ]
+ },
+ {
+  "id": "pol_budget.P344",
+  "slug": "pol_budget",
+  "kind": "P",
+  "text": "傅崐萁（國民黨團總召）：主導刪減；—",
+  "sources": [
+   "公視：2025 年度（114）總預算刪 2,075 億、占 6.64% https://news.pts.org.tw/article/734837"
+  ]
+ },
+ {
+  "id": "pol_budget.P345",
+  "slug": "pol_budget",
+  "kind": "P",
+  "text": "黃國昌（民眾黨主席）：提刪 2,061 億（114）；—",
+  "sources": [
+   "信傳媒（LINE TODAY）：各黨提案數、民眾黨提刪 2,061 億、民進黨稱報復（原連結失效，依 2026/12/7 審查） https://today.line.me/tw/v3/article/9mWwQqr"
+  ]
+ },
+ {
+  "id": "pol_budget.C346",
+  "slug": "pol_budget",
+  "kind": "C",
+  "text": "現在卡在哪：116 年度總預算 10/27 付委審查，行政院說 1/5 前三讀才能年前發 1 萬；普發 2 萬條例三讀後行政院不副署。",
+  "sources": [
+   "Yahoo：116 年度總預算 10/27 付委 https://tw.news.yahoo.com/116%E5%B9%B4%E5%BA%A6%E7%B8%BD%E9%A0%90%E7%AE%97%E6%88%90%E5%8A%9F%E4%BB%98%E5%A7%94-%E9%9F%93%E5%9C%8B%E7%91%9C%E8%A3%81%E7%A4%BA%E5%8D%B3%E6%97%A5%E8%B5%B7%E5%88%86%E9%80%81%E5%90%84%E5%A7%94%E5%93%A1%E6%9C%83%E5%AF%A9%E6%9F%A5-123229177.html",
+   "公視：2027 年度總預算 1/5 前三讀才能年前發放 https://news.pts.org.tw/article/821628",
+   "東森：2026/12/4 卓榮泰宣布不副署 https://news.ebc.net.tw/news/politics/583820"
+  ]
+ },
+ {
+  "id": "pol_budget.C347",
+  "slug": "pol_budget",
+  "kind": "C",
+  "text": "刪了什麼：114 年度大項是台電撥補 1,000 億全刪、數發部刪 35.82 億；115 年度以通案刪減為主：特別費 60%、宣導費 50%、軍事裝備 2.5%（僅見新聞稿網，未查到官方資料）。",
+  "sources": [
+   "公視：114 年度撥補台電 1,000 億全刪、數發部刪 35.82 億 https://news.pts.org.tw/article/734795",
+   "新聞稿網：115 年度通案刪減（特別費 60%、宣導 50%、軍事裝備 2.5%、公視） https://newswire.com.tw/news/20260815-115-central-budget-third-reading-48b-cut"
+  ]
+ },
+ {
+  "id": "pol_budget.C348",
+  "slug": "pol_budget",
+  "kind": "C",
+  "text": "為什麼卡：在野說行政院沒依法編列軍人加薪、警消退休等法定支出；行政院說有公平性與違憲疑慮、已聲請釋憲。",
+  "sources": [
+   "旺得富：115 年度未編軍人待遇、警消退休等，國民黨稱違法（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20250822900219-420501",
+   "中央社：政院稱暫緩編列是因公平性與違憲疑慮、聲請釋憲；民眾黨提復議 https://www.cna.com.tw/news/aloc/202510160294.aspx"
+  ]
+ },
+ {
+  "id": "pol_budget.C349",
+  "slug": "pol_budget",
+  "kind": "C",
+  "text": "讀法：刪減比例 115 年度只有 1.689%，但延宕使 2,992 億新興與增加項目到 8 月前不能動支。比例小不等於影響小，比例大也不等於都是浪費。",
+  "sources": [
+   "世界日報：115 年度刪減比例 1.689%，藍白稱保留 98.4% https://www.worldjournal.com/wj/story/121218/9693183",
+   "公視：主計總處稱未審不得動支 2,992 億（含 AI 新十大建設、TPASS、生育補助） https://news.pts.org.tw/article/787349"
+  ]
+ },
+ {
+  "id": "pol_budget.R350",
+  "slug": "pol_budget",
+  "kind": "R",
+  "text": "說法「「92% 民意都盼發」」→ 查核：出處未說明；常被引用的 93% 是 3.1 萬人網路投票，不是抽樣民調。",
+  "sources": [
+   "聯合報：國民黨許宇甄稱 92% 民意要發 https://udn.com/news/story/7238/9919589",
+   "Yahoo：卓榮泰稱為第 11 次不副署；網路投票 93% 支持（非抽樣） https://tw.news.yahoo.com/%E6%99%AE%E7%99%BC2%E8%90%AC%E5%8D%93%E6%A6%AE%E6%B3%B0%E4%B8%8D%E5%89%AF%E7%BD%B2-%E6%9C%80%E6%96%B0%E7%B6%B2%E8%B7%AF%E6%8A%95%E7%A5%A8%E7%B5%90%E6%9E%9C%E8%B6%85%E9%A9%9A%E4%BA%BA-115125526.html"
+  ]
+ },
+ {
+  "id": "pol_budget.R351",
+  "slug": "pol_budget",
+  "kind": "R",
+  "text": "說法「「預算由行政院編、立院不能換角色」」→ 查核：憲法第 70 條確有不得增加支出規定；但特別條例是否算增加支出，沒有大法官判決。",
+  "sources": [
+   "中央社：歲計賸餘 857 億 vs 需 4,700 億 https://www.cna.com.tw/news/aipl/202612040034.aspx",
+   "聯合報：行政院稱需約 4,714 億、違反憲法第 70 條 https://udn.com/news/story/6656/9892001"
+  ]
+ },
+ {
+  "id": "pol_budget.R352",
+  "slug": "pol_budget",
+  "kind": "R",
+  "text": "說法「「總預算延宕是因為賴清德不尊重立院」」→ 查核：卡關直接原因是復議案與未編法定支出爭議。",
+  "sources": [
+   "新頭殼：國民黨主席鄭麗文、民進黨發言人吳崢對延宕責任說法 https://newtalk.tw/news/view/2026-01-05/1013287",
+   "中央社：政院稱暫緩編列是因公平性與違憲疑慮、聲請釋憲；民眾黨提復議 https://www.cna.com.tw/news/aloc/202510160294.aspx",
+   "聯合報：115 年度卡關至 2026/4，協商後 4/21 付委 https://udn.com/news/story/6656/9449587"
+  ]
+ },
+ {
+  "id": "pol_budget.R353",
+  "slug": "pol_budget",
+  "kind": "R",
+  "text": "說法「「延宕是藍白政治操作」」→ 查核：行政院確實未編已公布法律的支出。",
+  "sources": [
+   "新頭殼：國民黨主席鄭麗文、民進黨發言人吳崢對延宕責任說法 https://newtalk.tw/news/view/2026-01-05/1013287",
+   "旺得富：115 年度未編軍人待遇、警消退休等，國民黨稱違法（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20250822900219-420501",
+   "中央社：政院稱暫緩編列是因公平性與違憲疑慮、聲請釋憲；民眾黨提復議 https://www.cna.com.tw/news/aloc/202510160294.aspx"
+  ]
+ },
+ {
+  "id": "pol_defense.P354",
+  "slug": "pol_defense",
+  "kind": "P",
+  "text": "賴清德（總統）：提出 1.25 兆特別預算；—",
+  "sources": [
+   "公視：較院版刪約 4,700 億；院版 10 度被擋 https://news.pts.org.tw/article/807508"
+  ]
+ },
+ {
+  "id": "pol_defense.P355",
+  "slug": "pol_defense",
+  "kind": "P",
+  "text": "傅崐萁（國民黨團總召）：支持對美軍購、主張用在刀口；—",
+  "sources": [
+   "經濟日報：三讀條文（不得流用、一年一期、須經立院同意） https://money.udn.com/money/story/7307/9490716"
+  ]
+ },
+ {
+  "id": "pol_defense.P356",
+  "slug": "pol_defense",
+  "kind": "P",
+  "text": "顧立雄（國防部長）：執行與說明延遲軍購；—",
+  "sources": [
+   "中央社：2027 年國防支出預計破兆、約 3.95%；延遲軍購 3 項 https://www.cna.com.tw/news/aipl/202612010235.aspx"
+  ]
+ },
+ {
+  "id": "pol_defense.P357",
+  "slug": "pol_defense",
+  "kind": "P",
+  "text": "馬文君（立委）：2027 國防部預算刪凍提案占委員會提案逾七成；「266 案」僅見大紀元；—",
+  "sources": [
+   "聯合報：外交國防委員會審 2027 國防預算，馬文君提案占七成（2026/12/3） https://udn.com/news/story/6656/9917373",
+   "大紀元：2027 國防部預算，馬文君提 266 案刪凍 https://www.epochtimes.com.tw/n519770/%E5%88%AA%E5%87%8D%E5%9C%8B%E9%98%B2%E9%A0%90%E7%AE%97-%E8%97%8D%E5%A7%94%E6%8F%90266%E6%A1%88.html"
+  ]
+ },
+ {
+  "id": "pol_defense.C358",
+  "slug": "pol_defense",
+  "kind": "C",
+  "text": "目前狀態：特別條例已三讀，分兩批：已有美方發價書的 3,000 億，與待美方同意的 4,800 億；首批特別預算 2,949 億，2026 年度 88 億已於 5/29 三讀。2027 年國防預算正在立法院審查。",
+  "sources": [
+   "公視：59 比 51 表決通過；首批 2,949 億、當年度 88 億 5/29 三讀 https://news.pts.org.tw/article/807444",
+   "大紀元：2027 國防部預算，馬文君提 266 案刪凍 https://www.epochtimes.com.tw/n519770/%E5%88%AA%E5%87%8D%E5%9C%8B%E9%98%B2%E9%A0%90%E7%AE%97-%E8%97%8D%E5%A7%94%E6%8F%90266%E6%A1%88.html"
+  ]
+ },
+ {
+  "id": "pol_defense.C359",
+  "slug": "pol_defense",
+  "kind": "C",
+  "text": "推動者與提案者：總統賴清德提出、行政院送 1.25 兆版本；國民黨與民眾黨黨團共同提出 7,800 億修正動議並通過。",
+  "sources": [
+   "公視：較院版刪約 4,700 億；院版 10 度被擋 https://news.pts.org.tw/article/807508",
+   "公視：59 比 51 表決通過；首批 2,949 億、當年度 88 億 5/29 三讀 https://news.pts.org.tw/article/807444"
+  ]
+ },
+ {
+  "id": "pol_defense.C360",
+  "slug": "pol_defense",
+  "kind": "C",
+  "text": "修改內容：項目限縮為對美軍購，不得相互流用、一年一期編列、須經立院同意；施行至民國 122 年底。院版被刪約 4,700 億，包含國內委製與商購項目。",
+  "sources": [
+   "經濟日報：三讀條文（不得流用、一年一期、須經立院同意） https://money.udn.com/money/story/7307/9490716",
+   "自由時報：條例施行至民國 122 年底（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/news/politics/breakingnews/5430312",
+   "公視：較院版刪約 4,700 億；院版 10 度被擋 https://news.pts.org.tw/article/807508"
+  ]
+ },
+ {
+  "id": "pol_defense.C361",
+  "slug": "pol_defense",
+  "kind": "C",
+  "text": "占比的讀法：3.32% 是把海巡與退輔會退休給付也算進去的北約口徑；GDP 上修後，預算中心估實際約 2.92%。",
+  "sources": [
+   "公視：2026 年國防預算 9,495 億、占 GDP 3.32%（北約口徑） https://news.pts.org.tw/article/766796",
+   "台灣事實查核中心：國防預算 3% 的意義與口徑 https://tfc-taiwan.org.tw/taiwan-defense-budget-gdp3-meaning-and-challenges/",
+   "中國時報：立院預算中心以新 GDP 估算，占比降至 2.92%（原連結失效，依 2026/12/7 審查） https://www.chinatimes.com/newspapers/20260524000341-260121"
+  ]
+ },
+ {
+  "id": "pol_defense.R362",
+  "slug": "pol_defense",
+  "kind": "R",
+  "text": "說法「「國防預算占 GDP 3.32%」」→ 查核：以北約口徑計算屬實；GDP 上修後預算中心估約 2.92%。",
+  "sources": [
+   "公視：2026 年國防預算 9,495 億、占 GDP 3.32%（北約口徑） https://news.pts.org.tw/article/766796",
+   "中國時報：立院預算中心以新 GDP 估算，占比降至 2.92%（原連結失效，依 2026/12/7 審查） https://www.chinatimes.com/newspapers/20260524000341-260121"
+  ]
+ },
+ {
+  "id": "pol_defense.R363",
+  "slug": "pol_defense",
+  "kind": "R",
+  "text": "說法「「藍白刪國防預算」」→ 查核：特別條例比院版少約 4,700 億；但年度國防總預算 9,495 億是另一筆，不能混算。",
+  "sources": [
+   "公視：較院版刪約 4,700 億；院版 10 度被擋 https://news.pts.org.tw/article/807508"
+  ]
+ },
+ {
+  "id": "pol_defense.R364",
+  "slug": "pol_defense",
+  "kind": "R",
+  "text": "說法「「國防預算只剩 GDP 1.8%」」→ 查核：官方與主要媒體皆為 3% 上下。",
+  "sources": [
+   "來源不明網站（判定不採用）：宣稱國防預算占 GDP 1.8%（原連結失效，依 2026/12/7 審查） https://thethemeshop.xyz/2026/08/10/kan-xin-wen-huan-hao-li-5-ji-jiang-huo-de2mei-0-50-ci-pianget2mei-zai-chuang-xin/",
+   "公視：2026 年國防預算 9,495 億、占 GDP 3.32%（北約口徑） https://news.pts.org.tw/article/766796",
+   "中國時報：立院預算中心以新 GDP 估算，占比降至 2.92%（原連結失效，依 2026/12/7 審查） https://www.chinatimes.com/newspapers/20260524000341-260121"
+  ]
+ },
+ {
+  "id": "pol_moda.P365",
+  "slug": "pol_moda",
+  "kind": "P",
+  "text": "黃彥男（前數發部長）：2025 年說明刪減衝擊；—",
+  "sources": [
+   "中央社：2025 年數發部預算刪 35.82 億 https://www.cna.com.tw/news/aipl/202501210298.aspx"
+  ]
+ },
+ {
+  "id": "pol_moda.P366",
+  "slug": "pol_moda",
+  "kind": "P",
+  "text": "林宜敬（數發部長）：承認資安院管理疏失；—",
+  "sources": [
+   "聯合報：資安院內部違規存取事件 https://udn.com/news/story/6656/9595408"
+  ]
+ },
+ {
+  "id": "pol_moda.C367",
+  "slug": "pol_moda",
+  "kind": "C",
+  "text": "目前狀態：皮夾已上線，主要用途是超商取貨等身分驗證；預算中心指下載量成長有限、使用場景待擴充。",
+  "sources": [
+   "自由時報：數位憑證皮夾上線兩個多月下載 9 萬次 https://ec.ltn.com.tw/article/breakingnews/5358456",
+   "立法院預算中心：數發部 116 年度預算評估 https://www.ly.gov.tw/Pages/List.aspx?nodeid=56820"
+  ]
+ },
+ {
+  "id": "pol_moda.C368",
+  "slug": "pol_moda",
+  "kind": "C",
+  "text": "推動者：數發部（數位國際司），主系統由中華電信得標。",
+  "sources": [
+   "公視：數位皮夾原定 2025 年底上線 https://news.pts.org.tw/article/719049"
+  ]
+ },
+ {
+  "id": "pol_moda.C369",
+  "slug": "pol_moda",
+  "kind": "C",
+  "text": "預算：2025 年編 86.59 億、刪 35.82 億，皮夾計畫曾被凍結 50%；2026 年數發部主管凍結 26 件、10.6 億。",
+  "sources": [
+   "中央社：2025 年數發部預算刪 35.82 億 https://www.cna.com.tw/news/aipl/202501210298.aspx",
+   "Yahoo：數位皮夾預算凍結 50%（原連結失效，依 2026/12/7 審查） https://tw.news.yahoo.com/%E6%95%B8%E4%BD%8D%E6%86%91%E8%AD%89%E7%9A%AE%E5%A4%BE%E9%A0%90%E8%A8%8812%E6%9C%88%E6%8E%A8%E5%87%BA-%E6%95%B8%E7%99%BC%E9%83%A8-%E9%A0%90%E7%AE%97%E9%81%AD%E7%A0%8D%E5%BD%B1%E9%9F%BF%E8%B7%A8%E5%9C%8B%E5%90%88%E4%BD%9C-053944601.html",
+   "主計總處：115 總預算審議結果（數發部主管數發部主管凍結 26 件、10.6 億） https://www.ey.gov.tw/File/19AEFD681A6C543C?A=C"
+  ]
+ },
+ {
+  "id": "pol_moda.C370",
+  "slug": "pol_moda",
+  "kind": "C",
+  "text": "管理問題：資安院發生人員違規存取機敏資料，數發部承認管理疏失、院長請辭。",
+  "sources": [
+   "聯合報：資安院內部違規存取事件 https://udn.com/news/story/6656/9595408"
+  ]
+ },
+ {
+  "id": "pol_moda.R371",
+  "slug": "pol_moda",
+  "kind": "R",
+  "text": "說法「「預算被刪影響打詐與資安」」→ 查核：刪減金額屬實；具體影響未見量化。",
+  "sources": [
+   "中央社：2025 年數發部預算刪 35.82 億 https://www.cna.com.tw/news/aipl/202501210298.aspx"
+  ]
+ },
+ {
+  "id": "pol_moda.R372",
+  "slug": "pol_moda",
+  "kind": "R",
+  "text": "說法「「數發部預算 33 億刪到 1 元」」→ 查核：2025 年實際刪 35.82 億、非刪到 1 元。",
+  "sources": [
+   "懶人包網站（判定有誤）：宣稱數發部 33 億刪到 1 元 https://neww.tw/budget-delete/",
+   "中央社：2025 年數發部預算刪 35.82 億 https://www.cna.com.tw/news/aipl/202501210298.aspx"
+  ]
+ },
+ {
+  "id": "pol_nsl.P373",
+  "slug": "pol_nsl",
+  "kind": "P",
+  "text": "賴清德（總統）：提出策略；—",
+  "sources": [
+   "行政院：國安法等 4 法修正草案（2025/12/18） https://www.ey.gov.tw/Page/9277F759E41CCD91/d5ee8b0f-6b1a-4e28-8fe3-6f14b3d09d4e"
+  ]
+ },
+ {
+  "id": "pol_nsl.P374",
+  "slug": "pol_nsl",
+  "kind": "P",
+  "text": "梁文傑（陸委會副主委）：說明修法必要；—",
+  "sources": [
+   "TVBS：國安局統計共諜起訴人數 https://news.tvbs.com.tw/english/3093621"
+  ]
+ },
+ {
+  "id": "pol_nsl.P375",
+  "slug": "pol_nsl",
+  "kind": "P",
+  "text": "高金素梅（立委）：主要反對者之一；另案 2026/11/6 被起訴",
+  "sources": [
+   "聯合報：國安法初審朝野無共識（2026/4/30） https://udn.com/news/story/6656/9474636",
+   "中央社：高檢署 2026/11/6 依國安法等罪起訴高金素梅、求刑 14 年 https://www.cna.com.tw/news/asoc/202611060052.aspx"
+  ]
+ },
+ {
+  "id": "pol_nsl.P376",
+  "slug": "pol_nsl",
+  "kind": "P",
+  "text": "翁曉玲（立委）：主張相關條文應可減刑易科；—",
+  "sources": [
+   "自由時報：五法內容、翁曉玲主張（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/news/politics/breakingnews/5564701"
+  ]
+ },
+ {
+  "id": "pol_nsl.C377",
+  "slug": "pol_nsl",
+  "kind": "C",
+  "text": "目前狀態：五法仍在立法院；國安法 2026/4/30 內政委員會初審，鼓吹戰爭等條文無共識，保留協商。2026/11 民進黨立委另提國安雙法修正。截至今日未查到三讀。",
+  "sources": [
+   "聯合報：國安法初審朝野無共識（2026/4/30） https://udn.com/news/story/6656/9474636",
+   "聯合報：民進黨立委提國安雙法（2026/11） https://udn.com/news/story/6656/9898601"
+  ]
+ },
+ {
+  "id": "pol_nsl.C378",
+  "slug": "pol_nsl",
+  "kind": "C",
+  "text": "推動者：總統 2025/3/13 國安高層會議提出 17 項因應策略，行政院據此推動修法；陸委會、內政部主責。",
+  "sources": [
+   "行政院：國安法等 4 法修正草案（2025/12/18） https://www.ey.gov.tw/Page/9277F759E41CCD91/d5ee8b0f-6b1a-4e28-8fe3-6f14b3d09d4e",
+   "行政院：兩岸條例修正重點（2025/12/26）（原連結失效，依 2026/12/7 審查） https://www.ey.gov.tw/Page/9277F759E41CCD91//a2b2b045-c4cd-4113-bdc0-d7c2af63d391"
+  ]
+ },
+ {
+  "id": "pol_nsl.C379",
+  "slug": "pol_nsl",
+  "kind": "C",
+  "text": "修改內容：兩岸條例：10 職等以下未涉密公務員赴陸須機關許可；立委及涉密人員須聯審會許可；民選公職赴陸接觸中共黨政軍須揭露。國安法：參與危害國安組織罪、中間人責任、鼓吹戰爭可罰 100 萬並得停止解析網站。軍刑法：現役軍人向敵人表達效忠最重 7 年。",
+  "sources": [
+   "行政院：兩岸條例修正重點（2025/12/26）（原連結失效，依 2026/12/7 審查） https://www.ey.gov.tw/Page/9277F759E41CCD91//a2b2b045-c4cd-4113-bdc0-d7c2af63d391",
+   "聯合報：國安法修正內容 https://udn.com/news/story/6656/9211570",
+   "Yahoo：國安五法至 2026/9 無一三讀（原連結失效，依 2026/12/7 審查） https://tw.news.yahoo.com/%E5%9C%8B%E5%AE%89%E4%BA%94%E6%B3%95%E5%8D%A1%E9%97%9C%E8%BF%911%E5%B9%B4-%E5%85%B1%E8%AB%9C%E6%A1%88%E6%8E%80%E4%BF%AE%E6%B3%95%E5%A3%93%E5%8A%9B-040600987.html"
+  ]
+ },
+ {
+  "id": "pol_nsl.C380",
+  "slug": "pol_nsl",
+  "kind": "C",
+  "text": "反對理由：國民黨與無黨籍高金素梅認為行政擴權、恐有寒蟬效應；學者也有不同評價。",
+  "sources": [
+   "聯合報：國安法初審朝野無共識（2026/4/30） https://udn.com/news/story/6656/9474636",
+   "中國時報：學者評兩岸條例修法（原連結失效，依 2026/12/7 審查） https://www.chinatimes.com/opinion/20260104002470-262110"
+  ]
+ },
+ {
+  "id": "pol_nsl.R381",
+  "slug": "pol_nsl",
+  "kind": "R",
+  "text": "說法「「國安修法刻不容緩」」→ 查核：共諜起訴人數上升屬實；但修法是否有效需施行後評估。",
+  "sources": [
+   "行政院：兩岸條例修正重點（2025/12/26）（原連結失效，依 2026/12/7 審查） https://www.ey.gov.tw/Page/9277F759E41CCD91//a2b2b045-c4cd-4113-bdc0-d7c2af63d391",
+   "TVBS：國安局統計共諜起訴人數 https://news.tvbs.com.tw/english/3093621"
+  ]
+ },
+ {
+  "id": "pol_nsl.R382",
+  "slug": "pol_nsl",
+  "kind": "R",
+  "text": "說法「「行政擴權、限制言論」」→ 查核：草案確有罰鍰與停止解析網站等權限；是否過度需看最終條文與執行。",
+  "sources": [
+   "聯合報：國安法初審朝野無共識（2026/4/30） https://udn.com/news/story/6656/9474636",
+   "聯合報：國安法修正內容 https://udn.com/news/story/6656/9211570"
+  ]
+ },
+ {
+  "id": "pol_nuclear.P383",
+  "slug": "pol_nuclear",
+  "kind": "P",
+  "text": "黃士修（公投代表）：以核養綠；—",
+  "sources": [
+   "工商時報：核管法放寬、核三自主安檢（原連結失效，依 2026/12/7 審查） https://www.ctee.com.tw/news/20261129700079-439901"
+  ]
+ },
+ {
+  "id": "pol_nuclear.P384",
+  "slug": "pol_nuclear",
+  "kind": "P",
+  "text": "龔明鑫（經濟部長）：說明綠電延期；—",
+  "sources": [
+   "Yahoo：經長稱 2029 年才達 20%；2025 年 13.3%（原連結失效，依 2026/12/7 審查） https://tw.news.yahoo.com/%E7%B6%93%E6%BF%9F%E9%83%A8%E9%95%B7%E8%AD%89%E5%AF%A6%E5%86%8D%E7%94%9F%E8%83%BD%E6%BA%90%E7%9B%AE%E6%A8%99%E5%BB%B6%E5%BE%8C-2029%E6%8B%9A%E5%8D%A0%E6%AF%9420-060000335.html"
+  ]
+ },
+ {
+  "id": "pol_nuclear.P385",
+  "slug": "pol_nuclear",
+  "kind": "P",
+  "text": "卓榮泰（行政院長）：表示遵守公投；—",
+  "sources": [
+   "工商時報：卓榮泰願遵守公投；台電估省電費（原連結失效，依 2026/12/7 審查） https://www.ctee.com.tw/news/20261205700831-430503"
+  ]
+ },
+ {
+  "id": "pol_nuclear.C386",
+  "slug": "pol_nuclear",
+  "kind": "C",
+  "text": "目前狀態：2026/11/28 公投通過；行政院長表示願遵守公投。核三再運轉計畫審查中，核二準備提出。",
+  "sources": [
+   "TVBS：公投第 22 案結果 https://news.tvbs.com.tw/politics/4058647",
+   "工商時報：卓榮泰願遵守公投；台電估省電費（原連結失效，依 2026/12/7 審查） https://www.ctee.com.tw/news/20261205700831-430503",
+   "世界日報：核三再運轉計畫即將核定、最快 2028 https://www.worldjournal.com/wj/story/121221/9731662"
+  ]
+ },
+ {
+  "id": "pol_nuclear.C387",
+  "slug": "pol_nuclear",
+  "kind": "C",
+  "text": "推動者與提案者：公投由國民黨團提出、立院 59 比 51 通過。核管法修正由在野推動，2025 年三讀，開放執照屆期機組申請再運轉；總統賴清德提出重啟三原則。",
+  "sources": [
+   "聯合報：公投主文、提案者、歷次核電公投 https://udn.com/news/story/6656/9907969",
+   "天下：立院 59 比 51 通過公投案、中選會審議 https://www.cw.com.tw/article/5143668",
+   "公民行動影音紀錄：2025 核三公投 434 萬票未過門檻 https://www.eventsinfocus.org/index.php/node/7148156"
+  ]
+ },
+ {
+  "id": "pol_nuclear.C388",
+  "slug": "pol_nuclear",
+  "kind": "C",
+  "text": "綠電目標：原訂 2025 年 20%，延到 2026/11，2026 年初確定跳票；經長說 2029 年達成。官方理由之一是光電環評三法修法。",
+  "sources": [
+   "環境資訊中心：2026 年綠電 20% 確定跳票 https://e-info.org.tw/node/243007",
+   "中央社：2025/9 經部稱 2026/11 達 20% 不變 https://www.cna.com.tw/news/afe/202509260253.aspx",
+   "Yahoo：經長稱 2029 年才達 20%；2025 年 13.3%（原連結失效，依 2026/12/7 審查） https://tw.news.yahoo.com/%E7%B6%93%E6%BF%9F%E9%83%A8%E9%95%B7%E8%AD%89%E5%AF%A6%E5%86%8D%E7%94%9F%E8%83%BD%E6%BA%90%E7%9B%AE%E6%A8%99%E5%BB%B6%E5%BE%8C-2029%E6%8B%9A%E5%8D%A0%E6%AF%9420-060000335.html"
+  ]
+ },
+ {
+  "id": "pol_nuclear.C389",
+  "slug": "pol_nuclear",
+  "kind": "C",
+  "text": "讀法：核電省電費的金額是台電與媒體的估算，不是決算；反核方仍主張重啟不可行。",
+  "sources": [
+   "工商時報：卓榮泰願遵守公投；台電估省電費（原連結失效，依 2026/12/7 審查） https://www.ctee.com.tw/news/20261205700831-430503",
+   "聯合報：核二三重啟估年省 816 億 https://udn.com/news/story/7238/9909654",
+   "環境資訊中心：經濟部評估核一不可行、核二三可行 https://e-info.org.tw/node/242602"
+  ]
+ },
+ {
+  "id": "pol_nuclear.R390",
+  "slug": "pol_nuclear",
+  "kind": "R",
+  "text": "說法「「2025 年綠電 20%」」→ 查核：2025 年實際 13.1%，目標延至 2029。",
+  "sources": [
+   "能源署 2022 澄清稿：2025 年 15%、2026/10 起 20%（原連結失效，依 2026/12/7 審查） https://www.moeaea.gov.tw/ecw/populace/news/News.aspx?kind=9&menu_id=4360&news_id=28259",
+   "中央社：2025/9 經部稱 2026/11 達 20% 不變 https://www.cna.com.tw/news/afe/202509260253.aspx",
+   "Yahoo：經長稱 2029 年才達 20%；2025 年 13.3%（原連結失效，依 2026/12/7 審查） https://tw.news.yahoo.com/%E7%B6%93%E6%BF%9F%E9%83%A8%E9%95%B7%E8%AD%89%E5%AF%A6%E5%86%8D%E7%94%9F%E8%83%BD%E6%BA%90%E7%9B%AE%E6%A8%99%E5%BB%B6%E5%BE%8C-2029%E6%8B%9A%E5%8D%A0%E6%AF%9420-060000335.html"
+  ]
+ },
+ {
+  "id": "pol_nuclear.R391",
+  "slug": "pol_nuclear",
+  "kind": "R",
+  "text": "說法「「綠電跳票是環評三法害的」」→ 查核：地面光電受限屬實，但目標在修法前已延期過。",
+  "sources": [
+   "環境資訊中心：2026 年綠電 20% 確定跳票 https://e-info.org.tw/node/243007",
+   "中央社：2025/9 經部稱 2026/11 達 20% 不變 https://www.cna.com.tw/news/afe/202509260253.aspx"
+  ]
+ },
+ {
+  "id": "pol_nuclear.R392",
+  "slug": "pol_nuclear",
+  "kind": "R",
+  "text": "說法「「重啟省 1 兆電費」」→ 查核：屬假設延役 20 年的估算，尚未重啟。",
+  "sources": [
+   "工商時報：卓榮泰願遵守公投；台電估省電費（原連結失效，依 2026/12/7 審查） https://www.ctee.com.tw/news/20261205700831-430503"
+  ]
+ },
+ {
+  "id": "pol_power.P393",
+  "slug": "pol_power",
+  "kind": "P",
+  "text": "賴建信（經濟部次長）：說明電價會決議；—",
+  "sources": [
+   "工商時報：9/18 電價會，台電提漲 12.83% 方案（原連結失效，依 2026/12/7 審查） https://www.ctee.com.tw/news/20260918701709-430503"
+  ]
+ },
+ {
+  "id": "pol_power.P394",
+  "slug": "pol_power",
+  "kind": "P",
+  "text": "傅崐萁（國民黨團總召）：附條件支持撥補；—",
+  "sources": [
+   "民視：追加預算撥補台電 711 億、累虧 3,722 億、凍漲至 2028/1 https://finance.ftvnews.com.tw/news/detail/2026B20F06M1"
+  ]
+ },
+ {
+  "id": "pol_power.C395",
+  "slug": "pol_power",
+  "kind": "C",
+  "text": "目前狀態：立法院 11/20 三讀追加預算，撥補台電 711 億；12 月電價審議會可望民生凍漲。",
+  "sources": [
+   "民視：追加預算撥補台電 711 億、累虧 3,722 億、凍漲至 2028/1 https://finance.ftvnews.com.tw/news/detail/2026B20F06M1",
+   "經濟日報：711 億到手、12 月民生凍漲、天然氣增本 1,700 億 https://money.udn.com/money/story/7307/9909393"
+  ]
+ },
+ {
+  "id": "pol_power.C396",
+  "slug": "pol_power",
+  "kind": "C",
+  "text": "推動者：經濟部、台電提出撥補與電價方案；國民黨團有條件支持，要求凍漲到 2028。",
+  "sources": [
+   "工商時報：9/18 電價會，台電提漲 12.83% 方案（原連結失效，依 2026/12/7 審查） https://www.ctee.com.tw/news/20260918701709-430503",
+   "中央社：電價凍漲至年底，台電 3–8 月吸收 711 億 https://www.cna.com.tw/news/afe/202609180272.aspx",
+   "民視：追加預算撥補台電 711 億、累虧 3,722 億、凍漲至 2028/1 https://finance.ftvnews.com.tw/news/detail/2026B20F06M1"
+  ]
+ },
+ {
+  "id": "pol_power.C397",
+  "slug": "pol_power",
+  "kind": "C",
+  "text": "成本來源：中東戰事推升燃料成本，台電 3–8 月吸收約 711 億；天然氣漲價增加成本約 1,700 億。",
+  "sources": [
+   "中央社：電價凍漲至年底，台電 3–8 月吸收 711 億 https://www.cna.com.tw/news/afe/202609180272.aspx",
+   "經濟日報：711 億到手、12 月民生凍漲、天然氣增本 1,700 億 https://money.udn.com/money/story/7307/9909393"
+  ]
+ },
+ {
+  "id": "pol_power.R398",
+  "slug": "pol_power",
+  "kind": "R",
+  "text": "說法「「電價凍漲照顧民生」」→ 查核：凍漲屬實，但成本由撥補（稅收）承擔。",
+  "sources": [
+   "民視：追加預算撥補台電 711 億、累虧 3,722 億、凍漲至 2028/1 https://finance.ftvnews.com.tw/news/detail/2026B20F06M1",
+   "經濟日報：711 億到手、12 月民生凍漲、天然氣增本 1,700 億 https://money.udn.com/money/story/7307/9909393"
+  ]
+ },
+ {
+  "id": "pol_power.R399",
+  "slug": "pol_power",
+  "kind": "R",
+  "text": "說法「「能源配比錯誤造成虧損」」→ 查核：官方歸因中東戰事燃料漲價；配比影響未見量化。",
+  "sources": [
+   "民視：追加預算撥補台電 711 億、累虧 3,722 億、凍漲至 2028/1 https://finance.ftvnews.com.tw/news/detail/2026B20F06M1",
+   "中央社：電價凍漲至年底，台電 3–8 月吸收 711 億 https://www.cna.com.tw/news/afe/202609180272.aspx"
+  ]
+ },
+ {
+  "id": "pol_social.P400",
+  "slug": "pol_social",
+  "kind": "P",
+  "text": "石崇良（衛福部長）：健保與長照；—",
+  "sources": [
+   "TVBS：2027 健保總額 1.04 兆、政院撥補 600 億 https://health.tvbs.com.tw/medical/366268"
+  ]
+ },
+ {
+  "id": "pol_social.P401",
+  "slug": "pol_social",
+  "kind": "P",
+  "text": "卓榮泰（行政院長）：長照 3.0；—",
+  "sources": [
+   "中央社：住宿機構補助 12 萬增至 18 萬（須總預算通過） https://www.cna.com.tw/news/ahel/202511240131.aspx"
+  ]
+ },
+ {
+  "id": "pol_social.C402",
+  "slug": "pol_social",
+  "kind": "C",
+  "text": "目前狀態：長照 3.0 已上路，新增全年齡失智失能者等對象；生育補助每胎 10 萬已施行；0–18 歲成長津貼每月 5,000 元由總統 2026/5 宣布，立法與預算進度未查到。",
+  "sources": [
+   "自由時報：2026 衛福部新制（長照 3.0 74.5 萬人、生育 10 萬）（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/news/life/breakingnews/5288286",
+   "壹蘋：0–18 歲成長津貼每月 5,000 元、年約 2,000 億 https://news.nextapple.com/life/20260520/DD83C13DDFB30FA61A6D15ADC08C493A"
+  ]
+ },
+ {
+  "id": "pol_social.C403",
+  "slug": "pol_social",
+  "kind": "C",
+  "text": "少子化成效：施行第一年出生數仍明顯下降：前 10 月 7.7 萬人，上半年年減約 16%。政策效果需要更長時間觀察，單一年度不能下結論。",
+  "sources": [
+   "工商時報：2026 年前 10 月出生 7 萬 7,481 人（原連結失效，依 2026/12/7 審查） https://www.ctee.com.tw/news/20261111700111-439901",
+   "中央社：2026 上半年新生兒 4 萬 6,344 人 https://www.cna.com.tw/news/aipl/202607100051.aspx"
+  ]
+ },
+ {
+  "id": "pol_social.C404",
+  "slug": "pol_social",
+  "kind": "C",
+  "text": "健保：2027 年總額 1.04 兆，政院撥補 600 億，費率維持 5.17%；若不撥補，年底準備金約 1.01 個月，接近法定下限。",
+  "sources": [
+   "TVBS：2027 健保總額 1.04 兆、政院撥補 600 億 https://health.tvbs.com.tw/medical/366268",
+   "旺得富：2027 年健保收支短絀 817 億（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20260509900142-420501"
+  ]
+ },
+ {
+  "id": "pol_social.C405",
+  "slug": "pol_social",
+  "kind": "C",
+  "text": "財源：長照基金約三分之二來自房地合一稅；健保署長期精算顯示平衡費率需上升。",
+  "sources": [
+   "蕃新聞：長照 3.0 十年 1.4456 兆、財源 https://n.yam.com/Article/20261105744980",
+   "健保署精算報告：長期平衡費率 https://www.nhi.gov.tw/ch/dl-13462-c75e7442a8dc4c27a15fdcb4eea217aa-1.pdf"
+  ]
+ },
+ {
+  "id": "pol_social.R406",
+  "slug": "pol_social",
+  "kind": "R",
+  "text": "說法「「讓年輕人敢婚、敢生、敢養」」→ 查核：2026 年出生數持續下降；新制施行未滿一年。",
+  "sources": [
+   "壹蘋：0–18 歲成長津貼每月 5,000 元、年約 2,000 億 https://news.nextapple.com/life/20260520/DD83C13DDFB30FA61A6D15ADC08C493A",
+   "工商時報：2026 年前 10 月出生 7 萬 7,481 人（原連結失效，依 2026/12/7 審查） https://www.ctee.com.tw/news/20261111700111-439901"
+  ]
+ },
+ {
+  "id": "pol_social.R407",
+  "slug": "pol_social",
+  "kind": "R",
+  "text": "說法「「健保費不會漲」」→ 查核：2027 年屬實，但依賴 600 億撥補；長期精算費率需上升。",
+  "sources": [
+   "TVBS：2027 健保總額 1.04 兆、政院撥補 600 億 https://health.tvbs.com.tw/medical/366268",
+   "健保署精算報告：長期平衡費率 https://www.nhi.gov.tw/ch/dl-13462-c75e7442a8dc4c27a15fdcb4eea217aa-1.pdf"
+  ]
+ },
+ {
+  "id": "puyuma.P408",
+  "slug": "puyuma",
+  "kind": "P",
+  "text": "尤振仲（司機員）：被告；確定；已假釋",
+  "sources": [
+   "中央社：普悠瑪尤振仲 4 年 6 月定讞、2 名主管無罪 https://www.cna.com.tw/news/asoc/202303035003.aspx",
+   "聯合報：尤振仲獲假釋出獄 https://udn.com/news/story/7321/9646737"
+  ]
+ },
+ {
+  "id": "puyuma.C409",
+  "slug": "puyuma",
+  "kind": "C",
+  "text": "刑事：法院認定關閉 ATP、超速入彎是主因，司機員尤振仲 4 年 6 月確定；2 名台鐵主管因因果關係不足無罪。",
+  "sources": [
+   "中央社：普悠瑪尤振仲 4 年 6 月定讞、2 名主管無罪 https://www.cna.com.tw/news/asoc/202303035003.aspx"
+  ]
+ },
+ {
+  "id": "puyuma.C410",
+  "slug": "puyuma",
+  "kind": "C",
+  "text": "人身：已入監；法務部 2026/7/15 核准假釋，高院裁定付保護管束，7/22 出監。",
+  "sources": [
+   "聯合報：尤振仲獲假釋出獄 https://udn.com/news/story/7321/9646737"
+  ]
+ },
+ {
+  "id": "puyuma.C411",
+  "slug": "puyuma",
+  "kind": "C",
+  "text": "民事：台鐵向他求償 293 萬（高院判決）；6 歲傷童獲賠 1,949 萬確定。",
+  "sources": [
+   "中央社：尤振仲假釋、民事求償 https://www.cna.com.tw/news/asoc/202607230285.aspx",
+   "世界日報：6 歲傷童獲賠 1,949 萬確定（原連結失效，依 2026/12/7 審查） https://www.worldjournal.com/wj/amp/story/121221/8938724"
+  ]
+ },
+ {
+  "id": "puyuma.C412",
+  "slug": "puyuma",
+  "kind": "C",
+  "text": "行政：交通部加重前局長懲處。辯方主張 ATP 已故障卻未換車，法院未採為免責理由。",
+  "sources": [
+   "三立：普悠瑪起訴 3 人、前局長懲處加重 https://www.setn.com/klist/0/5533?p=2",
+   "自由時報：尤振仲律師主張 ATP 故障未換車（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/news/society/breakingnews/4102950"
+  ]
+ },
+ {
+  "id": "puyuma.R413",
+  "slug": "puyuma",
+  "kind": "R",
+  "text": "說法「「台鐵給了故障列車」」→ 查核：法院仍認定關閉 ATP、超速是主因。",
+  "sources": [
+   "自由時報：尤振仲律師主張 ATP 故障未換車（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/news/society/breakingnews/4102950",
+   "中央社：普悠瑪尤振仲 4 年 6 月定讞、2 名主管無罪 https://www.cna.com.tw/news/asoc/202303035003.aspx"
+  ]
+ },
+ {
+  "id": "racto.P414",
+  "slug": "racto",
+  "kind": "P",
+  "text": "馬英九（總統（2008–2016））：2009 議定書、2012 開放萊牛；—",
+  "sources": [
+   "行政院：陳冲談萊牛修法 https://www.ey.gov.tw/Page/9277F759E41CCD91/64f6af7d-21d4-4604-805d-8e743ae3fddb"
+  ]
+ },
+ {
+  "id": "racto.P415",
+  "slug": "racto",
+  "kind": "P",
+  "text": "陳冲（行政院長（2012））：推動萊牛修法；—",
+  "sources": [
+   "行政院：陳冲談萊牛修法 https://www.ey.gov.tw/Page/9277F759E41CCD91/64f6af7d-21d4-4604-805d-8e743ae3fddb"
+  ]
+ },
+ {
+  "id": "racto.P416",
+  "slug": "racto",
+  "kind": "P",
+  "text": "蔡英文（總統（2016–2024））：2020/8/28 宣布開放萊豬；公投未通過，政策維持",
+  "sources": [
+   "聯合報：蔡總統稱開放能有效促進台美關係 https://udn.com/news/story/6656/5570031"
+  ]
+ },
+ {
+  "id": "racto.P417",
+  "slug": "racto",
+  "kind": "P",
+  "text": "陳時中（衛福部長（2020））：訂豬萊劑容許量；—",
+  "sources": [
+   "衛福部：2020 美豬容許量（原連結失效，依 2026/12/7 審查） https://mohw.gov.tw/cp-16-55568-1.html"
+  ]
+ },
+ {
+  "id": "racto.P418",
+  "slug": "racto",
+  "kind": "P",
+  "text": "陳吉仲（農委會主委（2020））：百億養豬基金；被批立場轉變；—",
+  "sources": [
+   "公視：2020 經濟部稱有機會簽 BTA、百億養豬基金 https://news.pts.org.tw/article/492167",
+   "中央社：陳吉仲立場爭議 https://www.cna.com.tw/news/aipl/202010070093.aspx"
+  ]
+ },
+ {
+  "id": "racto.P419",
+  "slug": "racto",
+  "kind": "P",
+  "text": "吳秀梅（食藥署長（2023））：說明改抽批、恢復逐批；—",
+  "sources": [
+   "台灣英文新聞：食藥署長稱逐批 2 年多後改 20–50% 抽批，2023 恢復逐批 https://www.taiwannews.com.tw/zh/news/5015706"
+  ]
+ },
+ {
+  "id": "racto.P420",
+  "slug": "racto",
+  "kind": "P",
+  "text": "洪孟楷（國民黨立委）：2020 考察質疑邊境人力不足；—",
+  "sources": [
+   "公視：立委考察美豬邊境查驗人力（原連結失效，依 2026/12/7 審查） https://news.pts.org.tw/article/498219"
+  ]
+ },
+ {
+  "id": "racto.P421",
+  "slug": "racto",
+  "kind": "P",
+  "text": "賴清德（總統（2024–））：2026 台美協定承諾萊劑對齊 Codex；協定待送立院",
+  "sources": [
+   "中央社：ART 萊劑標準 https://www.cna.com.tw/news/aipl/202602130056.aspx"
+  ]
+ },
+ {
+  "id": "racto.P422",
+  "slug": "racto",
+  "kind": "P",
+  "text": "黃國昌（民眾黨主席）：批民進黨態度轉變；—",
+  "sources": [
+   "聯合報：萊劑爭議 20 年 https://udn.com/news/story/123025/9328574"
+  ]
+ },
+ {
+  "id": "racto.C423",
+  "slug": "racto",
+  "kind": "C",
+  "text": "制度：萊劑台灣國內禁用；2012 年開放萊牛（63：46 三讀），2021 年開放萊豬，2026 年台美協定承諾萊劑對齊 Codex。兩大黨立場都隨執政或在野改變。",
+  "sources": [
+   "台灣事實查核中心：2012/7/25 三讀 https://tfc-taiwan.org.tw/?p=108002",
+   "新頭殼：63 票對 46 票（原連結失效，依 2026/12/7 審查） https://newtalk.tw/news/view/2012-07-25/27519",
+   "衛福部：2020 美豬容許量（原連結失效，依 2026/12/7 審查） https://mohw.gov.tw/cp-16-55568-1.html"
+  ]
+ },
+ {
+  "id": "racto.C424",
+  "slug": "racto",
+  "kind": "C",
+  "text": "官方說法的出入：邊境「美豬 0 批含萊劑」屬實，但逐批檢驗 2 年多後就改抽批，2023 年洗產地案爆發才恢復；美牛「1 批超標」只驗了 6.6% 的批次。政府說全面標示讓民眾選擇，消基會卻在市面幾乎找不到美豬。",
+  "sources": [
+   "事實查核中心：邊境未驗出萊劑 https://tfc-taiwan.org.tw/fact-check-reports/no-ractopamine-us-pork-border-checks-taiwan-brands-use-local-pork/",
+   "行政院食安辦：2021/1/1–11/22 美牛報驗 7,401 批、檢驗 491 批 https://www.ey.gov.tw/Page/9277F759E41CCD91/d2d9c4c2-3d3a-49ba-8add-7360e0a411e3",
+   "台灣英文新聞：食藥署長稱逐批 2 年多後改 20–50% 抽批，2023 恢復逐批 https://www.taiwannews.com.tw/zh/news/5015706"
+  ]
+ },
+ {
+  "id": "racto.C425",
+  "slug": "racto",
+  "kind": "C",
+  "text": "在野說法的出入：國民黨 2020 年反萊豬時預期大量進口。2021–2022 年美豬進口大減，但 2023 年回升到 16,314 公噸（含其他可食部位），2024 年豬肉 7,778 公噸；業者說 2023 年回升主因是歐洲豬肉減產、價格較高。進口量受價格與替代來源影響，增減都不能單獨證明政策效果。2021 年公投不同意票多 19.5 萬，未通過。",
+  "sources": [
+   "工商時報：美豬進口崩跌（原連結失效，依 2026/12/7 審查） https://chinatimes.com/realtimenews/20230605000125-261509",
+   "上下游：美豬流向與抽驗 https://www.newsmarket.com.tw/blog/210736/",
+   "CTWANT：立委引豬肉儀表板，2023 年 1.6 萬公噸、2024 年 7,778 公噸（原連結失效，依 2026/12/7 審查） https://www.ctwant.com/article/412185/"
+  ]
+ },
+ {
+  "id": "racto.R426",
+  "slug": "racto",
+  "kind": "R",
+  "text": "說法「邊境「美豬 0 批含萊劑」」→ 查核：結果屬實；但逐批檢驗 2 年多後改為 20%–50% 抽批，2023 年洗產地案爆發才恢復 100%。",
+  "sources": [
+   "事實查核中心：邊境未驗出萊劑 https://tfc-taiwan.org.tw/fact-check-reports/no-ractopamine-us-pork-border-checks-taiwan-brands-use-local-pork/",
+   "行政院食安辦：2021/1/1–11/22 美牛報驗 7,401 批、檢驗 491 批 https://www.ey.gov.tw/Page/9277F759E41CCD91/d2d9c4c2-3d3a-49ba-8add-7360e0a411e3",
+   "台灣英文新聞：食藥署長稱逐批 2 年多後改 20–50% 抽批，2023 恢復逐批 https://www.taiwannews.com.tw/zh/news/5015706"
+  ]
+ },
+ {
+  "id": "racto.R427",
+  "slug": "racto",
+  "kind": "R",
+  "text": "說法「美牛「只有 1 批超標」」→ 查核：7,401 批報驗只驗 491 批（6.6%）；驗的批次中 39.3% 含微量萊劑。",
+  "sources": [
+   "行政院食安辦：2021/1/1–11/22 美牛報驗 7,401 批、檢驗 491 批 https://www.ey.gov.tw/Page/9277F759E41CCD91/d2d9c4c2-3d3a-49ba-8add-7360e0a411e3"
+  ]
+ },
+ {
+  "id": "racto.R428",
+  "slug": "racto",
+  "kind": "R",
+  "text": "說法「全面標示、民眾可選擇」→ 查核：消基會 2024 年 600 件只找到 2 件美豬，同期進口逾 5,200 公噸；2023 年多家連鎖餐飲美豬改標。600 件只找到 2 件，不足以推論其餘都被改標，只顯示消費者在市面很難辨識美豬。",
+  "sources": [
+   "公視：2020 經濟部稱有機會簽 BTA、百億養豬基金 https://news.pts.org.tw/article/492167",
+   "衛福部：2020 邊境查驗人力 81 人、豬肉逐批 https://www.mohw.gov.tw/cp-2704-56964-1.html",
+   "TVBS：美豬進口 5,213 噸只找到 2 件 https://health.tvbs.com.tw/nutrition/349229"
+  ]
+ },
+ {
+  "id": "racto.R429",
+  "slug": "racto",
+  "kind": "R",
+  "text": "說法「標示查核有效」→ 查核：常態查核違規率低；但 2023 年的違規多由檢舉與專案稽查查出。",
+  "sources": [
+   "TVBS：消基會 600 件、食藥署回應 https://health.tvbs.com.tw/nutrition/349235",
+   "公視：恢復 100% 逐批查驗 https://news.pts.org.tw/article/660791",
+   "公視：桃園美豬改標加拿大 https://news.pts.org.tw/article/662472"
+  ]
+ },
+ {
+  "id": "racto.R430",
+  "slug": "racto",
+  "kind": "R",
+  "text": "說法「開放可望簽 BTA」→ 查核：台美 BTA 至今未簽；2026 年的對等貿易協定反而要求再開放牛內臟、放寬萊劑。",
+  "sources": [
+   "公視：2020 經濟部稱有機會簽 BTA、百億養豬基金 https://news.pts.org.tw/article/492167",
+   "聯合報：蔡總統稱開放能有效促進台美關係 https://udn.com/news/story/6656/5570031",
+   "中央社：ART 萊劑標準 https://www.cna.com.tw/news/aipl/202602130056.aspx"
+  ]
+ },
+ {
+  "id": "racto.R431",
+  "slug": "racto",
+  "kind": "R",
+  "text": "說法「萊豬會大量進口」→ 查核：2021 年美豬進口 1,943 公噸，比 2020 年減 88%；2022 年 2,579 公噸、2023 年 16,314 公噸（含其他可食部位）、2024 年豬肉 7,778 公噸。2022 年 847 公噸只是「冷凍豬肉」一項，口徑較窄。",
+  "sources": [
+   "工商時報：美豬進口崩跌（原連結失效，依 2026/12/7 審查） https://chinatimes.com/realtimenews/20230605000125-261509",
+   "上下游：美豬流向與抽驗 https://www.newsmarket.com.tw/blog/210736/",
+   "CTWANT：立委引豬肉儀表板，2023 年 1.6 萬公噸、2024 年 7,778 公噸（原連結失效，依 2026/12/7 審查） https://www.ctwant.com/article/412185/"
+  ]
+ },
+ {
+  "id": "racto.R432",
+  "slug": "racto",
+  "kind": "R",
+  "text": "說法「萊劑限量內安全」→ 查核：Codex 以 69：67 表決通過；歐盟、中國仍禁用。",
+  "sources": [
+   "衛福部：2020 美豬容許量（原連結失效，依 2026/12/7 審查） https://mohw.gov.tw/cp-16-55568-1.html",
+   "Food Safety News：Codex 69–67 https://www.foodsafetynews.com/2012/07/codex-votes-69-67-to-advance-ractopamine-limits-for-beef-and-pork/",
+   "聯合報：萊劑爭議 20 年 https://udn.com/news/story/123025/9328574"
+  ]
+ },
+ {
+  "id": "racto.R433",
+  "slug": "racto",
+  "kind": "R",
+  "text": "說法「邊境人力足夠」→ 查核：立委考察時指台北港沒有編制人力，食藥署說有 2 人加 1 名司機長駐。",
+  "sources": [
+   "衛福部：2020 邊境查驗人力 81 人、豬肉逐批 https://www.mohw.gov.tw/cp-2704-56964-1.html",
+   "公視：立委考察美豬邊境查驗人力（原連結失效，依 2026/12/7 審查） https://news.pts.org.tw/article/498219"
+  ]
+ },
+ {
+  "id": "scam.P434",
+  "slug": "scam",
+  "kind": "P",
+  "text": "卓榮泰（行政院長）：推綱領 2.0、3.0；坦言國人不會滿意成果；—",
+  "sources": [
+   "Newtalk：傅崐萁質詢、卓榮泰回應 https://newtalk.tw/news/view/2025-08-15/988004"
+  ]
+ },
+ {
+  "id": "scam.P435",
+  "slug": "scam",
+  "kind": "P",
+  "text": "劉世芳（內政部長）：詐防條例主管；說太子案是配合美方司法；—",
+  "sources": [
+   "世界日報：羅智強引劉世芳「配合美國司法」 https://www.worldjournal.com/wj/story/121222/9134496"
+  ]
+ },
+ {
+  "id": "scam.P436",
+  "slug": "scam",
+  "kind": "P",
+  "text": "羅智強（國民黨團書記長）：批政府放任太子 9 年；—",
+  "sources": [
+   "Newtalk：國民黨團批靠美方壓力 https://newtalk.tw/news/view/2025-11-18/1005134"
+  ]
+ },
+ {
+  "id": "scam.P437",
+  "slug": "scam",
+  "kind": "P",
+  "text": "張智倫（國民黨立委）：主持「預算翻倍詐騙不減」公聽會；—",
+  "sources": [
+   "聯合報：國民黨立委打詐公聽會、補償基金 https://udn.com/news/story/6656/9191714"
+  ]
+ },
+ {
+  "id": "scam.P438",
+  "slug": "scam",
+  "kind": "P",
+  "text": "林思銘（國民黨立委）：被報導協助太子幹部入境；移民署：未關切",
+  "sources": [
+   "自由時報：報導藍委協助太子幹部入境（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/amp/news/Taipei/breakingnews/5237662",
+   "聯合報：移民署稱林思銘未關切（原連結失效，依 2026/12/7 審查） https://udn.com/news/story/6656/9137559"
+  ]
+ },
+ {
+  "id": "scam.P439",
+  "slug": "scam",
+  "kind": "P",
+  "text": "李德維（國民黨前立委）：被報導協助太子幹部入境；不回應；無公開調查結果",
+  "sources": [
+   "自由時報：報導藍委協助太子幹部入境（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/amp/news/Taipei/breakingnews/5237662"
+  ]
+ },
+ {
+  "id": "scam.P440",
+  "slug": "scam",
+  "kind": "P",
+  "text": "洪孟楷（國民黨立委）：2023 年替二五電信開協調會；稱被業者欺騙；未涉訴",
+  "sources": [
+   "TVBS：洪孟楷曾替二五電信開協調會 https://news.tvbs.com.tw/politics/2466755"
+  ]
+ },
+ {
+  "id": "scam.P441",
+  "slug": "scam",
+  "kind": "P",
+  "text": "宋麗華（屏東縣議員）：涉收受丈夫詐欺所得洗錢；2026/8/13 以 300 萬交保、限制住居，偵查中；丈夫原服詐欺刑 4 年，改羈押",
+  "sources": [
+   "中央社：宋麗華 300 萬交保 https://www.cna.com.tw/news/asoc/202608130316.aspx"
+  ]
+ },
+ {
+  "id": "scam.P442",
+  "slug": "scam",
+  "kind": "P",
+  "text": "陳歐珀（民進黨前立委）：被控使用 im.B 提供的辦公室與座車；im.B 部分仍偵辦；另案貪污羈押 174 天後交保戴電子腳環，2026/4/14 一審 16 年，可上訴，未入監",
+  "sources": [
+   "聯合報：陳歐珀 im.B 部分另案偵辦 https://udn.com/news/story/7321/9442079",
+   "公視：陳歐珀羈押 174 天、電子腳環 https://news.pts.org.tw/article/803571",
+   "台灣英文新聞：陳歐珀貪污案一審 16 年 https://www.taiwannews.com.tw/zh/news/6339946"
+  ]
+ },
+ {
+  "id": "scam.P443",
+  "slug": "scam",
+  "kind": "P",
+  "text": "陳振坤（前行政院顧問）：協助 im.B 藏匿款項，認罪；一審洗錢 1 年、併科罰金 150 萬、緩刑 4 年（須向公庫支付 100 萬），不必入監；是否確定未查到",
+  "sources": [
+   "公視：im.B 一審、陳振坤緩刑 https://news.pts.org.tw/article/707884",
+   "臺灣臺北地方法院112年度金重訴字第42號等判決新聞稿（113/8/1）（2026/12/7 核對） https://www.judicial.gov.tw/tw/cp-1888-1136239-6a348-1.html"
+  ]
+ },
+ {
+  "id": "scam.P444",
+  "slug": "scam",
+  "kind": "P",
+  "text": "曾耀鋒（im.B 主嫌）：借貸平台吸金逾 83 億；2025/12/30 定讞 13 年；定讞前一直羈押；入監執行報導未查到",
+  "sources": [
+   "TVBS：im.B 主嫌定讞 13 年 https://news.tvbs.com.tw/news/searchresult/im.B/news",
+   "三立：im.B 主嫌二審延押 https://www.setn.com/klist/552015"
+  ]
+ },
+ {
+  "id": "scam.P445",
+  "slug": "scam",
+  "kind": "P",
+  "text": "蕭祈宏（前 NCC 委員）：卸任後任涉詐電信業者顧問；2026/3/31 一審 6 月、得易科罰金，可上訴",
+  "sources": [
+   "聯合報：蕭祈宏一審 6 月 https://udn.com/news/story/7321/9414315"
+  ]
+ },
+ {
+  "id": "scam.P446",
+  "slug": "scam",
+  "kind": "P",
+  "text": "蔡政宜（嘉義縣議員（無黨籍））：被控幕後經營水房洗錢 225 億；羈押約 4 個月後 3,000 萬交保；2026/11/28 連任；妻子通緝中",
+  "sources": [
+   "聯合報：蔡政宜起訴求刑 10 年 https://udn.com/news/story/7321/9231540",
+   "聯合報：蔡政宜 3,000 萬交保 https://udn.com/news/story/7321/9245997",
+   "NOWnews：蔡政宜 2026 連任 https://www.nownews.com/news/6896507"
+  ]
+ },
+ {
+  "id": "scam.P447",
+  "slug": "scam",
+  "kind": "P",
+  "text": "陳志（太子集團董事長）：美國與北檢起訴；2026/1/7 媒體報導押返北京；羈押地點為媒體依畫面推測，未獲官方確認；中國審理進度未公布",
+  "sources": [
+   "公視：北檢起訴太子集團 62 人 https://news.pts.org.tw/article/797338",
+   "LINE TODAY：太子案大事記（美方 10/8 起訴）（原連結失效，依 2026/12/7 審查） https://today.line.me/tw/v3/article/5yqKl5x",
+   "星島：陳志押返北京（羈押地點為媒體推測） https://www.stheadline.com/realtime-world/3533458/"
+  ]
+ },
+ {
+  "id": "scam.P448",
+  "slug": "scam",
+  "kind": "P",
+  "text": "王昱棠（天旭公司負責人）：太子在台核心幹部，不認罪；500 萬交保、電子腳鐶、限制出境；審理中",
+  "sources": [
+   "聯合報：太子案 9 人移審全交保 https://udn.com/news/story/7317/9359832"
+  ]
+ },
+ {
+  "id": "scam.C449",
+  "slug": "scam",
+  "kind": "C",
+  "text": "數字：2024/8 改用 165 儀錶板後，公布的財損金額顯著增加。新舊統計的案件定義、納入範圍與計算方式不同，不能直接量化舊制低估程度或實際犯罪增幅。新口徑下財損確實下降，但政府常引用的「月均降 59%」只算電信網路詐欺；全口徑同期比較是降 48%。2025 全年仍有 893.26 億、16.2 萬件。",
+  "sources": [
+   "警政時報：儀錶板 2024 年 8–12 月逐月件數與財損 https://n.yam.com/Article/20250109432510",
+   "TVBS：地檢署新收 13 萬件 vs 警政署 3 萬件、破獲率近 100% https://news.tvbs.com.tw/local/2266223",
+   "TVBS：舊統計 2020–2023 年財損與 2023 破獲率 https://news.tvbs.com.tw/politics/2541515"
+  ]
+ },
+ {
+  "id": "scam.C450",
+  "slug": "scam",
+  "kind": "C",
+  "text": "成效：綱領 2.0 的目標多是產出指標，例如攔阻 100 億、查扣「提高 3%」，達標不代表被害減少，打詐中心自己也承認。被害人實際拿回的錢很少：2025/1–10 返還 1.98 億，2022 年追回率 18.8%。",
+  "sources": [
+   "行政院：打詐綱領 2.0 內容與每年目標 https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/c93637bd-ddc2-4447-8829-246a5ca0befc",
+   "iThome：綱領 3.0、執行秘書稱 2.0 為執行面指標 https://www.ithome.com.tw/news/180996",
+   "科技新報：2025/1–10 警示帳戶返還 1.98 億；25% 知情不報案（原連結失效，依 2026/12/7 審查） https://technews.tw/2026/01/08/vasp-bankee/"
+  ]
+ },
+ {
+  "id": "scam.C451",
+  "slug": "scam",
+  "kind": "C",
+  "text": "政治：在野批「預算翻倍詐騙不減」，但在野與地方引用的部分數字也與儀錶板對不上。太子案確實在美方行動後才分案；被指協助入境的藍委林思銘，移民署說沒有關切。各黨都有涉詐或涉洗錢的人物，多數判決未確定。",
+  "sources": [
+   "聯合報：國民黨立委打詐公聽會、補償基金 https://udn.com/news/story/6656/9191714",
+   "自由時報：嘉義市議員引用全國數字、查扣比例（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/news/society/breakingnews/5414493",
+   "中時：民眾黨團稱 2024 財損 502 億（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20250705900079-420501"
+  ]
+ },
+ {
+  "id": "scam.R452",
+  "slug": "scam",
+  "kind": "R",
+  "text": "說法「「月均財損降 59%」」→ 查核：這是口徑最窄、比較期最晚的一組。全口徑 2024/8–12 是 629.3 億，2025 同期 327.7 億，降 48%；2025 全年仍有 893.26 億。",
+  "sources": [
+   "行政院打詐中心：綱領 3.0 簡報（2.0 成果、月均趨勢）（原連結失效，依 2026/12/7 審查） https://www.ey.gov.tw/File/4B6B270F78E03701?A=C",
+   "今周刊：2025 年財損 893.26 億、16.2 萬件；2024/8–12 為 629.3 億 https://www.businesstoday.com.tw/article/category/183027/post/202601060042/"
+  ]
+ },
+ {
+  "id": "scam.R453",
+  "slug": "scam",
+  "kind": "R",
+  "text": "說法「改制前的官方詐騙統計」→ 查核：改制後 2024/8 單月就 138 億；2022 年地檢署新收詐欺案超過 13 萬件，警政署只統計約 3 萬件；改制後案件「一夕暴增」。",
+  "sources": [
+   "TVBS：舊統計 2020–2023 年財損與 2023 破獲率 https://news.tvbs.com.tw/politics/2541515",
+   "警政時報：儀錶板 2024 年 8–12 月逐月件數與財損 https://n.yam.com/Article/20250109432510",
+   "TVBS：地檢署新收 13 萬件 vs 警政署 3 萬件、破獲率近 100% https://news.tvbs.com.tw/local/2266223"
+  ]
+ },
+ {
+  "id": "scam.R454",
+  "slug": "scam",
+  "kind": "R",
+  "text": "說法「在野與地方引用的數字」→ 查核：儀錶板 2024/8–12 五個月就約 627 億；2025 全年 16.2 萬件。",
+  "sources": [
+   "中時：民眾黨團稱 2024 財損 502 億（原連結失效，依 2026/12/7 審查） https://wantrich.chinatimes.com/news/20250705900079-420501",
+   "自由時報：嘉義市議員引用全國數字、查扣比例（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/news/society/breakingnews/5414493",
+   "警政時報：儀錶板 2024 年 8–12 月逐月件數與財損 https://n.yam.com/Article/20250109432510"
+  ]
+ },
+ {
+  "id": "scam.R455",
+  "slug": "scam",
+  "kind": "R",
+  "text": "說法「綱領 2.0「全數達標」」→ 查核：目標本身是產出量，例如攔阻 100 億、查扣「提高 3%」；2.0 沒有訂財損下降目標，到 3.0 才訂。",
+  "sources": [
+   "iThome：綱領 3.0、執行秘書稱 2.0 為執行面指標 https://www.ithome.com.tw/news/180996",
+   "行政院：打詐綱領 2.0 內容與每年目標 https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/c93637bd-ddc2-4447-8829-246a5ca0befc",
+   "行政院：打詐綱領 3.0 新聞稿（2026/12/3）https://www.ey.gov.tw/Page/9277F759E41CCD91/8aade677-8e91-4ec3-95e2-f757d9e43894"
+  ]
+ },
+ {
+  "id": "scam.R456",
+  "slug": "scam",
+  "kind": "R",
+  "text": "說法「「攔阻 218 億、查扣 243 億」」→ 查核：2025/1–10 警示帳戶返還被害人 1.98 億；2022 年追回率 18.8%；嘉義市查扣比例降到 0.87%。",
+  "sources": [
+   "行政院打詐中心：綱領 3.0 簡報（2.0 成果、月均趨勢）（原連結失效，依 2026/12/7 審查） https://www.ey.gov.tw/File/4B6B270F78E03701?A=C",
+   "科技新報：2025/1–10 警示帳戶返還 1.98 億；25% 知情不報案（原連結失效，依 2026/12/7 審查） https://technews.tw/2026/01/08/vasp-bankee/",
+   "今周刊：吳宗憲引警政署 2022 追回率 18.8% https://www.businesstoday.com.tw/article/category/183030/post/202501140032/"
+  ]
+ },
+ {
+  "id": "scam.R457",
+  "slug": "scam",
+  "kind": "R",
+  "text": "說法「儀錶板反映詐騙全貌」→ 查核：警方訪查潛在被害人：25% 知道被騙卻不報案、22% 不認為自己被騙；警方另找出 10.5 萬名未報案的潛在被害人。",
+  "sources": [
+   "行政院打詐中心：綱領 3.0 簡報（2.0 成果、月均趨勢）（原連結失效，依 2026/12/7 審查） https://www.ey.gov.tw/File/4B6B270F78E03701?A=C",
+   "科技新報：2025/1–10 警示帳戶返還 1.98 億；25% 知情不報案（原連結失效，依 2026/12/7 審查） https://technews.tw/2026/01/08/vasp-bankee/",
+   "今周刊：潛在被害人 10.5 萬人、黑數 https://www.businesstoday.com.tw/article/category/183027/post/202601210040/"
+  ]
+ },
+ {
+  "id": "scam.R458",
+  "slug": "scam",
+  "kind": "R",
+  "text": "說法「平台須配合下架」→ 查核：Meta 累計被罰 6 次共 2,850 萬；北市移送 1,763 則，77 則逾 24 小時才下架；某週 91.77% 詐騙訊息來自 Meta。",
+  "sources": [
+   "Newtalk：詐防條例三讀刑度與平台罰則 https://newtalk.tw/news/view/2024-07-12/927856",
+   "動區：Meta 累計 6 筆罰款 2,850 萬、91.77% 詐騙訊息來自 Meta https://www.blocktempo.com/?p=537620",
+   "聯合報：數發部罰 Meta 250 萬（77 則逾時下架）（原連結失效，依 2026/12/7 審查） https://udn.com/news/story/7238/8954240"
+  ]
+ },
+ {
+  "id": "scam.R459",
+  "slug": "scam",
+  "kind": "R",
+  "text": "說法「太子案「北檢主動偵辦」」→ 查核：美國 10/8 起訴、10/14 制裁在前；集團 2016 年起就在台洗錢；內政部長也說是配合美方司法。9 名在押者移審後全交保。",
+  "sources": [
+   "遠見（中央社）：北檢 10/15 分案、名車拍賣 https://www.gvm.com.tw/article/128452",
+   "LINE TODAY：太子案大事記（美方 10/8 起訴）（原連結失效，依 2026/12/7 審查） https://today.line.me/tw/v3/article/5yqKl5x",
+   "自由時報：美國制裁含台灣 3 人 9 公司 https://ec.ltn.com.tw/article/breakingnews/5231130"
+  ]
+ },
+ {
+  "id": "scam.R460",
+  "slug": "scam",
+  "kind": "R",
+  "text": "說法「藍委協助太子幹部入境」→ 查核：移民署副署長在立院證實林思銘沒有關切；李德維未回應；報導所稱調查之後沒有公開結果。",
+  "sources": [
+   "自由時報：報導藍委協助太子幹部入境（原連結失效，依 2026/12/7 審查） https://news.ltn.com.tw/amp/news/Taipei/breakingnews/5237662",
+   "聯合報：移民署稱林思銘未關切（原連結失效，依 2026/12/7 審查） https://udn.com/news/story/6656/9137559"
+  ]
+ },
+ {
+  "id": "scam.R461",
+  "slug": "scam",
+  "kind": "R",
+  "text": "說法「海外嫌犯「帶回台灣審」」→ 查核：截至 2019 年 650 人被送中國、694 人回台；2025 年柬埔寨逮 179 名台灣人，傳將隨 500 人專機送中國；學者指中方常已讀不回。",
+  "sources": [
+   "中央社：陸委會統計 650 人遣中國、694 人回台 https://www.cna.com.tw/news/acn/201906070130.aspx",
+   "中央社：柬埔寨逮 179 名台灣人 https://www.cna.com.tw/news/asoc/202504100139.aspx",
+   "公視：柬埔寨清剿、遣送中國可能性高 https://news.pts.org.tw/article/793451"
+  ]
+ },
+ {
+  "id": "song_lh.P462",
+  "slug": "song_lh",
+  "kind": "P",
+  "text": "宋麗華（屏東縣議員）：被告；交保",
+  "sources": [
+   "中央社：宋麗華遭橋檢聲押 https://www.cna.com.tw/news/asoc/202608130118.aspx",
+   "聯合報：宋麗華 300 萬交保、丈夫鄭任祐改羈押 https://udn.com/news/story/7321/9690415"
+  ]
+ },
+ {
+  "id": "song_lh.P463",
+  "slug": "song_lh",
+  "kind": "P",
+  "text": "鄭任祐（丈夫）：被告；羈押",
+  "sources": [
+   "中央社：宋麗華案起因、深夜交保 https://www.cna.com.tw/news/asoc/202608130355.aspx",
+   "聯合報：宋麗華 300 萬交保、丈夫鄭任祐改羈押 https://udn.com/news/story/7321/9690415"
+  ]
+ },
+ {
+  "id": "song_lh.C464",
+  "slug": "song_lh",
+  "kind": "C",
+  "text": "目前狀態：橋頭地檢署偵查中；她 2026/8/13 以 300 萬交保，丈夫鄭任祐原在服詐欺刑 4 年，改為羈押。",
+  "sources": [
+   "聯合報：宋麗華 300 萬交保、丈夫鄭任祐改羈押 https://udn.com/news/story/7321/9690415"
+  ]
+ },
+ {
+  "id": "song_lh.C465",
+  "slug": "song_lh",
+  "kind": "C",
+  "text": "案情：鄭任祐被指以假投資詐得 2,242 萬多元，檢方追金流發現宋麗華疑涉洗錢。",
+  "sources": [
+   "中央社：宋麗華案起因、深夜交保 https://www.cna.com.tw/news/asoc/202608130355.aspx"
+  ]
+ },
+ {
+  "id": "song_lh.C466",
+  "slug": "song_lh",
+  "kind": "C",
+  "text": "回應：她交保時未發一語；未查到公開說明。",
+  "sources": [
+   "聯合報：宋麗華 300 萬交保、丈夫鄭任祐改羈押 https://udn.com/news/story/7321/9690415"
+  ]
+ },
+ {
+  "id": "taroko.P467",
+  "slug": "taroko",
+  "kind": "P",
+  "text": "李義祥（工地主任）：被告；10 月確定；其餘更審",
+  "sources": [
+   "中央社：太魯閣號李義祥妨害投標 10 月確定、其餘發回 https://www.cna.com.tw/news/asoc/202604230216.aspx"
+  ]
+ },
+ {
+  "id": "taroko.P468",
+  "slug": "taroko",
+  "kind": "P",
+  "text": "華文好（移工）：被告；無罪確定",
+  "sources": [
+   "中央社：太魯閣號李義祥妨害投標 10 月確定、其餘發回 https://www.cna.com.tw/news/asoc/202604230216.aspx"
+  ]
+ },
+ {
+  "id": "taroko.C469",
+  "slug": "taroko",
+  "kind": "C",
+  "text": "目前狀態：最高法院 2026/4/23 只確定妨害投標 10 月，過失致死與肇事逃逸發回花蓮高分院更審；移工華文好無罪確定。",
+  "sources": [
+   "中央社：太魯閣號李義祥妨害投標 10 月確定、其餘發回 https://www.cna.com.tw/news/asoc/202604230216.aspx"
+  ]
+ },
+ {
+  "id": "taroko.C470",
+  "slug": "taroko",
+  "kind": "C",
+  "text": "常見誤解：「判 12 年 6 月」是二審結果，目前確定的只有 10 月。",
+  "sources": [
+   "鏡週刊：二審 12 年 6 月、家屬主張不作為殺人 https://www.mirrormedia.mg/story/20250529edi065",
+   "中央社：太魯閣號李義祥妨害投標 10 月確定、其餘發回 https://www.cna.com.tw/news/asoc/202604230216.aspx"
+  ]
+ },
+ {
+  "id": "taroko.C471",
+  "slug": "taroko",
+  "kind": "C",
+  "text": "人身：曾羈押約 9 個月，60 萬交保、科技監控。",
+  "sources": [
+   "TVBS：李義祥羈押 9 個月、60 萬交保 https://news.tvbs.com.tw/local/3186249"
+  ]
+ },
+ {
+  "id": "taroko.C472",
+  "slug": "taroko",
+  "kind": "C",
+  "text": "家屬主張：家屬希望以不作為殺人論處；二審認定沒有殺人犯意。",
+  "sources": [
+   "鏡週刊：二審 12 年 6 月、家屬主張不作為殺人 https://www.mirrormedia.mg/story/20250529edi065",
+   "公視：二審認定無殺人犯意 https://news.pts.org.tw/article/753629"
+  ]
+ },
+ {
+  "id": "taroko.R473",
+  "slug": "taroko",
+  "kind": "R",
+  "text": "說法「「判 12 年 6 月」」→ 查核：只有 10 月確定。",
+  "sources": [
+   "中央社：太魯閣號李義祥妨害投標 10 月確定、其餘發回 https://www.cna.com.tw/news/asoc/202604230216.aspx"
+  ]
+ },
+ {
+  "id": "tn_chenkl.P474",
+  "slug": "tn_chenkl",
+  "kind": "P",
+  "text": "陳凱凌（前經發局長）：七股案 6 年 5 月；光電案一審中；服刑中",
+  "sources": [
+   "風傳媒（維基摘要）：二審改判 6 年 5 月；光電案 3 人被彈劾 https://www.storm.mg/keyword/陳凱凌",
+   "聯合報：台南光電弊案 2026/5 開庭，起訴 15 人，古盛煇、陳凱凌、林文信到庭 https://udn.com/news/story/7321/9515459",
+   "台灣英文新聞：起訴 15 人中 5 人為公務員；陳凱凌已因另案入監；古盛煇曾任行政院顧問 https://www.taiwannews.com.tw/zh/news/5674717"
+  ]
+ },
+ {
+  "id": "tn_chenkl.P475",
+  "slug": "tn_chenkl",
+  "kind": "P",
+  "text": "古盛煇（力暘集團總裁）：光電案被告；到庭應訊",
+  "sources": [
+   "聯合報：台南光電弊案 2026/5 開庭，起訴 15 人，古盛煇、陳凱凌、林文信到庭 https://udn.com/news/story/7321/9515459"
+  ]
+ },
+ {
+  "id": "tn_chenkl.P476",
+  "slug": "tn_chenkl",
+  "kind": "P",
+  "text": "林文信（前能源局組長）：光電案被告；到庭應訊",
+  "sources": [
+   "聯合報：台南光電弊案 2026/5 開庭，起訴 15 人，古盛煇、陳凱凌、林文信到庭 https://udn.com/news/story/7321/9515459"
+  ]
+ },
+ {
+  "id": "tn_chenkl.P477",
+  "slug": "tn_chenkl",
+  "kind": "P",
+  "text": "沈榮津（時任行政院副院長）：未被起訴；媒體報導曾催審；—",
+  "sources": [
+   "鏡週刊：時任副院長沈榮津赴市府催審、139 件案場（媒體調查） https://www.mirrormedia.mg/story/20240715inv009"
+  ]
+ },
+ {
+  "id": "tn_chenkl.C478",
+  "slug": "tn_chenkl",
+  "kind": "C",
+  "text": "目前狀態：七股收賄案服刑中；光電圖利案台南地院一審審理中，未判決前推定無罪。",
+  "sources": [
+   "台灣英文新聞：起訴 15 人中 5 人為公務員；陳凱凌已因另案入監；古盛煇曾任行政院顧問 https://www.taiwannews.com.tw/zh/news/5674717",
+   "聯合報：台南光電弊案 2026/5 開庭，起訴 15 人，古盛煇、陳凱凌、林文信到庭 https://udn.com/news/story/7321/9515459"
+  ]
+ },
+ {
+  "id": "tn_chenkl.C479",
+  "slug": "tn_chenkl",
+  "kind": "C",
+  "text": "光電案指控：檢方指他與力暘集團、經濟部能源局組長共謀「小二甲」禁令解套，讓業者以不實土地文件闖關。",
+  "sources": [
+   "公視：小二甲禁令與檢方起訴要旨 https://news.pts.org.tw/article/692229",
+   "台灣英文新聞：起訴 15 人中 5 人為公務員；陳凱凌已因另案入監；古盛煇曾任行政院顧問 https://www.taiwannews.com.tw/zh/news/5674717"
+  ]
+ },
+ {
+  "id": "tn_chenkl.C480",
+  "slug": "tn_chenkl",
+  "kind": "C",
+  "text": "另案已判：七股工業區案收受現金、飲宴與性招待，一審 8 年、二審 6 年 5 月；監察院彈劾。",
+  "sources": [
+   "中央社：陳凱凌七股案一審合併 8 年 https://www.cna.com.tw/news/afe/202308160248.aspx",
+   "風傳媒（維基摘要）：二審改判 6 年 5 月；光電案 3 人被彈劾 https://www.storm.mg/keyword/陳凱凌",
+   "監察院：112 年劾字第 20 號彈劾陳凱凌（2022/12/22 免職） https://multimedia.cy.gov.tw/DocFiles/IFDEWebBBS_CY/Docs/112/3RD/02/27/Attach/監察院112年11月14日劾字第20號彈劾案審查決定書.pdf"
+  ]
+ },
+ {
+  "id": "tn_chenkl.C481",
+  "slug": "tn_chenkl",
+  "kind": "C",
+  "text": "讀法：91 億是檢方估算的業者利益，不是陳凱凌收的錢；光電案尚無判決。",
+  "sources": [
+   "三立：2024/4/26 偵結，檢方估不法利益 91 億餘元 https://www.setn.com/klist/151880"
+  ]
+ },
+ {
+  "id": "tn_chenkl.R482",
+  "slug": "tn_chenkl",
+  "kind": "R",
+  "text": "說法「「他的話不被相信也沒人想聽」」→ 查核：光電案尚未判決。",
+  "sources": [
+   "聯合報：陳凱凌 2026/5 出庭說法 https://udn.com/news/story/7321/9519906",
+   "聯合報：台南光電弊案 2026/5 開庭，起訴 15 人，古盛煇、陳凱凌、林文信到庭 https://udn.com/news/story/7321/9515459"
+  ]
+ },
+ {
+  "id": "tn_chenkl.R483",
+  "slug": "tn_chenkl",
+  "kind": "R",
+  "text": "說法「審查「不該過就不會過」」→ 查核：同時證稱承受壓力；案件仍被送入聯審。",
+  "sources": [
+   "聯合報：農業局前專員稱審查「有些壓力」 https://udn.com/news/story/7321/8955999"
+  ]
+ },
+ {
+  "id": "tn_kuoxl.P484",
+  "slug": "tn_kuoxl",
+  "kind": "P",
+  "text": "郭信良（前議長）：各案審理中；未羈押（現況）",
+  "sources": [
+   "鏡週刊：郭信良各案整理（2026/8） https://www.mirrormedia.mg/external/mirrordaily_77732"
+  ]
+ },
+ {
+  "id": "tn_kuoxl.P485",
+  "slug": "tn_kuoxl",
+  "kind": "P",
+  "text": "鍾嘉村（三地集團創辦人）：光電案同案被告；—",
+  "sources": [
+   "聯合報：橋檢起訴郭信良收賄 900 萬（將軍光電場） https://udn.com/news/story/7321/9047072"
+  ]
+ },
+ {
+  "id": "tn_kuoxl.P486",
+  "slug": "tn_kuoxl",
+  "kind": "P",
+  "text": "朱更楠（營造業者）：被指白手套；限制出境",
+  "sources": [
+   "聯合報：白手套朱更楠延長限制出境 https://udn.com/news/story/7321/9505750"
+  ]
+ },
+ {
+  "id": "tn_kuoxl.C487",
+  "slug": "tn_kuoxl",
+  "kind": "C",
+  "text": "目前狀態：各案均未判決確定，推定無罪。",
+  "sources": [
+   "聯合報：佃西重劃案二審改判郭信良無罪 https://udn.com/news/story/7321/9087045",
+   "LINE TODAY（鏡報）：2024/4 遭調查；2025/12 廢棄物案追加起訴求刑 3 年 6 月；2026 侵占案 https://today.line.me/tw/v3/article/BE6zXOQ"
+  ]
+ },
+ {
+  "id": "tn_kuoxl.C488",
+  "slug": "tn_kuoxl",
+  "kind": "C",
+  "text": "光電案指控：檢方指他收三地集團 900 萬後，叫市府承辦到服務處「親自催辦」，案場不到 1 個月過審。",
+  "sources": [
+   "聯合報：橋檢起訴郭信良收賄 900 萬（將軍光電場） https://udn.com/news/story/7321/9047072"
+  ]
+ },
+ {
+  "id": "tn_kuoxl.C489",
+  "slug": "tn_kuoxl",
+  "kind": "C",
+  "text": "佃西案：一審 13 年，二審認無法證明對價關係改判無罪，檢方已上訴。",
+  "sources": [
+   "聯合報：佃西重劃案二審改判郭信良無罪 https://udn.com/news/story/7321/9087045",
+   "太報（LINE TODAY）：高分檢就無罪判決上訴最高法院 https://today.line.me/tw/v3/article/Ggm0825"
+  ]
+ },
+ {
+  "id": "tn_kuoxl.C490",
+  "slug": "tn_kuoxl",
+  "kind": "C",
+  "text": "讀法：案發時為無黨籍；2018 年前是民進黨員。",
+  "sources": [
+   "中央社：2018/12/25 郭信良退出民進黨、當選議長 https://www.cna.com.tw/news/aloc/201812250219.aspx",
+   "中央社：2019/2/13 民進黨中評會開除郭信良 https://www.cna.com.tw/news/aipl/201902130168.aspx"
+  ]
+ },
+ {
+  "id": "tn_kuoxl.R491",
+  "slug": "tn_kuoxl",
+  "kind": "R",
+  "text": "說法「「莫名其妙，無言以對」」→ 查核：光電案已起訴，尚未判決。",
+  "sources": [
+   "聯合報：橋檢起訴郭信良收賄 900 萬（將軍光電場） https://udn.com/news/story/7321/9047072",
+   "LINE TODAY（鏡報）：2024/4 遭調查；2025/12 廢棄物案追加起訴求刑 3 年 6 月；2026 侵占案 https://today.line.me/tw/v3/article/BE6zXOQ"
+  ]
+ },
+ {
+  "id": "tn_kuoxl.R492",
+  "slug": "tn_kuoxl",
+  "kind": "R",
+  "text": "說法「「感謝司法還我清白」」→ 查核：佃西案二審無罪，但檢方上訴，尚未確定。",
+  "sources": [
+   "世界日報：二審無罪後郭信良稱「還我清白」 https://www.worldjournal.com/wj/story/121218/9092097",
+   "太報（LINE TODAY）：高分檢就無罪判決上訴最高法院 https://today.line.me/tw/v3/article/Ggm0825"
+  ]
+ },
+ {
+  "id": "tp_nuke.P493",
+  "slug": "tp_nuke",
+  "kind": "P",
+  "text": "曾文煌（核二前廠長）：一審 7 年；另案審理中；羈押",
+  "sources": [
+   "聯合報：一審曾文煌 7 年、朱允中 9 年、郝致衡緩刑 https://udn.com/news/story/7321/9638431",
+   "中央社：2026/8/13 再起訴 5 名核二廠人員收賄 1,010 萬 https://www.cna.com.tw/news/asoc/202608130069.aspx",
+   "聯合報：曾文煌、陳聰德移審續押 https://udn.com/news/story/7321/9689873"
+  ]
+ },
+ {
+  "id": "tp_nuke.P494",
+  "slug": "tp_nuke",
+  "kind": "P",
+  "text": "陳聰德（核二副廠長）：起訴；羈押",
+  "sources": [
+   "中央社：2026/8/13 再起訴 5 名核二廠人員收賄 1,010 萬 https://www.cna.com.tw/news/asoc/202608130069.aspx",
+   "聯合報：曾文煌、陳聰德移審續押 https://udn.com/news/story/7321/9689873"
+  ]
+ },
+ {
+  "id": "tp_nuke.C495",
+  "slug": "tp_nuke",
+  "kind": "C",
+  "text": "目前狀態：曾文煌第一案一審 7 年、第二案審理中且羈押；核一案 2 人羈押禁見。",
+  "sources": [
+   "聯合報：一審曾文煌 7 年、朱允中 9 年、郝致衡緩刑 https://udn.com/news/story/7321/9638431",
+   "聯合報：曾文煌、陳聰德移審續押 https://udn.com/news/story/7321/9689873",
+   "遠見（中央社）：2026/11 核一廠標案洩密，北院羈押 2 人 https://www.gvm.com.tw/article/134416"
+  ]
+ },
+ {
+  "id": "tp_nuke.C496",
+  "slug": "tp_nuke",
+  "kind": "C",
+  "text": "怎麼收的：檢方指業者以「標案賺錢就分好處」為約定，依課長、經理、副廠長層級給錢。",
+  "sources": [
+   "中央社：2026/8/13 再起訴 5 名核二廠人員收賄 1,010 萬 https://www.cna.com.tw/news/asoc/202608130069.aspx",
+   "聯合報：起訴細節（「我有賺錢都有你好處」、各人收賄金額） https://udn.com/news/story/7321/9688782"
+  ]
+ },
+ {
+  "id": "tp_nuke.C497",
+  "slug": "tp_nuke",
+  "kind": "C",
+  "text": "和核電政策的關係：收賄發生在採購與驗收，與核電存廢政策無直接因果；報告不推論。",
+  "sources": [
+   "中央社：2026/8/13 再起訴 5 名核二廠人員收賄 1,010 萬 https://www.cna.com.tw/news/asoc/202608130069.aspx"
+  ]
+ },
+ {
+  "id": "tp_nuke.C498",
+  "slug": "tp_nuke",
+  "kind": "C",
+  "text": "讀法：第二案 5 人自白並繳回所得，檢方建請減刑。",
+  "sources": [
+   "中央社：2026/8/13 再起訴 5 名核二廠人員收賄 1,010 萬 https://www.cna.com.tw/news/asoc/202608130069.aspx"
+  ]
+ },
+ {
+  "id": "tp_nuke.R499",
+  "slug": "tp_nuke",
+  "kind": "R",
+  "text": "說法「「配合調查，將精進採購制度」」→ 查核：2026 年又查出 2018 年起的舊案與核一新案。",
+  "sources": [
+   "公視：2025/7 北檢搜索，核二廠長曾文煌聲押 https://news.pts.org.tw/article/747223",
+   "中央社：2026/8/13 再起訴 5 名核二廠人員收賄 1,010 萬 https://www.cna.com.tw/news/asoc/202608130069.aspx",
+   "遠見（中央社）：2026/11 核一廠標案洩密，北院羈押 2 人 https://www.gvm.com.tw/article/134416"
+  ]
+ },
+ {
+  "id": "tsai_cy.P500",
+  "slug": "tsai_cy",
+  "kind": "P",
+  "text": "蔡政宜（嘉義縣議員）：被告；交保；連任",
+  "sources": [
+   "聯合報：蔡政宜起訴，4 年經手 225 億、求刑 10 年 https://udn.com/news/story/7321/9233340",
+   "NOWnews：蔡政宜 2026 連任 https://www.nownews.com/news/6896507"
+  ]
+ },
+ {
+  "id": "tsai_cy.P501",
+  "slug": "tsai_cy",
+  "kind": "P",
+  "text": "唐姓妻子（配偶）：通緝；在越南",
+  "sources": [
+   "聯合報：蔡政宜資產 1.74 億、85 個名牌包；妻等 7 人通緝 https://udn.com/news/story/7321/9231540"
+  ]
+ },
+ {
+  "id": "tsai_cy.C502",
+  "slug": "tsai_cy",
+  "kind": "C",
+  "text": "目前狀態：橋頭地院一審審理中；他 3,000 萬交保、電子腳鐐監控。",
+  "sources": [
+   "聯合報：蔡政宜 3,000 萬交保、檢方準抗告不合法駁回 https://udn.com/news/story/7321/9245997"
+  ]
+ },
+ {
+  "id": "tsai_cy.C503",
+  "slug": "tsai_cy",
+  "kind": "C",
+  "text": "案情：檢方指他 2020 年起經營水房，當選議員後由中國籍妻子負責，替泰國博弈網站轉賭資；妻子等 7 人通緝。",
+  "sources": [
+   "聯合報：蔡政宜起訴，4 年經手 225 億、求刑 10 年 https://udn.com/news/story/7321/9233340",
+   "聯合報：蔡政宜資產 1.74 億、85 個名牌包；妻等 7 人通緝 https://udn.com/news/story/7321/9231540"
+  ]
+ },
+ {
+  "id": "tsai_cy.C504",
+  "slug": "tsai_cy",
+  "kind": "C",
+  "text": "程序：檢方對交保提準抗告，法院以檢方無聲請權駁回。",
+  "sources": [
+   "聯合報：蔡政宜 3,000 萬交保、檢方準抗告不合法駁回 https://udn.com/news/story/7321/9245997"
+  ]
+ },
+ {
+  "id": "tsai_cy.C505",
+  "slug": "tsai_cy",
+  "kind": "C",
+  "text": "背景：2009 年職棒假球案主謀之一，判 3 年 8 月；另涉嘉義光電案調查。",
+  "sources": [
+   "聯合報：蔡政宜 2009 假球案判 3 年 8 月 https://udn.com/news/story/7321/9233348",
+   "公視：蔡政宜羈押；另涉嘉義光電案調查 https://news.pts.org.tw/article/768523"
+  ]
+ },
+ {
+  "id": "tsai_cy.R506",
+  "slug": "tsai_cy",
+  "kind": "R",
+  "text": "說法「「不知道妻子在做什麼」」→ 查核：後改口承認妻子經營代收付。",
+  "sources": [
+   "聯合報：蔡政宜起訴，4 年經手 225 億、求刑 10 年 https://udn.com/news/story/7321/9233340"
+  ]
+ },
+ {
+  "id": "vaccine.P507",
+  "slug": "vaccine",
+  "kind": "P",
+  "text": "陳時中（衛福部長兼指揮官）：採購與授權決策；2022 代表民進黨參選台北市長；多件告發簽結；2026 年任行政院政務委員",
+  "sources": [
+   "中央社：北檢 68 件 https://www.cna.com.tw/news/asoc/202401090052.aspx"
+  ]
+ },
+ {
+  "id": "vaccine.P508",
+  "slug": "vaccine",
+  "kind": "P",
+  "text": "王信雄（高端總經理友人）：內線交易；判 1 年 7 月、緩刑 3 年，不必入監",
+  "sources": [
+   "上報：內線交易判決（原連結失效，依 2026/12/7 審查） https://www.upmedia.mg/news_info.php?Type=24&SerialNo=192107",
+   "NOWnews：內線案起訴與王信雄移北檢 https://www.nownews.com/news/6103785"
+  ]
+ },
+ {
+  "id": "vaccine.P509",
+  "slug": "vaccine",
+  "kind": "P",
+  "text": "劉滄梧（食藥署疫苗審查專家委員）：EUA 審查當天把結果告訴妻子；一審 3 月、得易科罰金、緩刑 2 年，繳公庫 20 萬；不必入監；事後請辭",
+  "sources": [
+   "中央社：劉滄梧、施庭芳一審 https://www.cna.com.tw/news/afe/202309060073.aspx",
+   "公視：劉滄梧事後請辭 https://news.pts.org.tw/article/631312"
+  ]
+ },
+ {
+  "id": "vaccine.P510",
+  "slug": "vaccine",
+  "kind": "P",
+  "text": "施庭芳（醫師（劉滄梧之妻））：消息公開前買高端 20 張，獲利 15.1 萬；一審 1 年 6 月、緩刑 4 年，繳公庫 100 萬；不必入監",
+  "sources": [
+   "中央社：劉滄梧、施庭芳一審 https://www.cna.com.tw/news/afe/202309060073.aspx"
+  ]
+ },
+ {
+  "id": "vaccine.C511",
+  "slug": "vaccine",
+  "kind": "C",
+  "text": "採購：監察院認定台灣簽約較晚、數量較少，不是優先供貨國；2021/5 疫情爆發時只到貨 87 萬劑，7 月底 951 萬劑中 586 萬是外國捐贈。這與當時「超前部署」的說法有落差。",
+  "sources": [
+   "中央社：監察院疫苗調查報告 https://www.cna.com.tw/news/aipl/202303010242.aspx"
+  ]
+ },
+ {
+  "id": "vaccine.C512",
+  "slug": "vaccine",
+  "kind": "C",
+  "text": "高端：以中和抗體免疫橋接取得 EUA。衛福部說 EUA 標準 2020/10 就定案，但關鍵的「與 AZ 比抗體」標準在解盲前 8 小時才公告。巴拉圭三期是與 AZ 比抗體，不是保護力試驗；WHO 保護力試驗結果至今未見公布。",
+  "sources": [
+   "康健：EUA 會議紀錄 https://www.commonhealth.com.tw/article/84822",
+   "康健：高端 GMTR、聯亞未通過 EUA https://www.commonhealth.com.tw/article/84865",
+   "衛福部：63 案查無不法、稱無先射箭再畫靶（2024）https://mohw.gov.tw/cp-6651-78877-1.html"
+  ]
+ },
+ {
+  "id": "vaccine.C513",
+  "slug": "vaccine",
+  "kind": "C",
+  "text": "責任：監察院要求檢討但沒有糾正或彈劾；北檢 63 件告發簽結，衛福部據此稱「查無不法」。另有兩件不同的事，不是推翻簽結：疫苗審查委員洩密、妻子內線交易一審有罪（不同案件、不同被告）；審計部查出逾期交貨未依約扣罰。",
+  "sources": [
+   "中央社：監察院疫苗調查報告 https://www.cna.com.tw/news/aipl/202303010242.aspx",
+   "中時：監察院未提糾彈（原連結失效，依 2026/12/7 審查） https://chinatimes.com/realtimenews/20230302000368-263101",
+   "中央社：北檢 68 件 https://www.cna.com.tw/news/asoc/202401090052.aspx"
+  ]
+ },
+ {
+  "id": "vaccine.R514",
+  "slug": "vaccine",
+  "kind": "R",
+  "text": "說法「「超前部署」」→ 查核：監察院：簽約晚、數量少、非優先供貨國；2021/5 只到貨 87 萬劑。",
+  "sources": [
+   "行政院：疫苗整備專案報告（2021/9）https://www.ey.gov.tw/File/E8730FB7E1B2A3B8",
+   "中央社：監察院疫苗調查報告 https://www.cna.com.tw/news/aipl/202303010242.aspx"
+  ]
+ },
+ {
+  "id": "vaccine.R515",
+  "slug": "vaccine",
+  "kind": "R",
+  "text": "說法「「沒有先射箭再畫靶」」→ 查核：關鍵療效標準（與 AZ 比中和抗體）在高端解盲前 8 小時才公告，專家會議激烈爭辯、藥廠事先不知情。",
+  "sources": [
+   "衛福部：63 案查無不法、稱無先射箭再畫靶（2024）https://mohw.gov.tw/cp-6651-78877-1.html",
+   "報導者：EUA 審查標準於高端解盲前 8 小時公告 https://www.twreporter.org/a/covid-19-medigen-vaccine-unblind"
+  ]
+ },
+ {
+  "id": "vaccine.R516",
+  "slug": "vaccine",
+  "kind": "R",
+  "text": "說法「高端「有做三期」」→ 查核：巴拉圭三期是免疫橋接、與 AZ 比抗體；WHO 團結試驗（保護力）結果至 2022/11 仍在等，之後未見公布；國際承認僅 10 國。",
+  "sources": [
+   "中央社：王必勝談三期與保護效益 https://www.cna.com.tw/news/ahel/202211050116.aspx",
+   "關鍵評論網：巴拉圭三期為與 AZ 比較 https://www.thenewslens.com/article/162768",
+   "ETtoday：國際承認僅 10 國（原連結失效，依 2026/12/7 審查） https://www.ettoday.net/news/20230301/2450043.htm"
+  ]
+ },
+ {
+  "id": "vaccine.R517",
+  "slug": "vaccine",
+  "kind": "R",
+  "text": "說法「「63 案查無不法」」→ 查核：簽結代表官員未被起訴；制度面另有監察院要求檢討資訊揭露與採購程序、審計部查出逾期交貨未依約扣罰。審查委員洩密案是另一案件。",
+  "sources": [
+   "衛福部：63 案查無不法、稱無先射箭再畫靶（2024）https://mohw.gov.tw/cp-6651-78877-1.html",
+   "中央社：監察院疫苗調查報告 https://www.cna.com.tw/news/aipl/202303010242.aspx",
+   "中央社：審計部逾期交貨 https://www.cna.com.tw/news/aipl/202210060036.aspx"
+  ]
+ },
+ {
+  "id": "vaccine.R518",
+  "slug": "vaccine",
+  "kind": "R",
+  "text": "說法「審查委員保密」→ 查核：劉滄梧在 EUA 會議當天告訴妻子，妻子隔天買股獲利 15.1 萬，兩人一審有罪。",
+  "sources": [
+   "公視：劉滄梧事後請辭 https://news.pts.org.tw/article/631312",
+   "中央社：劉滄梧、施庭芳一審 https://www.cna.com.tw/news/afe/202309060073.aspx",
+   "中央社：施庭芳、劉滄梧判決理由 https://www.cna.com.tw/news/afe/202309060293.aspx"
+  ]
+ },
+ {
+  "id": "vaccine.R519",
+  "slug": "vaccine",
+  "kind": "R",
+  "text": "說法「價格較低」→ 查核：其他廠牌價格因保密條款未公開，無法比對。",
+  "sources": [
+   "中央社：高端合約價格與保證金 https://www.cna.com.tw/news/ahel/202401160309.aspx"
+  ]
+ },
+ {
+  "id": "vaccine.R520",
+  "slug": "vaccine",
+  "kind": "R",
+  "text": "說法「逾期交貨依約處理」→ 查核：審計部發現逾期交貨未依約扣罰，是在審計部指出後才改善。",
+  "sources": [
+   "中央社：審計部逾期交貨 https://www.cna.com.tw/news/aipl/202210060036.aspx"
+  ]
+ },
+ {
+  "id": "vaccine.R521",
+  "slug": "vaccine",
+  "kind": "R",
+  "text": "說法「「合約封存 30 年」」→ 查核：政府說 30 年是公文保存年限；各廠保密 5–10 年；2024/1 已公開主要內容。",
+  "sources": [
+   "NOWnews：國民黨團質疑 https://www.nownews.com/news/5738071",
+   "行政院：高端合約專案報告（2024/1）https://www.ey.gov.tw/File/CF01BF8A398906C3",
+   "中央社：高端合約價格與保證金 https://www.cna.com.tw/news/ahel/202401160309.aspx"
+  ]
+ },
+ {
+  "id": "vaccine.R522",
+  "slug": "vaccine",
+  "kind": "R",
+  "text": "說法「銷毀是浪費」→ 查核：蘇貞昌：疫苗寧可多不能少，美國也報銷 9,000 萬劑；2022/10 高端已銷毀 120 萬劑、約 24%。",
+  "sources": [
+   "中時：累計銷毀 1,236 萬劑（原連結失效，依 2026/12/7 審查） https://www.chinatimes.com/realtimenews/20250204004477-260405",
+   "中央社：蘇貞昌稱疫苗寧可多不能少 https://www.cna.com.tw/news/aipl/202210070034.aspx",
+   "TVBS：各廠牌銷毀量 https://news.tvbs.com.tw/life/1927095"
+  ]
+ },
+ {
+  "id": "xiao_qh.P523",
+  "slug": "xiao_qh",
+  "kind": "P",
+  "text": "蕭祈宏（前 NCC 委員）：被告；一審 6 月",
+  "sources": [
+   "聯合報：蕭祈宏一審 6 月、二五電訊起訴 22 人 https://udn.com/news/story/7321/9414315"
+  ]
+ },
+ {
+  "id": "xiao_qh.P524",
+  "slug": "xiao_qh",
+  "kind": "P",
+  "text": "陳威良（二五電訊負責人）：被告；起訴",
+  "sources": [
+   "鏡週刊：蕭祈宏以兒子帳戶收顧問費、到案認罪 https://www.mirrormedia.mg/story/20240422inv001"
+  ]
+ },
+ {
+  "id": "xiao_qh.C525",
+  "slug": "xiao_qh",
+  "kind": "C",
+  "text": "目前狀態：蕭祈宏案移轉台北地院，2026/3/31 一審 6 月、得易科罰金，併科罰金 12 萬；判決認定顧問費共 50 萬，可上訴。",
+  "sources": [
+   "聯合報：蕭祈宏一審 6 月、二五電訊起訴 22 人 https://udn.com/news/story/7321/9414315",
+   "台北地院 113 年度易字第 995 號判決（蕭祈宏）（原連結失效，依 2026/12/7 審查） https://data.judicial.gov.tw/opendl/JDocFile/TPDM/113%2c%e6%98%93%2c995%2c20260331%2c1.pdf"
+  ]
+ },
+ {
+  "id": "xiao_qh.C526",
+  "slug": "xiao_qh",
+  "kind": "C",
+  "text": "案情：他離開 NCC 未滿 3 年就擔任業者顧問，每月 5 萬，透過兒子帳戶收取；到案後認罪。",
+  "sources": [
+   "鏡週刊：蕭祈宏以兒子帳戶收顧問費、到案認罪 https://www.mirrormedia.mg/story/20240422inv001"
+  ]
+ },
+ {
+  "id": "xiao_qh.C527",
+  "slug": "xiao_qh",
+  "kind": "C",
+  "text": "政治關聯：國民黨立委洪孟楷曾替業者召開協調會，稱是選民陳情，得知涉詐後不再協助；他未被起訴。國民黨團要求 NCC 說明。",
+  "sources": [
+   "TVBS：洪孟楷回應協調會 https://news.tvbs.com.tw/politics/2466755",
+   "NOWNEWS：國民黨團要求 NCC 說明 https://www.nownews.com/news/6407619"
+  ]
+ },
+ {
+  "id": "xiao_qh.R528",
+  "slug": "xiao_qh",
+  "kind": "R",
+  "text": "說法「「只是選民陳情」」→ 查核：未被列為被告；協調會時間在業者被查之前。",
+  "sources": [
+   "TVBS：洪孟楷回應協調會 https://news.tvbs.com.tw/politics/2466755"
+  ]
+ }
+]
