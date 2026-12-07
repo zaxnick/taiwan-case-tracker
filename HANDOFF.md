@@ -8,7 +8,7 @@ cd /home/claude/taiwan-case-tracker
 cp src/*.py /home/claude/egg/
 cp src/lessons.md /mnt/user-data/outputs/src/ 2>/dev/null
 cp -r cases.json search.json index.html reports /home/claude/egg/web/
-cd /home/claude/egg && python3 export_reports.py   # 應輸出 58，web/ 與 repo 一致
+cd /home/claude/egg && python3 export_reports.py   # 應輸出 58，web/ 與 repo 一致；有 MISS 行代表替換沒命中
 ```
 PDF：`gen_deep.render(D)`（需 google-chrome 與 Noto Sans CJK TC）。
 
@@ -31,12 +31,16 @@ PDF：`gen_deep.render(D)`（需 google-chrome 與 Noto Sans CJK TC）。
 - 依外部審查（台灣議題網站查核_2026-12-07.md）修正 23 份：曾麗燕發回更審、京華城收賄 13 年、打詐件數年份 2022、陳水扁免訴與入監日、高志鵬／徐志明／許富男執行日、洪柏葳另案、國防特別預算、高金素梅起訴等。
 - 審查錯誤：追回率 18.8% 正確（13.1/69.6），未改成 19.8%。
 
-## 待辦（精簡版）
-1. 審查剩餘小項：長照 18 萬適用資格（pol_social）、ART 848 億美元採購範圍（art，附件三）、AI 基本法條文出處（pol_ai_law）。
-2. 審查表 B 47 項改寫建議（日期、數字出處、審級分開寫）。
-3. 失效連結：只替換支撐刑度、日期、金額的關鍵來源；其餘標註「原連結失效」。
-4. 進行中案件更新到最新：疫苗、萊豬、福島、AI 變聲、柬埔寨、ACE、宋麗華、蔡政宜等；已定讞無新進展的跳過。
-5. 審查建議新增曾麗燕、童仲彥獨立報告（需使用者同意）。
+## 已完成（2026-12-07 第二批）
+- 待辦 1–4 完成：長照 18 萬資格、ART 附件三採購範圍、AI 基本法條文；表 B 可採用項目；失效連結（dead_urls.txt、d_upd.fix_dead、LIVE 名單）；進行中案件加「最新進展（2026/12/7）」表。
+- d_upd.py 新增：替換沒命中會印 MISS（export_reports.py 會列出）；同名表格合併；bars 標籤改名；fix_dead。
+- 發布工具：src/pub.py（匯出、渲染有改的 PDF、推 GitHub、建分類樹與壓縮檔、列出要寫回桌面的檔案）、src/sitediff.py（列出網站要更新的檔案）。
+
+## 待辦
+1. 表 B 未採用的結構性建議（疫苗兩條時間線、扁案定讞清單、各案統一欄位表等），需較大改寫。
+2. 本輪未另查最新進展：im.B 主案更審、洪柏葳、蕭祈宏二審、81 億博弈案、徐巧芯他字案、政策類報告。
+3. 標「原連結失效」的來源中仍有支撐關鍵句者（政策類為主），可再找替代來源。
+4. 審查建議新增曾麗燕、童仲彥獨立報告（需使用者同意）。
 
 ## 原則
 中立、實事求是；官方說法不等於事實；同一把尺；每句附出處；查不到寫「未查到」；起訴只是檢方主張。
