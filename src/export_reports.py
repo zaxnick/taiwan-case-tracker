@@ -65,4 +65,5 @@ if __name__ == '__main__':
     import derive
     j=json.load(open('web/cases.json', encoding='utf-8')); derive.build(j)
     json.dump(j, open('web/cases.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    print(len(j['reports']))
+    print(len(j["reports"]))
+    import d_upd; [print("MISS", m) for m in d_upd.MISS]

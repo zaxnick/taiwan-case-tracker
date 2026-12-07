@@ -3,6 +3,16 @@ import re
 from d_deep import _resolve
 
 U = {}
+MISS = []
+def _txt(D):
+    import json
+    return json.dumps({k: v for k, v in D.items() if k != 'sources'}, ensure_ascii=False)
+def _chk(D, old, kind):
+    import json
+    t = json.loads(json.dumps(_txt(D)))
+    t = _txt(D).encode().decode('unicode_escape') if False else _txt(D)
+    hit = old.search(t) if hasattr(old, 'search') else (old in t)
+    if not hit: MISS.append((D['slug'], kind, old.pattern if hasattr(old, 'pattern') else old))
 H_UP = ["日期", "最新進展", "對報告的影響"]
 
 def apply(D):
@@ -21,13 +31,26 @@ def apply(D):
     for t, l, h, rows in x.get('tables', []):
         D['numbers'] = list(D['numbers']) + [dict(title=t, lead=l, cols=[[dict(type="table", title=t, head=h, rows=deep(rows))]])]
     for old, new in x.get('replace', []):
+        _chk(D, old, 'replace')
         D = _rep(D, old, deep(new))
     for pat, new in x.get('rep_re', []):
+        _chk(D, re.compile(pat), 'rep_re')
         D = _rep(D, re.compile(pat), deep(new))
     for key, col, new in x.get('rows', []):
+        _chk(D, key, 'rows')
         D = _rows(D, key, col, deep(new))
     for o, n in x.get('srcfix', []):
+        if not any(o in t for t in D['sources']): MISS.append((D['slug'], 'srcfix', o))
         D['sources'] = [t.replace(o, n) for t in D['sources']]
+    for o, n in x.get('bars', []):
+        def _b(y):
+            if isinstance(y, dict):
+                if y.get('type') == 'bars':
+                    y = dict(y); y['items'] = [((n,) + tuple(i[1:])) if i[0] == o else i for i in y['items']]
+                return {k: _b(v) for k, v in y.items()}
+            if isinstance(y, (list, tuple)): return type(y)(_b(i) for i in y)
+            return y
+        D = _b(D)
     D['_upd'] = True
     return D
 
@@ -54,7 +77,11 @@ def more(slug, src=(), **kw):
         x.setdefault(k, []).extend((o, sh(n)) for o, n in kw.get(k, ()))
     x.setdefault('rows', []).extend((a, b, sh(c)) for a, b, c in kw.get('rows', ()))
     x.setdefault('srcfix', []).extend(kw.get('srcfix', ()))
-    x.setdefault('tables', []).extend((t, l, h, [[sh(c) for c in r] for r in rows]) for t, l, h, rows in kw.get('tables', ()))
+    for t, l, h, rows in kw.get('tables', ()):
+        rows = [[sh(c) for c in r] for r in rows]
+        ex = [T for T in x.setdefault('tables', []) if T[0] == t]
+        if ex: ex[0][3].extend(rows)
+        else: x['tables'].append((t, l, h, rows))
 
 # ---------- 中聯油品案：併入苦茶油與中央地方權責 ----------
 U["oil"] = dict(src=[
@@ -211,3 +238,33 @@ more("dpp_hsufn", src=["太報：許富男 2025/12/30 到北檢報到發監 http
 
 more("dpp_wunr", rep_re=[(r"背信或圖利（待核對）〔[\d,]+〕", "背信（再審確定 9 月）；「圖利春龍公司」是案情描述〔@9544469〕"),
                          (r"罪名是背信或圖利〔[\d,]+〕。", "罪名已核對：再審確定為背信〔@9544469〕。")])
+
+# ================= 2026-12-07 第二批：HANDOFF 待辦 1（審查剩餘小項） =================
+more("pol_social", src=[
+ "衛福部新聞稿（行政院）：住宿式機構補助調增，長照需要等級 4 級以上或中度以上身障住民每年最高 18 萬，追溯自 2026/1/1 https://www.ey.gov.tw/File/D922FAA0276E7699?A=C",
+ "公視：政院 2026/9/10 通過住宿式補助調增，9/14 起受理申請 https://news.pts.org.tw/article/826549"],
+ rep_re=[(r"住宿機構補助由 12 萬增至 18 萬〔[\d,]+〕。",
+          "住宿機構補助每年最高由 12 萬增至 18 萬，適用長照需要等級 4 級以上或持中度以上身障證明的住民；2023/1/1 前已入住、未評估或未達 4 級的既有住民仍為每月 5,000 元〔+1〕。政院 2026/9/10 通過，追溯自 1/1，9/14 起受理申請〔+1,+2〕。"),
+         (r"新增對象、機構補助 18 萬〔[\d,]+〕", "新增對象〔@5288286〕；機構補助每年最高 18 萬（限長照 4 級以上或中度以上身障）〔+1〕")])
+
+more("pol_ai_law", src=[
+ "全國法規資料庫：人工智慧基本法（第 2、5、6、16 條） https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0160093",
+ "總統府：人工智慧基本法公布條文（第 5 條第 2 項高風險標示、第 6 條戰略特別委員會） https://www.president.gov.tw/File/Doc/80165b6d-cb49-4b49-952f-56e1e6abe51b",
+ "數發部：人工智慧風險分類框架 v1.0（2026/7/7，依第 16 條訂定） https://www-api.moda.gov.tw/File/Get/moda/zh-tw/UieEfux5Yv0iJuR",
+ "旺得富：三讀條文，中央主管機關國科會、地方為直轄市及縣市政府 https://wantrich.chinatimes.com/news/20251224900018-420501"],
+ rep_re=[(r"七大原則；行政院設國家 AI 戰略特別委員會〔\d+〕；高風險 AI 應標示注意事項或警語〔\d+〕；數發部負責風險分類框架〔\d+〕。",
+          "七大原則；中央主管機關為國科會、地方為直轄市及縣市政府，目的事業主管機關依職掌辦理（第 2 條）〔+1,+4〕；行政院設國家人工智慧戰略特別委員會（第 6 條）〔+1,+2〕；經中央目的事業主管機關會商數發部認定為高風險應用的 AI 產品或系統，應明確標示注意事項或警語（第 5 條第 2 項）〔+1,+2〕；數發部參考國際標準推動風險分類框架（第 16 條），v1.0 於 2026/7/7 發布〔+1,+3〕。"),
+         (r"2026/4 揭露草案，三大類 18 小類〔\d+〕", "2026/4 揭露草案，三大類 18 小類〔@ithome.com.tw/tags〕；2026/7/7 發布 v1.0〔+3〕")],
+ rows=[("AI 風險分類框架", 3, "已發布 v1.0；各目的事業主管機關據以訂定的管理規範完成數：未查到")],
+ replace=[("風險分類框架公布與內容。", "各目的事業主管機關依框架訂定的管理規範與高風險認定清單。")])
+
+more("art", src=[
+ "USTR：台美對等貿易協定全文（附件三 Expanded Procurement and Purchases、第 6.2、7.2 條） https://ustr.gov/sites/default/files/files/Press/Releases/2026/AIT-TECRO%20ART%20sanitized.pdf",
+ "旺得富：龔明鑫稱原油部分台塑是民間企業不便代為承諾、採購不含核電設備 https://wantrich.chinatimes.com/news/20260213900552-420501",
+ "關鍵評論網（中央社）：政院稱由國營事業依原定採購規劃自美採購 https://www.thenewslens.com/article/264748"],
+ rep_re=[(r"5 年對美採購 848 億美元（採購主體含政府、國營事業與民間，拘束力待協定原文核對）〔[\d,]+〕。",
+          "2025–2029 年對美採購合計 848 億美元：液化天然氣與原油 444 億、電力與電網等設備 252 億、民航機及引擎 152 億〔+1〕。附件三寫 TECRO 透過指定代表「促成」特定企業採購，第 6.2 條寫依附件三「將採購」，並受台方國內法限制；協定未使用「拘束力」字樣，附件屬協定一部分（第 7.2 條）〔+1〕。行政院稱由國營事業依原定規劃採購〔+3〕；經長稱民間的台塑原油不便代為承諾〔+2〕。實際下單金額：未查到。")],
+ replace=[("5 年對美採購承諾（億美元）", "2025–2029 年對美採購（協定附件三，億美元）")])
+
+for _o,_n in [("液化天然氣","液化天然氣與原油"),("電力設備","電力與電網等設備"),("民用航空器","民航機及引擎")]:
+    U["art"].setdefault("bars",[]).append((_o,_n))
