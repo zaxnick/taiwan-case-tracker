@@ -78,7 +78,7 @@ mark{background:#fde68a;color:inherit;padding:0 1px;border-radius:2px}
 .lv{display:inline-block;font-size:12px;padding:0 6px;border-radius:4px;border:1px solid var(--line);color:var(--mute);white-space:nowrap}
 .vd{display:inline-block;font-size:12.5px;font-weight:700;padding:1px 8px;border-radius:9px;color:#fff;white-space:nowrap}
 .v1{background:#1a6e6a}.v2{background:#a87a06}.v3{background:#b23b3b}.v4{background:#6b7780}
-sup.sr a{text-decoration:none;font-size:11px;font-weight:700;margin-left:1px}
+sup.sr a{text-decoration:none;font-size:11px;font-weight:700;margin-left:1px}sup.sr.off{background:var(--acc,#0f6e68);border-radius:3px;padding:0 2px}sup.sr.off a{color:#fff}
 </style>
 <main class="wrap">
  <section class="view" id="v-list">
@@ -222,10 +222,14 @@ const LV={L1:'判決',L2:'起訴',L3:'監察院',L4:'官方說法',L5:'指控'};
 const VD={'相符':'v1','部分相符':'v2','有落差':'v3','無法查證':'v4'};
 const STAGES=['偵查中','一審中','已判未確定','部分確定','全案確定','政策追蹤'];
 const TC=['#0f6e68','#c0562a','#5b5fc7','#a87a06','#7a8691','#2c8fbf','#b23b6a'];
-let SP='s';
+let SP='s';let CUR=[];
+const TA=['gov.tw','taipower.com.tw','ustr.gov','who.int','165dashboard.tw','wikisource.org'],TD=['pixnet.net','blog.udn.com','jcshieh.tw','thethemeshop.xyz','neww.tw','zh.wikipedia.org'],TCL=['taiwantt.org.tw','today.line.me','tw.news.yahoo.com','n.yam.com','pchome.com.tw','tw.stock.yahoo.com','taronews.tw','fountmedia.io','lifenews.com.tw','blocktempo.com','techritual.com','battway.com.tw','newswire.com.tw','more-news.tw','tdns.net.tw','rootlaw.com.tw','uanalyze.com.tw','foodchina.com.tw','u-car.com.tw','globalsecurity.org','sigma.world','eventsinfocus.org','lark.irent.com.tw','cardu.com.tw','epochtimes.com','epochtimes.com.tw'];
+function tierOf(s){const m=/https?:\/\/([^\/\s]+)/.exec(s||'');const h=m?m[1].toLowerCase().replace('www.','').split(':')[0]:'';const hit=L=>L.some(d=>h===d||h.endsWith('.'+d)||h.endsWith(d));return hit(TD)?'D':hit(TA)?'A':hit(TCL)?'C':'B'}
+const SECT=[['A','官方文件（判決、法規、政府統計與公文）'],['B','媒體報導'],['CD','其他（轉載、小型媒體、部落格等）']];
+function srcGroups(L,p){return '<p class="small">深底色的上標數字表示引用官方文件。</p>'+SECT.map(([k,t])=>{const it=L.map((s,i)=>[s,i+1]).filter(([s])=>k.includes(tierOf(s)));return it.length?'<h3>'+t+'</h3><ol class="srcs">'+it.map(([s,n])=>srcLi(s,n,p)).join('')+'</ol>':''}).join('')}
 function T(s){
   let h=esc(s).replace(/&lt;(\/?b|br)&gt;/g,'<$1>');
-  h=h.replace(/〔([0-9,，–\- ]+)〕/g,(m,g)=>'<sup class="sr">'+g.split(/[,，]/).map(x=>{x=x.trim();const n=x.split(/[–-]/)[0];return '<a href="#" data-src="'+SP+n+'">'+x+'</a>'}).join(',')+'</sup>');
+  h=h.replace(/〔([0-9,，–\- ]+)〕/g,(m,g)=>'<sup class="sr'+(g.split(/[,，–-]/).some(x=>{const n=parseInt(x);return n>0&&CUR[n-1]&&tierOf(CUR[n-1])==='A'})?' off':'')+'">'+g.split(/[,，]/).map(x=>{x=x.trim();const n=x.split(/[–-]/)[0];return '<a href="#" data-src="'+SP+n+'">'+x+'</a>'}).join(',')+'</sup>');
   h=h.replace(/\{(dpp|kmt|tpp|npp|ldpp|lkmt)\}/g,(m,k)=>'<span class="pt '+k+'">'+PN[k]+'</span>');
   h=h.replace(/\[(L[1-5])\]/g,(m,k)=>'<span class="lv">'+LV[k]+'</span>');
   return h;
@@ -295,7 +299,7 @@ function drawList(){
 }
 function drawItem(i){
   const r=D.classify.rows[i];if(!r){location.hash='list';return}
-  SP='s';const c=caseFor(r);const H=D.classify.head;
+  SP='s';CUR=D.sources;const c=caseFor(r);const H=D.classify.head;
   const links=(D.links||{})[r[1]]||[];
   const used=cites([...r,...(c?c.rows.flat():[])]);
   $('v-item').innerHTML='<a class="back" href="#reports">← 回案件與報告</a><div class="dhead"><h2>'+esc(r[1])+'</h2><span class="tag">'+esc(r[0])+'</span><span class="tag">'+esc(r[2])+'</span><span class="tag">'+esc(r[3])+'</span>'+(c?vd(c.v):'')+
@@ -313,7 +317,7 @@ function blk(b){
   return '';
 }
 function repHTML(R,slug){
-  SP='r'+slug+'-';
+  SP='r'+slug+'-';CUR=R.sources||[];
   const sec=[];const add=(id,t,h)=>{if(h)sec.push(['r'+slug+'-'+id,t,h])};
   add('sum','重點',(R.kpis?'<div class="kpis">'+R.kpis.map(([a,b])=>'<div class="kpi"><b>'+esc(a)+'</b><span>'+T(b)+'</span></div>').join('')+'</div>':'')+(R.conclusion||[]).map(([a,b])=>'<p><b>'+esc(a)+'：</b>'+T(b)+'</p>').join(''));
   add('bg','背景與制度',(R.bg_left||R.bg_right)?'<div class="two"><div>'+(R.bg_left||[]).map(([a,b])=>'<h3>'+esc(a)+'</h3><p>'+T(b)+'</p>').join('')+'</div><div>'+(R.bg_right||[]).map(([a,xs])=>'<div class="box"><b>'+T(a)+'</b><ul>'+xs.map(x=>'<li>'+T(x)+'</li>').join('')+'</ul></div>').join('')+'</div></div>':'');
@@ -325,7 +329,7 @@ function repHTML(R,slug){
   add('iss','爭點對照',(R.issues||[]).length?'<div class="scroll"><table class="stack"><thead><tr><th>爭點</th><th>指控或質疑</th><th>回應</th><th>認定</th><th>狀態</th></tr></thead><tbody>'+R.issues.map(([t,a,b,c,s])=>'<tr><td data-l="爭點"><b>'+esc(t)+'</b></td><td data-l="指控">'+T(a)+'</td><td data-l="回應">'+T(b)+'</td><td data-l="認定">'+T(c)+'</td><td data-l="狀態">'+esc(s)+'</td></tr>').join('')+'</tbody></table></div>':'');
   add('pos','各方立場',(R.positions||[]).map(([a,xs])=>'<div class="box"><b>'+esc(a)+'</b><ul>'+xs.map(x=>'<li>'+T(x)+'</li>').join('')+'</ul></div>').join(''));
   add('open','仍待釐清',((R.open||[]).length?'<ol>'+R.open.map(x=>'<li>'+T(x)+'</li>').join('')+'</ol>':'')+((R.notes||[]).length?'<h3>判讀提醒</h3><ul class="small">'+R.notes.map(x=>'<li>'+T(x)+'</li>').join('')+'</ul>':''));
-  add('src','來源','<ol class="srcs">'+(R.sources||[]).map((s,i)=>srcLi(s,i+1,'r'+slug+'-')).join('')+'</ol>');
+  add('src','來源',srcGroups(R.sources||[],'r'+slug+'-'));
   return '<div class="toc">'+sec.map(([id,t])=>'<a href="#" data-jump="'+id+'">'+t+'</a>').join('')+'</div>'+sec.map(([id,t,h])=>'<h2 id="'+id+'">'+t+'</h2>'+h).join('');
 }
 function drawReport(slug){
@@ -439,7 +443,7 @@ function drawReality(){
   $('rl-out').innerHTML='<div class="scroll"><table class="stack"><thead><tr><th>說法</th><th>說的人</th><th>實際資料與出入</th><th>判斷</th><th>報告</th></tr></thead><tbody>'+vis.map(([a,b,c,v,n,sl])=>{const rp=sl?D.reports.find(x=>x.slug===sl):null;return '<tr><td data-l="說法"><b>'+esc(plain(a))+'</b></td><td data-l="說的人">'+T(String(b).replace(/〔[^〕]*〕/g,''))+'</td><td data-l="實際">'+esc(plain(c))+'</td><td data-l="判斷">'+vd(v)+'<div class="small">'+esc(plain(n))+'</div></td><td data-l="報告">'+(rp?'<a href="#report-'+sl+'">'+esc(rp.name.replace(/_/g,' '))+'</a>':'跨案總覽')+'</td></tr>'}).join('')+'</tbody></table></div>'+(vis.length?'':'<p class="mute">沒有符合的項目。</p>');
 }
 function drawStatic(){
-  SP='s';
+  SP='s';CUR=D.sources;
   drawReports();
   const rows=D.classify.rows,sc={},dc={};rows.forEach(r=>{sc[r[0]]=(sc[r[0]]||0)+1;dc[r[2]]=(dc[r[2]]||0)+1});
   const bars=(o,keys)=>{const mx=Math.max(1,...Object.values(o));return keys.map(k=>'<div class="br"><span>'+esc(k)+'</span><div class="tr"><div class="f" style="width:'+((o[k]||0)/mx*100).toFixed(1)+'%"></div></div><b>'+(o[k]||0)+' 項</b></div>').join('')};
@@ -448,7 +452,7 @@ function drawStatic(){
     '<h3>涉及政治人物：黨籍 × 證據層級</h3><div class="scroll"><table class="stack"><thead><tr>'+pm.head.map(h=>'<th>'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+pm.rows.map(r=>'<tr>'+r.map((x,i)=>'<td data-l="'+esc(pm.head[i])+'">'+T(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div><div class="box">'+T(D.party_note)+'</div><p class="small">上標編號點了會跳到「讀法與來源」頁的總來源清單。</p>';
   drawReality();
   drawPeople();
-  $('v-about').innerHTML='<h2>讀法</h2><ul>'+D.notes.map(x=>'<li>'+T(x)+'</li>').join('')+'<li>政黨標示：'+T('{dpp} {kmt} {tpp} {npp}')+'實心＝黨員或代表參選；'+T('{ldpp}')+'虛線＝無黨籍，曾受該黨政府任命，不代表個人立場。</li><li>證據層級：'+Object.values(LV).map(x=>'<span class="lv">'+x+'</span>').join(' ')+'</li></ul><h2>仍待釐清</h2><ol>'+D.open.map(x=>'<li>'+T(x)+'</li>').join('')+'</ol><h2>更新紀錄</h2><ul>'+(D.updates||[]).slice().reverse().map(([d,t])=>'<li><b>'+esc(d)+'</b>　'+T(t)+'</li>').join('')+'</ul><h2>總來源清單</h2><ol class="srcs">'+D.sources.map((s,i)=>srcLi(s,i+1,'s')).join('')+'</ol>';
+  $('v-about').innerHTML='<h2>讀法</h2><ul>'+D.notes.map(x=>'<li>'+T(x)+'</li>').join('')+'<li>政黨標示：'+T('{dpp} {kmt} {tpp} {npp}')+'實心＝黨員或代表參選；'+T('{ldpp}')+'虛線＝無黨籍，曾受該黨政府任命，不代表個人立場。</li><li>證據層級：'+Object.values(LV).map(x=>'<span class="lv">'+x+'</span>').join(' ')+'</li></ul><h2>仍待釐清</h2><ol>'+D.open.map(x=>'<li>'+T(x)+'</li>').join('')+'</ol><h2>更新紀錄</h2><ul>'+(D.updates||[]).slice().reverse().map(([d,t])=>'<li><b>'+esc(d)+'</b>　'+T(t)+'</li>').join('')+'</ul><h2>總來源清單</h2>'+srcGroups(D.sources,'s');
 }
 
 /* ---------- 留言：登入且有權限者可送出、清除、刪除自己的留言 ---------- */

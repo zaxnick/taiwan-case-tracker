@@ -35,9 +35,9 @@ for s,folders in cat.items():
 # repo
 for f in ['cases.json','search.json','index.html']: shutil.copy(f'web/{f}',f'{REPO}/{f}')
 for f in glob.glob('web/reports/*.json'): shutil.copy(f,f'{REPO}/reports/')
-for f in glob.glob('*.py'): shutil.copy(f,f'{REPO}/src/')
+for f in glob.glob('*.py')+glob.glob('*.css'): shutil.copy(f,f'{REPO}/src/')
 shutil.copy(f'{OUT}/src/lessons.md',f'{REPO}/src/lessons.md')
-for f in glob.glob('*.py'): shutil.copy(f,f'{OUT}/src/')
+for f in glob.glob('*.py')+glob.glob('*.css'): shutil.copy(f,f'{OUT}/src/')
 g=lambda *a: subprocess.run(['git','-C',REPO]+list(a),capture_output=True,text=True)
 g('add','-A')
 msg=(sys.argv[1] if len(sys.argv)>1 else '更新')+'\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01EriRkAfD9meW1g6xHxN8rU'

@@ -20,7 +20,7 @@ def apply(D):
         return D
     x = U.get(D.get('slug'))
     if not x:
-        D = fix_dead(D); D['_upd'] = True
+        D = fix_dead(D); D = _tierize(D); D['_upd'] = True
         return D
     base = len(D['sources'])
     D['sources'] = list(D['sources']) + x.get('src', [])
@@ -56,6 +56,7 @@ def apply(D):
         D = _b(D)
     D = _dedupe(D)
     D = fix_dead(D)
+    D = _tierize(D)
     D['_upd'] = True
     return D
 
@@ -603,3 +604,60 @@ more("art", replace=[("實際化學檢驗是抽批 2%–10%", "實際化學檢�
  ("實際抽批 2%–10%", "法定抽批 2%–10%，現階段 2%〔@9458551〕"), ("化學檢驗是抽批 2%–10%", "化學檢驗是抽批，法定 2%–10%、現階段 2%〔@9458551〕"),
  ("美國馬鈴薯實際抽批比例", "美國馬鈴薯法定抽批區間（食藥署稱現階段實際 2%）")])
 more("fuku", replace=[("兩數字統計範圍待核對", "兩數字範圍不同：4 萬是國原院與輻射偵測中心約 3.8 萬加食藥署約 2,000，7 萬是各機關合計，不宜直接說量能減少〔@782493〕")])
+
+# ===== 來源分級與弱來源處理（2026/12/7） =====
+more("pol_nuclear", src=["核安會：核三廠運轉執照換發案再運轉計畫審查作業規劃（2026/4/28；台電 2026/3/27 提出申請；總統 2025/5/23 公布核管法第 6 條修正） https://www.nusc.gov.tw/share/file/regulation/vA2aaEnloRJFVTC-B0ZMuA__.pdf",
+  "聯合報（引中選會）：核三公投同意 434 萬 1,432 票、門檻 500 萬 523 票 https://udn.com/news/story/124565/8958959"],
+ rep_re=[(r"核管法修正三讀〔[^〕]*〕", "核管法修正三讀（2025/5/23 公布）〔@vA2aaEnloRJFVTC〕"),
+         (r"核三公投未過門檻〔[^〕]*〕", "核三公投同意 434 萬票，未達 500 萬票門檻〔@8958959〕"),
+         (r"台電送核三再運轉計畫〔[^〕]*〕", "台電送核三再運轉計畫〔@vA2aaEnloRJFVTC〕")])
+more("pol_defense", src=["聯合報：外交國防委員會審 2027 國防預算，馬文君提案占七成（2026/12/3） https://udn.com/news/story/6656/9917373"],
+ rep_re=[(r"委員會審 2027 年國防部預算〔[^〕]*〕", "委員會審 2027 年國防部預算〔@9917373〕"),
+         ],
+ replace=[("2027 國防部預算提 266 案刪凍", "2027 國防部預算刪凍提案占委員會提案逾七成〔@9917373〕；「266 案」僅見大紀元"),
+          ("軍事裝備通刪 2.5%", "軍事裝備通刪 2.5%（僅見新聞稿網，主要媒體與官方資料未查到）")])
+more("pol_budget", replace=[("軍事裝備 2.5%", "軍事裝備 2.5%（僅見新聞稿網，未查到官方資料）")])
+more("kpcompare", replace=[("2 億〔17〕", "2 億〔@6482〕")])
+more("pol_ai_law", srcfix=[("艾瑞特（整理）：2026/1/14 公布施行、條文義務 https://lark.irent.com.tw/ai-war-room/taiwan-ai-basic-act-enterprise/",
+  "總統府公布人工智慧基本法全文（原引艾瑞特整理頁已失效，改引官方原文） https://www.president.gov.tw/File/Doc/80165b6d-cb49-4b49-952f-56e1e6abe51b")])
+
+TA = ['gov.tw', 'taipower.com.tw', 'ustr.gov', 'who.int', '165dashboard.tw', 'wikisource.org']
+TD = ['pixnet.net', 'blog.udn.com', 'jcshieh.tw', 'thethemeshop.xyz', 'neww.tw', 'zh.wikipedia.org']
+TC = ['taiwantt.org.tw', 'today.line.me', 'tw.news.yahoo.com', 'n.yam.com', 'pchome.com.tw', 'tw.stock.yahoo.com', 'taronews.tw', 'fountmedia.io',
+      'lifenews.com.tw', 'blocktempo.com', 'techritual.com', 'battway.com.tw', 'newswire.com.tw', 'more-news.tw', 'tdns.net.tw', 'rootlaw.com.tw',
+      'uanalyze.com.tw', 'foodchina.com.tw', 'u-car.com.tw', 'globalsecurity.org', 'sigma.world', 'eventsinfocus.org', 'lark.irent.com.tw',
+      'cardu.com.tw', 'epochtimes.com', 'epochtimes.com.tw']
+TAG = {'A': '【官方文件】', 'B': '【媒體】', 'C': '【轉載或小型媒體】', 'D': '【弱來源】'}
+def _tier(s):
+    m = re.search(r'https?://([^/\s]+)', s)
+    h = m.group(1).lower().replace('www.', '').split(':')[0] if m else ''
+    for t, L in (('D', TD), ('A', TA), ('C', TC)):
+        if any(h == d or h.endswith('.' + d) or h.endswith(d) for d in L): return t
+    return 'B'
+def _merge_cites(x):
+    if isinstance(x, str):
+        while True:
+            y = re.sub(r'〔([0-9, ，]+)〕〔([0-9, ，]+)〕', lambda m: '〔' + ','.join(dict.fromkeys([*re.findall(r'\d+', m.group(1)), *re.findall(r'\d+', m.group(2))])) + '〕', x)
+            if y == x: return x
+            x = y
+    if isinstance(x, list): return [_merge_cites(i) for i in x]
+    if isinstance(x, tuple): return tuple(_merge_cites(i) for i in x)
+    if isinstance(x, dict): return {k: (_merge_cites(v) if k not in ('sources', 'slug') else v) for k, v in x.items()}
+    return x
+def _tierize(D):
+    D = _merge_cites(D)
+    srcs = D['sources']; ts = [_tier(s) for s in srcs]
+    cnt = {'A': 0, 'B': 0, 'C': 0, 'D': 0}
+    def walk(x):
+        if isinstance(x, str):
+            nums = [int(n) for c in re.findall(r'〔([0-9, ，]+)〕', x) for n in re.findall(r'\d+', c) if 0 < int(n) <= len(ts)]
+            if nums: cnt[min((ts[n - 1] for n in nums), key='ABCD'.index)] += 1
+        elif isinstance(x, (list, tuple)): [walk(i) for i in x]
+        elif isinstance(x, dict): [walk(v) for k, v in x.items() if k not in ('sources', 'slug', 'notes')]
+    walk(D)
+    tot = sum(cnt.values()) or 1
+    note = (f"證據類型（2026/12/7 統計）：本報告有出處的 {tot} 句中，引官方文件（判決、法規、政府統計、公文）的 {cnt['A']} 句，"
+            f"只引媒體的 {cnt['B'] + cnt['C']} 句，只有弱來源的 {cnt['D']} 句。誰說了什麼、記者會內容等，媒體本身就是紀錄；"
+            "刑度、金額、日期等關鍵數字以原始文件為準，見「關鍵數字證據核對」表。上標數字為深底色者表示引用官方文件；來源清單依官方文件、媒體、其他分區。")
+    D['notes'] = [note] + [n for n in (D.get('notes') or []) if not str(n).startswith(('來源可信度', '證據類型'))]
+    return D

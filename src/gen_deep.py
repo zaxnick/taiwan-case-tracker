@@ -7,8 +7,28 @@ PARTY = {"dpp": ("party dpp", "民進黨"), "kmt": ("party kmt", "國民黨"), "
          "npp": ("party npp", "時代力量"), "ldpp": ("lean ldpp", "民進黨政府任命"), "lkmt": ("lean lkmt", "國民黨政府任命")}
 
 import re as _re
+TA = ['gov.tw', 'taipower.com.tw', 'ustr.gov', 'who.int', '165dashboard.tw', 'wikisource.org']
+TD = ['pixnet.net', 'blog.udn.com', 'jcshieh.tw', 'thethemeshop.xyz', 'neww.tw', 'zh.wikipedia.org']
+TC = ['taiwantt.org.tw', 'today.line.me', 'tw.news.yahoo.com', 'n.yam.com', 'pchome.com.tw', 'tw.stock.yahoo.com', 'taronews.tw', 'fountmedia.io',
+      'lifenews.com.tw', 'blocktempo.com', 'techritual.com', 'battway.com.tw', 'newswire.com.tw', 'more-news.tw', 'tdns.net.tw', 'rootlaw.com.tw',
+      'uanalyze.com.tw', 'foodchina.com.tw', 'u-car.com.tw', 'globalsecurity.org', 'sigma.world', 'eventsinfocus.org', 'lark.irent.com.tw',
+      'cardu.com.tw', 'epochtimes.com', 'epochtimes.com.tw']
+def src_tier(s):
+    m = _re.search(r'https?://([^/\s]+)', s)
+    h = m.group(1).lower().replace('www.', '').split(':')[0] if m else ''
+    for t, L in (('D', TD), ('A', TA), ('C', TC)):
+        if any(h == d or h.endswith('.' + d) or h.endswith(d) for d in L): return t
+    return 'B'
+TIERS = []
+def _sup(g):
+    nums = [int(n) for n in _re.findall(r'\d+', g)]
+    off = any(0 < n <= len(TIERS) and TIERS[n - 1] == 'A' for n in nums)
+    return f'<sup class="sr{" off" if off else ""}">{g}</sup>'
+SECT = (("A", "官方文件（判決、法規、政府統計與公文）"), ("B", "媒體報導"), ("CD", "其他（轉載、小型媒體、部落格等）"))
+def src_groups(SR):
+    return [(t, [(i + 1, x) for i, x in enumerate(SR) if src_tier(x) in k]) for k, t in SECT]
 def T(s, mobile=False):
-    s = _re.sub(r"〔([0-9,，–\- ]+)〕", lambda m: f'<sup class="sr">{m.group(1)}</sup>', s)
+    s = _re.sub(r"〔([0-9,，–\- ]+)〕", lambda m: _sup(m.group(1)), s)
     for k, (c, n) in PARTY.items():
         if c.startswith("party"):
             tag = f'<span class="{c}">{n}</span>' if mobile else f'<span class="{c}"><i></i>{n}</span>'
@@ -124,9 +144,15 @@ def desktop(d):
     P.append(("仍待釐清與判讀提醒", "查無資料不等於查無關係；未判決者推定無罪。", f'<div class="two"><div><h3>仍待釐清</h3>{op}</div><div><h3>判讀提醒</h3>{nt}</div></div>'))
     # sources
     SR = d["sources"]
-    for i in range(0, len(SR), 40):
-        P.append(("來源" + (f"（{i//40+1}）" if len(SR) > 40 else ""), "上標數字對應這裡的編號；原始文件優先，其次為通訊社與主要媒體。",
-                  f'<ol class="src" start="{i+1}">' + "".join(f"<li>{x}</li>" for x in SR[i:i+40]) + "</ol>"))
+    flat = [(t, n, x) for t, items in src_groups(SR) for n, x in items]
+    for i in range(0, len(flat), 40):
+        chunk = flat[i:i+40]; html = ""; cur = None
+        for t, n, x in chunk:
+            if t != cur:
+                html += ("</ol>" if cur else "") + f'<h3 class="srch">{t}</h3><ol class="src">'; cur = t
+            html += f'<li value="{n}">{x}</li>'
+        html += "</ol>"
+        P.append(("來源" + (f"（{i//40+1}）" if len(flat) > 40 else ""), "上標數字對應這裡的編號；深底色的數字表示引用官方文件。", html))
     body = "".join(page(d, t, l, b, i + 1) for i, (t, l, b) in enumerate(P))
     return (f'<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><title>{d["name"]}（電腦版）</title>'
             f'<link rel="stylesheet" href="common.css"><link rel="stylesheet" href="deep.css"></head><body>{body}</body></html>')
@@ -198,11 +224,13 @@ def mobile(d):
         f'<div class="r"><span class="k">認定：</span>{M(c)}</div><div class="r"><span class="k">狀態：</span><b>{s}</b></div></div>' for t, a, b, c, s in d["issues"]))
     o.append("<h2>各方立場</h2>" + "".join(f'<div class="card"><div class="h">{a}</div>' + "".join(f'<div class="r">{M(x)}</div>' for x in xs) + "</div>" for a, xs in d["positions"]))
     o.append("<h2>仍待釐清</h2><ol>" + "".join(f"<li>{M(x)}</li>" for x in d["open"]) + "</ol><h3>判讀提醒</h3><ul>" + "".join(f"<li>{M(x)}</li>" for x in d["notes"]) + "</ul>")
-    o.append('<h2>來源</h2><ol class="src">' + "".join(f"<li>{x}</li>" for x in d["sources"]) + "</ol>")
+    o.append('<h2>來源</h2><p class="small">深底色的上標數字表示引用官方文件。</p>' + "".join(f'<h3>{t}</h3><ol class="src">' + "".join(f'<li value="{n}">{x}</li>' for n, x in items) + "</ol>" for t, items in src_groups(d["sources"]) if items))
     return (f'<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><title>{d["name"]}（手機版）</title>'
             f'<link rel="stylesheet" href="m.css"><style>.lean.lk{{border-color:#1f3a93;color:#1f3a93}}</style></head><body>{"".join(o)}</body></html>')
 
 def render(d, outdir="/home/claude/egg/out"):
+    global TIERS
+    TIERS = [src_tier(x) for x in d["sources"]]
     os.makedirs(outdir, exist_ok=True)
     base = os.path.dirname(os.path.abspath(__file__))
     for kind, fn in (("電腦版", desktop), ("手機版", mobile)):
