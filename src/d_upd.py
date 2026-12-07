@@ -16,8 +16,11 @@ def _chk(D, old, kind):
 H_UP = ["日期", "最新進展", "對報告的影響"]
 
 def apply(D):
+    if D.get('_upd'):
+        return D
     x = U.get(D.get('slug'))
-    if not x or D.get('_upd'):
+    if not x:
+        D = fix_dead(D); D['_upd'] = True
         return D
     base = len(D['sources'])
     D['sources'] = list(D['sources']) + x.get('src', [])
@@ -51,6 +54,7 @@ def apply(D):
             if isinstance(y, (list, tuple)): return type(y)(_b(i) for i in y)
             return y
         D = _b(D)
+    D = fix_dead(D)
     D['_upd'] = True
     return D
 
@@ -322,3 +326,47 @@ more("dpp_linzl", src=["中央社（新頭殼轉）：歷審 10 年、褫奪公�
 
 more("dpp_xuzm", rep_re=[(r"鄉長任內收回扣〔(\d+)〕", "鄉長任內收回扣（年份依報導，月日為示意）〔@37534〕"),
                          (r"立委解職（約）〔\d+〕", "立委解職（月日為示意，正式解職日未查到）〔@2781461〕")])
+
+# ================= 2026-12-07 第二批：HANDOFF 待辦 3（失效連結） =================
+# dead_urls.txt：外部審查（2026-12-07）列為無法開啟的 182 個去重網址。
+# 處理：(1) cna.com.tw 無 www 版本改為 www（同一篇，審查已確認 www 版可開）；
+#       (2) 本次查核實際開到內容的網址（LIVE）不標；
+#       (3) 支撐刑度、日期、金額關鍵句的，以 srcfix 換成已核對的替代來源；
+#       (4) 其餘在來源後標「原連結失效」，不另找。
+import os as _os
+from urllib.parse import unquote as _uq
+_DEAD = [l.strip() for l in open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'dead_urls.txt'), encoding='utf-8') if l.strip()]
+_n = lambda u: _uq(u).replace('https://', '').replace('http://', '').replace('www.', '').replace(':443', '').rstrip('/')
+_DEADN = {_n(u) for u in _DEAD}
+LIVE = ["news.ltn.com.tw/news/society/breakingnews/5430301", "cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/76438", "TPDM%2c%e6%98%93%2c995",
+        "setn.com/news/1918761", "news.ltn.com.tw/news/society/paper/1774687", "news.ltn.com.tw/news/politics/breakingnews/4043130",
+        "news.ltn.com.tw/news/politics/breakingnews/4122613", "ettoday.net/news/20250512/2959067", "news.ltn.com.tw/news/politics/breakingnews/5464781",
+        "udn.com/news/story/7321/8969669", "setn.com/klist/313592", "setn.com/klist/0/5533", "setn.com/klist/552015", "news.tvbs.com.tw/news/searchresult/im.B",
+        "cna.com.tw/news/aipl/202611060109", "taisounds.com/news/content/95/313480"]
+_LIVEN = {_n(u) for u in LIVE}
+DEAD_TAG = "（原連結失效，依 2026/12/7 審查）"
+def fix_dead(D):
+    out = []
+    for s in D['sources']:
+        s = s.replace('https://cna.com.tw/', 'https://www.cna.com.tw/')
+        m = re.search(r'https?://\S+', s)
+        if m and DEAD_TAG not in s:
+            u = _n(m.group(0))
+            if u in _DEADN and not any(l in u or _n(l) in u for l in _LIVEN) and not m.group(0).startswith('https://www.cna.com.tw/'):
+                s = s[:m.start()].rstrip() + DEAD_TAG + ' ' + s[m.start():]
+        out.append(s)
+    D['sources'] = out
+    return D
+
+# 關鍵句替換（刑度、日期、金額）
+more("imb", rep_re=[(r"洗錢罪與犯罪所得沒收撤銷發回高院更審〔\d+〕", "洗錢罪與犯罪所得沒收撤銷發回高院更審〔@TPSM,@202512300222〕")])
+more("fee_hst", srcfix=[
+ ("Yahoo：黃紹庭再審抗告經最高法院撤銷發回（2026/12/4） https://tw.news.yahoo.com/%E5%A4%A7%E9%80%86%E8%BD%89-%E9%BB%83%E7%B4%B9%E5%BA%AD%E8%A9%90%E5%8A%A9%E7%90%86%E8%B2%BB%E7%B7%A9%E5%88%91%E5%AE%9A%E8%AE%9E-%E6%8B%9A%E5%86%8D%E5%AF%A9%E9%81%AD%E6%89%93%E8%87%89-%E5%90%91%E6%9C%80%E9%AB%98%E6%B3%95%E9%99%A2%E6%8F%90%E6%8A%97%E5%91%8A%E6%88%90%E5%8A%9F%E4%BA%86-064134510.html",
+  "太報：黃紹庭再審與停止執行聲請，高雄高分院 8/31 駁回，最高法院撤銷發回更裁（2026/12/4 報導） https://www.taisounds.com/news/content/95/313480"),
+ ("自由時報：黃紹庭判決時序、2024/11 底起訴、150 萬交保 https://news.ltn.com.tw/news/politics/breakingnews/5482528",
+  "公視：黃紹庭偵辦 2 個多月後起訴、法院裁定 150 萬交保 https://news.pts.org.tw/article/726446")])
+more("dpp_hsufn", srcfix=[
+ ("https://news.ltn.com.tw/news/Taipei/breakingnews/5274128", "https://www.nownews.com/news/6527949"),
+ ("自由時報：許富男索賄1957萬 一審18年、更二審改判6年", "NOWnews：許富男一審 18 年、更二審改認收賄並依速審法減為 6 年"),
+ ("https://www.ettoday.net/news/20251210/3081813.htm", "https://www.nownews.com/news/6763629"),
+ ("ETtoday：纏訟19年定讞、沒收與追繳", "NOWnews：2006 起訴、2025/12/10 定讞 6 年，沒收 160 萬、追繳 898 萬餘元")])
