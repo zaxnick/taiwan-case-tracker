@@ -348,7 +348,7 @@ function ptags(slug){const t=(D.party_tags||{})[slug];if(!t||!t.length)return ''
 let RF={reports:{c:'',q:'',s:'',p:''},policy:{c:'',q:'',s:'',p:''}},SIDX=null,SIDXP=null;
 function loadSearch(){if(!SIDXP)SIDXP=fetch('search.json').then(r=>r.json()).then(j=>{SIDX=j;drawLibResults('reports');drawLibResults('policy')}).catch(()=>{SIDX={}});return SIDXP}
 const isPol=s=>(D.policy_slugs||[]).includes(s);
-const PSTAGES=['立法中','審查中','執行中','已施行','已簽署','已開放','已結束'];
+const PSTAGES=['研議中','磋商中','立法中','審查中','執行中','已施行','已簽署','已開放','已結束'];
 const PARTYF=[['dpp','民進黨'],['kmt','國民黨'],['tpp','民眾黨'],['near','親近（親屬、任命等）'],['ind','無黨籍'],['nop','不涉政黨人物']];
 function catOf(slug){const c=(D.report_cats||[]).find(c=>c[2].includes(slug));return c?c[0]:'其他'}
 function rowFor(slug){const L=D.links||{};const k=Object.keys(L).find(k=>L[k].includes(slug)&&!(L[k].length>1&&slug==='kpcompare'));return k?D.classify.rows.find(r=>r[1]===k):null}
