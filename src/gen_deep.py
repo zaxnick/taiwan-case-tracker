@@ -49,7 +49,7 @@ LEGEND_D = ('<p class="small">' + "".join(L(k) for k in LVN) +
 def page(d, title, lead, body, n):
     return (f'<div class="page"><div class="bar"></div><div class="crumb">{d["name"]}｜電腦版</div>'
             f'<h1>{title}</h1><div class="lead">{lead}</div>{body}'
-            f'<div class="foot"><span>{d["name"]}｜電腦版｜資料截至 2026-12-07</span><b>{n:02d}</b></div></div>')
+            f'<div class="foot"><span>{d["name"]}｜電腦版｜資料截至 {d.get("as_of", "2026-12-07")}</span><b>{n:02d}</b></div></div>')
 
 def bars_d(g):
     mx = max(v for _, _, v in g["items"])
@@ -160,7 +160,7 @@ def desktop(d):
 # ---------------- mobile ----------------
 def mobile(d):
     M = lambda s: T(s, True)
-    o = [f'<h2 class="first">{d["name"]}｜手機版</h2><h1>{d["name"]}（手機版）</h1><div class="sub">{d["subtitle"]}｜資料截至 2026-12-07</div>']
+    o = [f'<h2 class="first">{d["name"]}｜手機版</h2><h1>{d["name"]}（手機版）</h1><div class="sub">{d["subtitle"]}｜資料截至 {d.get("as_of", "2026-12-07")}</div>']
     o += [f'<div class="kpi"><b>{a}</b><span>{b}</span></div>' for a, b in d["kpis"]]
     o.append("<h2>重點結論</h2>" + "".join(f'<div class="box"><b>{a}：</b>{M(b)}</div>' for a, b in d["conclusion"]))
     o.append('<h3>標示說明</h3><p class="small">證據層級：' + "".join(L(k) for k in LVN) + " 起訴未判決前推定無罪；指控未經調查認定。</p>"

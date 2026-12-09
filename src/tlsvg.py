@@ -101,7 +101,7 @@ def svg(start, end, lanes, events, spans, title_marks=(), today=None):
     if today:
         x = X(today)
         out.append(f'<line x1="{x:.1f}" y1="26" x2="{x:.1f}" y2="{H-4}" stroke="#b42318" stroke-width="1.4" stroke-dasharray="4 3"/>')
-        out.append(f'<text x="{x-4:.1f}" y="40" text-anchor="end" font-size="9" font-weight="700" fill="#b42318">今天 2026/12/6</text>')
+        out.append(f'<text x="{x-4:.1f}" y="40" text-anchor="end" font-size="9" font-weight="700" fill="#b42318">今天 {int(today[:4])}/{int(today[5:7])}/{int(today[8:10])}</text>')
     out.append("</svg>")
     return "".join(out)
 
