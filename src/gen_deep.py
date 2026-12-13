@@ -145,14 +145,15 @@ def desktop(d):
     # sources
     SR = d["sources"]
     flat = [(t, n, x) for t, items in src_groups(SR) for n, x in items]
-    for i in range(0, len(flat), 40):
-        chunk = flat[i:i+40]; html = ""; cur = None
+    SP = d.get("src_per_page", 40)
+    for i in range(0, len(flat), SP):
+        chunk = flat[i:i+SP]; html = ""; cur = None
         for t, n, x in chunk:
             if t != cur:
                 html += ("</ol>" if cur else "") + f'<h3 class="srch">{t}</h3><ol class="src">'; cur = t
             html += f'<li value="{n}">{x}</li>'
         html += "</ol>"
-        P.append(("來源" + (f"（{i//40+1}）" if len(flat) > 40 else ""), "上標數字對應這裡的編號；深底色的數字表示引用官方文件。", html))
+        P.append(("來源" + (f"（{i//SP+1}）" if len(flat) > SP else ""), "上標數字對應這裡的編號；深底色的數字表示引用官方文件。", html))
     body = "".join(page(d, t, l, b, i + 1) for i, (t, l, b) in enumerate(P))
     return (f'<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><title>{d["name"]}（電腦版）</title>'
             f'<link rel="stylesheet" href="common.css"><link rel="stylesheet" href="deep.css"></head><body>{body}</body></html>')
