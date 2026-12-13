@@ -656,9 +656,10 @@ def _tierize(D):
         elif isinstance(x, dict): [walk(v) for k, v in x.items() if k not in ('sources', 'slug', 'notes')]
     walk(D)
     tot = sum(cnt.values()) or 1
-    note = (f"證據類型（2026/12/7 統計）：本報告有出處的 {tot} 句中，引官方文件（判決、法規、政府統計、公文）的 {cnt['A']} 句，"
+    _kw = "金額、日期" if str(D.get("slug", "")).startswith("pol_") else "刑度、金額、日期"
+    note = (f"證據類型（{str(D.get('as_of', '2026-12-07')).replace('-', '/')} 統計）：本報告有出處的 {tot} 句中，引官方文件（判決、法規、政府統計、公文）的 {cnt['A']} 句，"
             f"只引媒體的 {cnt['B'] + cnt['C']} 句，只有弱來源的 {cnt['D']} 句。誰說了什麼、記者會內容等，媒體本身就是紀錄；"
-            "刑度、金額、日期等關鍵數字以原始文件為準，見「關鍵數字證據核對」表。上標數字為深底色者表示引用官方文件；來源清單依官方文件、媒體、其他分區。")
+            f"{_kw}等關鍵數字以原始文件為準，見「關鍵數字證據核對」表。上標數字為深底色者表示引用官方文件；來源清單依官方文件、媒體、其他分區。")
     D['notes'] = [note] + [n for n in (D.get('notes') or []) if not str(n).startswith(('來源可信度', '證據類型'))]
     return D
 
