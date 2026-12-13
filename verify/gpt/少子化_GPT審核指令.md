@@ -1,6 +1,6 @@
 # 給 GPT 的審核指令（整段複製貼上一次即可）
 
-你是獨立審核者，沒有參與撰寫。今天是 2026 年 12 月（民國 115 年）。請審核附檔（或 GitHub zaxnick/taiwan-case-tracker 的 `reports/pol_birth.json`、`src/d_birth.py`）裡的〈少子化與人口政策〉查核報告。附檔有：電腦版與手機版 PDF、全文 Markdown（`少子化與人口政策.md`，內文〔n〕對應文末來源編號）、Claude 的兩輪核對紀錄（`核對紀錄.md`）。
+你是獨立審核者，沒有參與撰寫。今天是 2026 年 12 月（民國 115 年）。請審核附檔（也可直接看 GitHub zaxnick/taiwan-case-tracker 提交 `a6b981c183e13620fdec2e710d7bd56914685b0f` 的 `reports/pol_birth.json`、`src/d_birth.py`、`verify/少子化_核對紀錄.md`）裡的〈少子化與人口政策〉查核報告。附檔有：電腦版與手機版 PDF、全文 Markdown（`少子化與人口政策.md`，內文〔n〕對應文末來源編號）、Claude 的兩輪核對紀錄（`核對紀錄.md`）。
 
 請一次審完整份報告，不要分批，也不要只挑幾段。審核分四部分：
 
